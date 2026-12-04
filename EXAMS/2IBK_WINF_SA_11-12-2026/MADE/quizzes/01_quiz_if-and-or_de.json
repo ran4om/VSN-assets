@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – WENN, UND, ODER",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Welche Argumentreihenfolge hat die WENN-Funktion im deutschen Excel?",
+      "options": [
+        "WENN(Dann_Wert; Prüfung; Sonst_Wert)",
+        "WENN(Prüfung; Dann_Wert; Sonst_Wert)",
+        "WENN(Prüfung; Sonst_Wert; Dann_Wert)",
+        "WENN(Sonst_Wert; Prüfung; Dann_Wert)"
+      ],
+      "correctAnswer": "WENN(Prüfung; Dann_Wert; Sonst_Wert)",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Im Blatt WENN steht in C4 die Formel =WENN(B4>35000;\"Ja\";\"kein Rabatt\"). Eine Monatsbestellung beträgt genau 35000 Flaschen. Was zeigt Excel?",
+      "options": [
+        "kein Rabatt",
+        "Ja",
+        "WAHR",
+        "#NAME?"
+      ],
+      "correctAnswer": "kein Rabatt",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Gratislieferung gibt es bei mindestens 40000 Flaschen (C4) und Stammkunde (B4). Welche Formel ist richtig?",
+      "options": [
+        "=WENN(ODER(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+        "=WENN(UND(C4>40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+        "=UND(WENN(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+        "=WENN(UND(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")"
+      ],
+      "correctAnswer": "=WENN(UND(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sechs Kunden (Kundenart, Menge): Stammkunde 52.000; Neukunde 61.000; Stammkunde 18.500; Neukunde 9.800; Stammkunde 44.000; Neukunde 40.000. Wie oft erscheint \"Ja\" bei der UND-Formel (mindestens 40.000 Flaschen UND Stammkunde) und wie oft bei der ODER-Formel (mindestens 40.000 Flaschen ODER Stammkunde)?",
+      "options": [
+        "UND 5-mal, ODER 2-mal",
+        "UND 2-mal, ODER 6-mal",
+        "UND 2-mal, ODER 5-mal",
+        "UND 3-mal, ODER 5-mal"
+      ],
+      "correctAnswer": "UND 2-mal, ODER 5-mal",
+      "points": 15,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Was bewirkt UND innerhalb einer WENN-Funktion?",
+      "options": [
+        "Sie ist erweitert: Eine WAHRE Bedingung genügt, es gibt mehr Treffer",
+        "Sie ist einschränkend: Alle Bedingungen müssen WAHR sein, es gibt weniger Treffer",
+        "Sie ist einschränkend: Eine WAHRE Bedingung genügt, es gibt weniger Treffer",
+        "Sie ist erweitert: Alle Bedingungen müssen WAHR sein, es gibt mehr Treffer"
+      ],
+      "correctAnswer": "Sie ist einschränkend: Alle Bedingungen müssen WAHR sein, es gibt weniger Treffer",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Eine WENNS-Formel hat keine einzige WAHRE Prüfung. Was zeigt Excel?",
+      "options": [
+        "#NV",
+        "FALSCH",
+        "0",
+        "#NAME?"
+      ],
+      "correctAnswer": "#NV",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt WENNS im englischen Excel?",
+      "options": [
+        "IFELSE",
+        "IFTHEN",
+        "ELSEIF",
+        "IFS"
+      ],
+      "correctAnswer": "IFS",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "true-false",
+      "text": "Textergebnisse wie \"Ja\" müssen in der WENN-Funktion in Anführungszeichen stehen, sonst erscheint #NAME?.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "true-false",
+      "text": "Innerhalb einer WENN-Funktion liefert UND mehr Treffer als ODER.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "open-ended",
+      "text": "Hotel Schober ist Neukunde und hat genau 40.000 Flaschen bestellt. Warum ergibt die ODER-Formel (Treuebonus) \"Ja\", die UND-Formel (Gratislieferung) aber \"Nein\"?",
+      "options": [],
+      "correctAnswer": "40.000 >= 40.000 ist WAHR. ODER braucht nur eine WAHRE Bedingung, also \"Ja\". UND braucht zusätzlich Stammkunde, das ist hier FALSCH (Neukunde), also \"Nein\".",
+      "points": 20,
+      "topic": "if-and-or"
+    }
+  ]
+}

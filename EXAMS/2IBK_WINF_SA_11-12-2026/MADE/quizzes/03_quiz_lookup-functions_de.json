@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – SVERWEIS, WVERWEIS, XVERWEIS",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Blatt XVERWEIS: Spalte A = Art.-Nr., Spalte B = Artikelname. Zu einem Namen soll die Nummer gefunden werden, die LINKS vom Namen steht. Welche Funktion passt?",
+      "options": [
+        "SVERWEIS, weil die Tabelle nach unten läuft",
+        "WVERWEIS, weil die Nummer in einer anderen Spalte steht",
+        "SVERWEIS, weil Excel automatisch nach links sucht",
+        "XVERWEIS, weil die Suchspalte nicht die erste sein muss"
+      ],
+      "correctAnswer": "XVERWEIS, weil die Suchspalte nicht die erste sein muss",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Liftgebühr-Tabelle I11:L12 liegt quer: Die Stockwerke stehen in der ersten Zeile, die Gebühren darunter. Welche Funktion passt?",
+      "options": [
+        "SVERWEIS, weil die Gebühren Zahlen sind",
+        "XVERWEIS, weil nur er quer liegende Tabellen kann",
+        "WVERWEIS, weil das Suchkriterium in der ersten Zeile steht",
+        "SVERWEIS, weil Excel die Tabelle automatisch dreht"
+      ],
+      "correctAnswer": "WVERWEIS, weil das Suchkriterium in der ersten Zeile steht",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In H4:I8 steht: ab 30 m² 56 €, ab 55 m² 78 €, ab 75 m² 109 €, ab 95 m² 130 €, ab 125 m² 168 €. Was liefert =SVERWEIS(B4;$H$4:$I$8;2;WAHR), wenn B4 100 m² enthält?",
+      "options": [
+        "168 €, weil Excel auf den nächsten größeren Wert aufrundet",
+        "130 €, weil 95 der größte Wert ≤ 100 ist",
+        "#NV, weil es keine Zeile 100 gibt",
+        "100 €, weil Excel den Suchwert zurückgibt"
+      ],
+      "correctAnswer": "130 €, weil 95 der größte Wert ≤ 100 ist",
+      "points": 15,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welches 4. Argument passt zu Tarifnamen wie \"Flower 7\"?",
+      "options": [
+        "FALSCH, weil der Name exakt gefunden werden muss",
+        "WAHR, weil Text immer ungefähr gesucht wird",
+        "WAHR, weil das Weglassen sonst einen Fehler ergibt",
+        "FALSCH, weil sonst die Tabelle sortiert werden muss"
+      ],
+      "correctAnswer": "FALSCH, weil der Name exakt gefunden werden muss",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Tarif \"Flower 7\" steht in C13, sein Minutenpreis zu anderen Mobilnetzen (Spalte 3 der Tabelle A5:H7) beträgt 0,06 €, in B15 stehen 147 Minuten. Was liefert =SVERWEIS($C$13;$A$5:$H$7;3;FALSCH)*B15?",
+      "options": [
+        "88,20 €",
+        "0,06 €",
+        "147,06 €",
+        "8,82 €"
+      ],
+      "correctAnswer": "8,82 €",
+      "points": 15,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt XVERWEIS: A4:A9 enthält Art.-Nr. 4711 bis 4716, B4:B9 die Artikelnamen. E4 enthält \"Rotwein\", der nicht in B4:B9 steht. Was zeigt =XVERWEIS(E4;B4:B9;A4:A9;\"nicht gefunden\")?",
+      "options": [
+        "#NV",
+        "0",
+        "nicht gefunden",
+        "4711"
+      ],
+      "correctAnswer": "nicht gefunden",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt SVERWEIS im englischen Excel?",
+      "options": [
+        "HLOOKUP",
+        "VLOOKUP",
+        "XLOOKUP",
+        "VSEARCH"
+      ],
+      "correctAnswer": "VLOOKUP",
+      "points": 5,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "true-false",
+      "text": "WVERWEIS heißt im englischen Excel HLOOKUP.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Wohnung hat 25 m². Der SVERWEIS mit WAHR in der Heizkostentabelle (erste Zeile: ab 30 m²) liefert 56 €.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "open-ended",
+      "text": "Erkläre den Unterschied zwischen WAHR und FALSCH im 4. Argument von SVERWEIS und sage, wann du welches verwendest.",
+      "options": [],
+      "correctAnswer": "WAHR = ungefähre Übereinstimmung: findet den größten Wert ≤ Suchkriterium, die erste Spalte muss aufsteigend sortiert sein, für \"ab\"-Tabellen (ab m², ab Stock). Lässt man das Argument weg, gilt WAHR. Bei unsortierter Tabelle gibt es falsche Werte ohne Fehler. FALSCH = genaue Übereinstimmung: findet genau das Suchkriterium, beliebige Reihenfolge, für Namen, Artikelnummern, Tarife. Nicht in der Tabelle → #NV.",
+      "points": 20,
+      "topic": "lookup-functions"
+    }
+  ]
+}

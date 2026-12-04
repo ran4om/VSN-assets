@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – IF, AND, OR",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Which argument order does the IF function have in English Excel?",
+      "options": [
+        "IF(value_if_true, logical_test, value_if_false)",
+        "IF(logical_test, value_if_true, value_if_false)",
+        "IF(logical_test, value_if_false, value_if_true)",
+        "IF(value_if_false, logical_test, value_if_true)"
+      ],
+      "correctAnswer": "IF(logical_test, value_if_true, value_if_false)",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In sheet WENN, cell C4 contains the formula =IF(B4>35000,\"Ja\",\"kein Rabatt\"). A monthly order is exactly 35000 bottles. What does Excel show?",
+      "options": [
+        "kein Rabatt",
+        "Ja",
+        "TRUE",
+        "#NAME?"
+      ],
+      "correctAnswer": "kein Rabatt",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A free delivery is given for at least 40000 bottles (C4) and a Stammkunde (B4). Which formula is correct?",
+      "options": [
+        "=IF(OR(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+        "=IF(AND(C4>40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+        "=AND(IF(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+        "=IF(AND(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")"
+      ],
+      "correctAnswer": "=IF(AND(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Six customers (type, quantity): Stammkunde 52,000; Neukunde 61,000; Stammkunde 18,500; Neukunde 9,800; Stammkunde 44,000; Neukunde 40,000. How often does \"Ja\" appear with the AND formula (at least 40,000 bottles AND Stammkunde) and how often with the OR formula (at least 40,000 bottles OR Stammkunde)?",
+      "options": [
+        "AND 5 times, OR 2 times",
+        "AND 2 times, OR 6 times",
+        "AND 2 times, OR 5 times",
+        "AND 3 times, OR 5 times"
+      ],
+      "correctAnswer": "AND 2 times, OR 5 times",
+      "points": 15,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What does AND do inside an IF function?",
+      "options": [
+        "It is extended: one TRUE condition is enough, so there are more hits",
+        "It is restrictive: all conditions must be TRUE, so there are fewer hits",
+        "It is restrictive: one TRUE condition is enough, so there are fewer hits",
+        "It is extended: all conditions must be TRUE, so there are more hits"
+      ],
+      "correctAnswer": "It is restrictive: all conditions must be TRUE, so there are fewer hits",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "An IFS formula has not a single TRUE test. What does Excel show?",
+      "options": [
+        "#N/A",
+        "FALSE",
+        "0",
+        "#NAME?"
+      ],
+      "correctAnswer": "#N/A",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is IFS called in German Excel?",
+      "options": [
+        "WENNDANN",
+        "SONSTWENN",
+        "WENNALS",
+        "WENNS"
+      ],
+      "correctAnswer": "WENNS",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "true-false",
+      "text": "Text results like \"Ja\" must be written in quotation marks inside the IF function, otherwise #NAME? appears.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "true-false",
+      "text": "Inside an IF function, AND gives more hits than OR.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "open-ended",
+      "text": "Hotel Schober is a Neukunde and ordered exactly 40,000 bottles. Why does the OR formula (Treuebonus) give \"Ja\" but the AND formula (Gratislieferung) gives \"Nein\"?",
+      "options": [],
+      "correctAnswer": "40,000 >= 40,000 is TRUE. OR needs only one TRUE condition, so \"Ja\". AND also needs Stammkunde, which is FALSE here (Neukunde), so \"Nein\".",
+      "points": 20,
+      "topic": "if-and-or"
+    }
+  ]
+}

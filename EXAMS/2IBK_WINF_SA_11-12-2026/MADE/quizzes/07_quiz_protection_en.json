@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – Protection",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "A number is entered in B3, B4 contains a formula. The formula must not be overwritten. Which protection fits?",
+      "options": [
+        "Protect Sheet, after B4 was unlocked",
+        "Protect Workbook structure, after B3 was unlocked",
+        "File protection with a password to open",
+        "Protect Sheet, after B3 was unlocked"
+      ],
+      "correctAnswer": "Protect Sheet, after B3 was unlocked",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheets must not be deleted or renamed, while cell contents may stay editable. Which protection fits?",
+      "options": [
+        "Protect Sheet, so that all sheets are locked",
+        "File protection with a password to modify",
+        "Protect Workbook structure, cell contents stay editable",
+        "File protection with a password to open"
+      ],
+      "correctAnswer": "Protect Workbook structure, cell contents stay editable",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Strangers must not be able to open the file at all. Which protection fits?",
+      "options": [
+        "File protection with a password to modify",
+        "File protection with a password to open",
+        "Protect Sheet with a password",
+        "Protect Workbook structure with a password"
+      ],
+      "correctAnswer": "File protection with a password to open",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Schutz: B3 = 100 is unlocked, B4 =B3*1.2 is locked, the sheet is protected. You type 250 into B3. What does B4 show?",
+      "options": [
+        "300",
+        "120",
+        "250",
+        "350"
+      ],
+      "correctAnswer": "300",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In which order do you make only cell B3 editable?",
+      "options": [
+        "First protect the sheet, then unlock B3",
+        "Only unlock B3, the sheet does not need to be protected",
+        "Protect the sheet, B3 unlocks itself in the process",
+        "First unlock B3, then protect the sheet"
+      ],
+      "correctAnswer": "First unlock B3, then protect the sheet",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is \"Protect Sheet\" called in German Excel?",
+      "options": [
+        "Arbeitsmappe schützen",
+        "Datei schützen",
+        "Blatt schützen",
+        "Zellen schützen"
+      ],
+      "correctAnswer": "Blatt schützen",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "How does a file that is secured only with a password to modify open without that password?",
+      "options": [
+        "Not at all, the file stays closed",
+        "Read-only, it can be viewed",
+        "Normally, the password is ignored",
+        "With the formulas removed"
+      ],
+      "correctAnswer": "Read-only, it can be viewed",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "true-false",
+      "text": "A forgotten password cannot be recovered.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "true-false",
+      "text": "Protect Workbook structure prevents changes to the contents of locked cells.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "open-ended",
+      "text": "Describe how you unlock the input cell B3 in sheet Schutz and then protect the sheet. Why does the order matter?",
+      "options": [],
+      "correctAnswer": "Select B3. Format Cells (Ctrl + 1) › Protection › untick Locked. Then Review › Protect Sheet. All cells are locked by default, but the lock only works once the sheet is protected. Unlocking without protecting protects nothing. Afterwards B3 can be changed, B4 (formula) is refused.",
+      "points": 20,
+      "topic": "protection"
+    }
+  ]
+}

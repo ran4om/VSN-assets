@@ -1,0 +1,30 @@
+{
+  "vault": "/home/kiarad/.cache/vsn/school-vault",
+  "examNotes": [],
+  "linkedNotes": [],
+  "lessons": [],
+  "books": [
+    {
+      "file": "02 Subjects/WINF/Office-und-Publishing-II-HAK.pdf",
+      "lfsBytes": 152120770
+    },
+    {
+      "file": "02 Subjects/WINF/digiforschool2ibk.pdf",
+      "lfsBytes": 3355361
+    }
+  ],
+  "subjectIndex": [
+    "02 Subjects/WINF/Inhaltsverzeichnis.md",
+    "02 Subjects/WINF/WINF.md"
+  ],
+  "pageRefs": [],
+  "existingVsnAssetsRaw": [],
+  "window": {
+    "since": "2026-10-30",
+    "until": "2026-12-11"
+  },
+  "missing": [
+    "no exam note for this date/subject in 04 Exams — ask the user for the Stoff (topics/pages)",
+    "no lesson notes in the window"
+  ]
+}

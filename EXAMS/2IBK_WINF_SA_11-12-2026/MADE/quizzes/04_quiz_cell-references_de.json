@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – Bezüge und Autoausfüllen",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Bezuege: B2 enthält den MwSt-Satz 20 %. In C5 steht =B5*B2 (ohne Dollarzeichen) und wird nach C6 kopiert. Was steht in C6?",
+      "options": [
+        "=B6*B3",
+        "=B6*B2",
+        "=B6*$B$2",
+        "=B5*B3"
+      ],
+      "correctAnswer": "=B6*B3",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Formel in C5 lässt sich nach unten kopieren und rechnet immer mit dem MwSt-Satz in B2?",
+      "options": [
+        "=B5*B2",
+        "=$B5*$B2",
+        "=B5*$B2",
+        "=B5*$B$2"
+      ],
+      "correctAnswer": "=B5*$B$2",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "G5 enthält =$F5*(1-G$4) und wird nach I8 kopiert. Welche Formel steht dann in I8 und was ergibt sie, wenn F8 = 100 € und I4 = 15 % ist?",
+      "options": [
+        "=$I8*(1-I$4), das Ergebnis ist 0 €",
+        "=$F8*(1-I$8), das Ergebnis ist 100 €",
+        "=$F8*(1-I$4), das Ergebnis ist 85 €",
+        "=$F5*(1-G$4), das Ergebnis ist 9,50 €"
+      ],
+      "correctAnswer": "=$F8*(1-I$4), das Ergebnis ist 85 €",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Du kopierst eine Formel von G5 nach I8. Was wird aus den Bezügen $B$2, $F5 und G$4?",
+      "options": [
+        "$B$2 bleibt, $F5 wird $I8, G$4 wird I$8",
+        "$B$2 bleibt, $F5 wird $F8, G$4 wird I$4",
+        "$B$2 wird $D$5, $F5 wird $F8, G$4 wird I$4",
+        "$B$2 bleibt, $F5 bleibt $F5, G$4 wird I$8"
+      ],
+      "correctAnswer": "$B$2 bleibt, $F5 wird $F8, G$4 wird I$4",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Was passiert, wenn du in einem Bezug A1 mehrmals F4 drückst?",
+      "options": [
+        "A1 → $A$1 → A$1 → $A1 → A1",
+        "A1 → $A$1 → $A1 → A$1 → A1",
+        "A1 → A$1 → $A$1 → $A1 → A1",
+        "A1 → $A1 → A$1 → $A$1 → A1"
+      ],
+      "correctAnswer": "A1 → $A$1 → A$1 → $A1 → A1",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Autoausfuellen: B4 = 5 und B5 = 10 werden markiert und bis Zeile 15 gezogen. Was steht in B15?",
+      "options": [
+        "55",
+        "120",
+        "10",
+        "60"
+      ],
+      "correctAnswer": "60",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"absoluter Bezug\" im englischen Excel?",
+      "options": [
+        "relative reference",
+        "mixed reference",
+        "absolute reference",
+        "fixed address"
+      ],
+      "correctAnswer": "absolute reference",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine einzelne Zahl wie 5 wird beim Ziehen am Ausfüllkästchen nur kopiert und nicht zu 6, 7, 8 fortgesetzt.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "true-false",
+      "text": "Der gemischte Bezug $F5 fixiert die Zeile 5.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "open-ended",
+      "text": "Erkläre die drei Bezugsarten (relativ, absolut, gemischt) mit je einem Beispiel und sage, was beim Kopieren passiert.",
+      "options": [],
+      "correctAnswer": "Relativ (B5): wandert beim Kopieren mit, aus =B5+C5 in D5 wird in D6 =B6+C6. Absolut ($B$2): ändert sich nie, das Dollarzeichen fixiert Spalte und Zeile, zum Beispiel der MwSt-Satz. Gemischt ($F5 oder G$4): fixiert nur einen Teil, $F5 fixiert die Spalte F, G$4 die Zeile 4, nützlich für Tabellen, die in zwei Richtungen rechnen, zum Beispiel =$F5*(1-G$4).",
+      "points": 20,
+      "topic": "cell-references"
+    }
+  ]
+}

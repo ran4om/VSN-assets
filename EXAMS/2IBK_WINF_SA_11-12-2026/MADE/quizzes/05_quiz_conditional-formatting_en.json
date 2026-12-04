@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – Conditional Formatting",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "The rule =$B4>=$F$2 is applied to A4:B15. Why is it $B4 and not B4 or $B$4?",
+      "options": [
+        "The row is fixed and the column relative, so all rows check the same value from B",
+        "The column is fixed and the row relative, so each row checks its own value from B in both columns",
+        "Both are fixed, so the rule stays exactly the same for every cell of the range",
+        "The dollar sign protects cell B4 from being overwritten by the rule"
+      ],
+      "correctAnswer": "The column is fixed and the row relative, so each row checks its own value from B in both columns",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "F2 holds the target quantity 40,000, the rule =$B4>=$F$2 marks 4 months (Juni to September). F2 is changed to 35,000. How many months are pink afterwards?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "6",
+      "points": 15,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The highlighting must adapt when F2 is changed. Which rule is correct?",
+      "options": [
+        "=$B4>=40000",
+        "=$B4>=F2",
+        "=B4>=$F$2",
+        "=$B4>=$F$2"
+      ],
+      "correctAnswer": "=$B4>=$F$2",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which conditional formatting draws a bar in each cell, where a longer bar means a larger value?",
+      "options": [
+        "Color Scales",
+        "New Rule",
+        "Data Bars",
+        "Manage Rules"
+      ],
+      "correctAnswer": "Data Bars",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Farbskala, Red-Yellow-Green scale: Enns Q1 (15) is the smallest, Linz Q3 (78) the largest value. Which colours do the two cells have?",
+      "options": [
+        "Enns green, Linz red",
+        "Enns red, Linz green",
+        "Enns yellow, Linz green",
+        "Enns red, Linz yellow"
+      ],
+      "correctAnswer": "Enns red, Linz green",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which German term means \"Data Bars\"?",
+      "options": [
+        "Datenbalken",
+        "Farbskalen",
+        "Datenreihen",
+        "Balkendiagramm"
+      ],
+      "correctAnswer": "Datenbalken",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which path leads to a rule with a formula?",
+      "options": [
+        "Data › Data Validation › New Rule › Use a formula to determine which cells to format",
+        "Review › Conditional Formatting › New Rule › Use a formula to determine which cells to format",
+        "Home › Format Cells › New Rule › Use a formula to determine which cells to format",
+        "Home › Conditional Formatting › New Rule › Use a formula to determine which cells to format"
+      ],
+      "correctAnswer": "Home › Conditional Formatting › New Rule › Use a formula to determine which cells to format",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "true-false",
+      "text": "With \"Manage Rules\" you can edit or delete existing conditional formatting rules.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "true-false",
+      "text": "A rule with the fixed number 40000 instead of $F$2 adapts automatically when F2 is changed.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "open-ended",
+      "text": "Describe the steps to highlight in pink all rows A4:B15 of sheet Bedingt in which the value in column B is at least as large as the target quantity in F2.",
+      "options": [],
+      "correctAnswer": "Select A4:B15. Home › Conditional Formatting › New Rule › Use a formula to determine which cells to format. Enter the rule =$B4>=$F$2 and choose a pink fill. $F$2 is absolute so every row uses the same target and the highlighting follows when F2 changes. $B4 fixes the column, the row stays relative. Result at 40,000: Juni to September (4 months).",
+      "points": 20,
+      "topic": "conditional-formatting"
+    }
+  ]
+}

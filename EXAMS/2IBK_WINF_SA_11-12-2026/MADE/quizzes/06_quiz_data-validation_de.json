@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – Datenüberprüfung",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "In C4:C8 sind nur ganze Zahlen zwischen 1 und 500 erlaubt (Fehlermeldung Stopp). Welche Eingabe wird abgelehnt?",
+      "options": [
+        "120",
+        "500",
+        "12,5",
+        "250"
+      ],
+      "correctAnswer": "12,5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Bei welchen Fehlermeldungstypen kann der falsche Wert trotzdem in der Zelle bleiben?",
+      "options": [
+        "Nur bei Stopp",
+        "Bei Warnung und Information",
+        "Bei Stopp und Warnung",
+        "Bei keinem Typ"
+      ],
+      "correctAnswer": "Bei Warnung und Information",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der Wert 900 darf in C6 keinesfalls stehen bleiben. Welchen Fehlermeldungstyp wählst du?",
+      "options": [
+        "Stopp",
+        "Warnung",
+        "Information",
+        "Eingabemeldung"
+      ],
+      "correctAnswer": "Stopp",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie gibst du im deutschen Excel eine Dropdownliste mit Stammkunde und Neukunde als Quelle ein?",
+      "options": [
+        "Stammkunde,Neukunde",
+        "Stammkunde Neukunde",
+        "Stammkunde|Neukunde",
+        "Stammkunde;Neukunde"
+      ],
+      "correctAnswer": "Stammkunde;Neukunde",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Mit welcher Einstellung erlaubst du in einer Zelle nur die Noten 1 bis 5?",
+      "options": [
+        "Dezimal, zwischen, Minimum 1, Maximum 5",
+        "Textlänge, zwischen, Minimum 1, Maximum 5",
+        "Ganze Zahl, zwischen, Minimum 1, Maximum 5",
+        "Ganze Zahl, nicht zwischen, Minimum 1, Maximum 5"
+      ],
+      "correctAnswer": "Ganze Zahl, zwischen, Minimum 1, Maximum 5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"Datenüberprüfung\" im englischen Excel?",
+      "options": [
+        "Data Verification",
+        "Data Validation",
+        "Data Protection",
+        "Data Review"
+      ],
+      "correctAnswer": "Data Validation",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche drei Registerkarten hat der Dialog Datenüberprüfung?",
+      "options": [
+        "Einstellungen, Eingabemeldung, Fehlermeldung",
+        "Einstellungen, Warnung, Stopp",
+        "Zulassen, Quelle, Fehlermeldung",
+        "Eingabemeldung, Fehlermeldung, Schutz"
+      ],
+      "correctAnswer": "Einstellungen, Eingabemeldung, Fehlermeldung",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Eingabemeldung erscheint, sobald die Zelle markiert ist, eine Fehlermeldung erst nach einer falschen Eingabe.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "Wird \"Stammkundin\" in eine Zelle mit der Liste Stammkunde;Neukunde und Fehlertyp Stopp getippt, wird die Eingabe akzeptiert, weil sie ähnlich aussieht.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "open-ended",
+      "text": "Richte die Datenüberprüfung für C4:C8 ein: nur ganze Zahlen von 1 bis 500, bei falscher Eingabe eine Stopp-Meldung mit dem Titel \"Ungültige Menge\". Beschreibe Weg und Einstellungen.",
+      "options": [],
+      "correctAnswer": "C4:C8 markieren. Daten › Datenüberprüfung. Registerkarte Einstellungen: Zulassen = Ganze Zahl, Daten = zwischen, Minimum 1, Maximum 500. Registerkarte Fehlermeldung: Typ Stopp, Titel \"Ungültige Menge\", Text \"Bitte eine ganze Zahl von 1 bis 500 eingeben.\" Danach werden 0, 900 und 12,5 blockiert, 120 und 500 sind erlaubt.",
+      "points": 20,
+      "topic": "data-validation"
+    }
+  ]
+}

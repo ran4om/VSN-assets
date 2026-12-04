@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – Verschachtelte WENN",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Eine Formel soll 5 verschiedene Ergebnisse liefern. Wie viele WENN braucht die verschachtelte Formel?",
+      "options": [
+        "5 WENN, also 5 schließende Klammern",
+        "3 WENN, also 3 schließende Klammern",
+        "4 WENN, also 4 schließende Klammern",
+        "6 WENN, also 6 schließende Klammern"
+      ],
+      "correctAnswer": "4 WENN, also 4 schließende Klammern",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Tabelle G4:H6: Kinderfilm 12, Jugendfilm 18, nicht jugendfrei 18. In C4 steht =WENN(B4<=$H$4;$G$4;WENN(B4<$H$5;$G$5;$G$6)). Der Film hat in B4 das Alter 18. Was zeigt C4?",
+      "options": [
+        "Jugendfilm",
+        "nicht jugendfrei",
+        "Kinderfilm",
+        "#NV"
+      ],
+      "correctAnswer": "nicht jugendfrei",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Heizkosten ab 30 m² 56 €, ab 55 m² 78 €, ab 75 m² 109 €, ab 95 m² 130 €, ab 125 m² 168 € stehen in B16:C20. In C3 stehen 56 m². Welchen Betrag liefert =WENN(C3>=$B$20;$C$20;WENN(C3>=$B$19;$C$19;WENN(C3>=$B$18;$C$18;WENN(C3>=$B$17;$C$17;$C$16))))?",
+      "options": [
+        "78 €",
+        "56 €",
+        "109 €",
+        "130 €"
+      ],
+      "correctAnswer": "78 €",
+      "points": 15,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Warum steht in der Film-Formel B4<=12 vor B4<18?",
+      "options": [
+        "Excel prüft alle Bedingungen und nimmt am Ende das letzte WAHRE Ergebnis",
+        "Excel verlangt, dass Prüfungen immer mit der kleinsten Zahl der Tabelle beginnen",
+        "Excel führt Prüfungen mit <= grundsätzlich früher aus als Prüfungen mit <",
+        "Excel stoppt bei der ersten WAHREN Prüfung, Alter 12 wäre sonst schon \"unter 18\""
+      ],
+      "correctAnswer": "Excel stoppt bei der ersten WAHREN Prüfung, Alter 12 wäre sonst schon \"unter 18\"",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Du schreibst eine verschachtelte WENN für eine \"ab\"-Tabelle mit >=. Womit beginnst du?",
+      "options": [
+        "Mit der kleinsten Grenze, danach aufsteigend",
+        "Mit der mittleren Grenze, danach nach außen",
+        "Mit der größten Grenze, danach absteigend",
+        "Die Reihenfolge ist egal, Excel prüft alle gleichzeitig"
+      ],
+      "correctAnswer": "Mit der größten Grenze, danach absteigend",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die SA verlangt eine \"verschachtelte WENN-Funktion\". Was schreibst du?",
+      "options": [
+        "Eine WENNS, weil sie dieselben Ergebnisse liefert",
+        "Eine verschachtelte WENN, auch wenn WENNS dasselbe Ergebnis liefert",
+        "Eine WENN mit ODER, weil sie mehrere Fälle abdeckt",
+        "Eine WENN mit UND, weil sie mehrere Fälle abdeckt"
+      ],
+      "correctAnswer": "Eine verschachtelte WENN, auch wenn WENNS dasselbe Ergebnis liefert",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"verschachtelte WENN-Funktion\" im Englischen?",
+      "options": [
+        "nested IF",
+        "IFS",
+        "IF-OR",
+        "stacked IF"
+      ],
+      "correctAnswer": "nested IF",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "true-false",
+      "text": "Bei einer verschachtelten WENN mit <= beginnt man mit der größten Grenze.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "true-false",
+      "text": "Für die Filmkategorien liefern die verschachtelte WENN und WENNS dieselben Ergebnisse.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "open-ended",
+      "text": "Schreibe für die Heizkosten (Tabelle B16:C20: ab 30 m² 56 €, ab 55 m² 78 €, ab 75 m² 109 €, ab 95 m² 130 €, ab 125 m² 168 €; Fläche in C3) die verschachtelte WENN-Formel mit fixierten Tabellenzellen. Begründe die Reihenfolge.",
+      "options": [],
+      "correctAnswer": "=WENN(C3>=$B$20;$C$20;WENN(C3>=$B$19;$C$19;WENN(C3>=$B$18;$C$18;WENN(C3>=$B$17;$C$17;$C$16)))). Die Formel verwendet >=, also beginnt sie mit der größten Grenze, denn Excel nimmt die erste WAHRE Prüfung. 5 Ergebnisse = 4 WENN = 4 schließende Klammern. Die Dollarzeichen fixieren die Tabelle, damit die Formel kopierbar ist.",
+      "points": 25,
+      "topic": "nested-if"
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – Gesamtquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Gratislieferung gibt es bei mindestens 40000 Flaschen (C4) und Stammkunde (B4). Welche Formel ist richtig?",
+      "options": [
+        "=WENN(ODER(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+        "=WENN(UND(C4>40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+        "=UND(WENN(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+        "=WENN(UND(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")"
+      ],
+      "correctAnswer": "=WENN(UND(C4>=40000;B4=\"Stammkunde\");\"Ja\";\"Nein\")",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Tabelle G4:H6: Kinderfilm 12, Jugendfilm 18, nicht jugendfrei 18. In C4 steht =WENN(B4<=$H$4;$G$4;WENN(B4<$H$5;$G$5;$G$6)). Der Film hat in B4 das Alter 18. Was zeigt C4?",
+      "options": [
+        "Jugendfilm",
+        "nicht jugendfrei",
+        "Kinderfilm",
+        "#NV"
+      ],
+      "correctAnswer": "nicht jugendfrei",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt XVERWEIS: Spalte A = Art.-Nr., Spalte B = Artikelname. Zu einem Namen soll die Nummer gefunden werden, die LINKS vom Namen steht. Welche Funktion passt?",
+      "options": [
+        "SVERWEIS, weil die Tabelle nach unten läuft",
+        "WVERWEIS, weil die Nummer in einer anderen Spalte steht",
+        "SVERWEIS, weil Excel automatisch nach links sucht",
+        "XVERWEIS, weil die Suchspalte nicht die erste sein muss"
+      ],
+      "correctAnswer": "XVERWEIS, weil die Suchspalte nicht die erste sein muss",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Bezuege: B2 enthält den MwSt-Satz 20 %. In C5 steht =B5*B2 (ohne Dollarzeichen) und wird nach C6 kopiert. Was steht in C6?",
+      "options": [
+        "=B6*B3",
+        "=B6*B2",
+        "=B6*$B$2",
+        "=B5*B3"
+      ],
+      "correctAnswer": "=B6*B3",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Regel =$B4>=$F$2 wird auf A4:B15 angewendet. Warum steht $B4 und nicht B4 oder $B$4?",
+      "options": [
+        "Die Zeile ist fix und die Spalte relativ, so prüfen alle Zeilen denselben Wert aus B",
+        "Die Spalte ist fix und die Zeile relativ, so prüft jede Zeile in beiden Spalten ihren Wert aus B",
+        "Beides ist fix, so bleibt die Regel für jede Zelle des Bereichs genau gleich",
+        "Das Dollarzeichen schützt die Zelle B4 davor, von der Regel überschrieben zu werden"
+      ],
+      "correctAnswer": "Die Spalte ist fix und die Zeile relativ, so prüft jede Zeile in beiden Spalten ihren Wert aus B",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In C4:C8 sind nur ganze Zahlen zwischen 1 und 500 erlaubt (Fehlermeldung Stopp). Welche Eingabe wird abgelehnt?",
+      "options": [
+        "120",
+        "500",
+        "12,5",
+        "250"
+      ],
+      "correctAnswer": "12,5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In B3 wird eine Zahl eingegeben, in B4 steht eine Formel. Die Formel darf nicht überschrieben werden. Welcher Schutz passt?",
+      "options": [
+        "Blattschutz, nachdem B4 entsperrt wurde",
+        "Arbeitsmappenschutz, nachdem B3 entsperrt wurde",
+        "Dateischutz mit Kennwort zum Öffnen",
+        "Blattschutz, nachdem B3 entsperrt wurde"
+      ],
+      "correctAnswer": "Blattschutz, nachdem B3 entsperrt wurde",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sechs Kunden (Kundenart, Menge): Stammkunde 52.000; Neukunde 61.000; Stammkunde 18.500; Neukunde 9.800; Stammkunde 44.000; Neukunde 40.000. Wie oft erscheint \"Ja\" bei der UND-Formel (mindestens 40.000 Flaschen UND Stammkunde) und wie oft bei der ODER-Formel (mindestens 40.000 Flaschen ODER Stammkunde)?",
+      "options": [
+        "UND 5-mal, ODER 2-mal",
+        "UND 2-mal, ODER 6-mal",
+        "UND 2-mal, ODER 5-mal",
+        "UND 3-mal, ODER 5-mal"
+      ],
+      "correctAnswer": "UND 2-mal, ODER 5-mal",
+      "points": 15,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Heizkosten ab 30 m² 56 €, ab 55 m² 78 €, ab 75 m² 109 €, ab 95 m² 130 €, ab 125 m² 168 € stehen in B16:C20. In C3 stehen 56 m². Welchen Betrag liefert =WENN(C3>=$B$20;$C$20;WENN(C3>=$B$19;$C$19;WENN(C3>=$B$18;$C$18;WENN(C3>=$B$17;$C$17;$C$16))))?",
+      "options": [
+        "78 €",
+        "56 €",
+        "109 €",
+        "130 €"
+      ],
+      "correctAnswer": "78 €",
+      "points": 15,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In H4:I8 steht: ab 30 m² 56 €, ab 55 m² 78 €, ab 75 m² 109 €, ab 95 m² 130 €, ab 125 m² 168 €. Was liefert =SVERWEIS(B4;$H$4:$I$8;2;WAHR), wenn B4 100 m² enthält?",
+      "options": [
+        "168 €, weil Excel auf den nächsten größeren Wert aufrundet",
+        "130 €, weil 95 der größte Wert ≤ 100 ist",
+        "#NV, weil es keine Zeile 100 gibt",
+        "100 €, weil Excel den Suchwert zurückgibt"
+      ],
+      "correctAnswer": "130 €, weil 95 der größte Wert ≤ 100 ist",
+      "points": 15,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "G5 enthält =$F5*(1-G$4) und wird nach I8 kopiert. Welche Formel steht dann in I8 und was ergibt sie, wenn F8 = 100 € und I4 = 15 % ist?",
+      "options": [
+        "=$I8*(1-I$4), das Ergebnis ist 0 €",
+        "=$F8*(1-I$8), das Ergebnis ist 100 €",
+        "=$F8*(1-I$4), das Ergebnis ist 85 €",
+        "=$F5*(1-G$4), das Ergebnis ist 9,50 €"
+      ],
+      "correctAnswer": "=$F8*(1-I$4), das Ergebnis ist 85 €",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In F2 steht die Zielmenge 40.000, die Regel =$B4>=$F$2 markiert 4 Monate (Juni bis September). F2 wird auf 35.000 geändert. Wie viele Monate sind danach rosa?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "6",
+      "points": 15,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Bei welchen Fehlermeldungstypen kann der falsche Wert trotzdem in der Zelle bleiben?",
+      "options": [
+        "Nur bei Stopp",
+        "Bei Warnung und Information",
+        "Bei Stopp und Warnung",
+        "Bei keinem Typ"
+      ],
+      "correctAnswer": "Bei Warnung und Information",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Fremde dürfen die Datei gar nicht öffnen. Welcher Schutz passt?",
+      "options": [
+        "Dateischutz mit Kennwort zum Ändern",
+        "Dateischutz mit Kennwort zum Öffnen",
+        "Blattschutz mit Kennwort",
+        "Arbeitsmappenschutz mit Kennwort"
+      ],
+      "correctAnswer": "Dateischutz mit Kennwort zum Öffnen",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Was bewirkt UND innerhalb einer WENN-Funktion?",
+      "options": [
+        "Sie ist erweitert: Eine WAHRE Bedingung genügt, es gibt mehr Treffer",
+        "Sie ist einschränkend: Alle Bedingungen müssen WAHR sein, es gibt weniger Treffer",
+        "Sie ist einschränkend: Eine WAHRE Bedingung genügt, es gibt weniger Treffer",
+        "Sie ist erweitert: Alle Bedingungen müssen WAHR sein, es gibt mehr Treffer"
+      ],
+      "correctAnswer": "Sie ist einschränkend: Alle Bedingungen müssen WAHR sein, es gibt weniger Treffer",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Du schreibst eine verschachtelte WENN für eine \"ab\"-Tabelle mit >=. Womit beginnst du?",
+      "options": [
+        "Mit der kleinsten Grenze, danach aufsteigend",
+        "Mit der mittleren Grenze, danach nach außen",
+        "Mit der größten Grenze, danach absteigend",
+        "Die Reihenfolge ist egal, Excel prüft alle gleichzeitig"
+      ],
+      "correctAnswer": "Mit der größten Grenze, danach absteigend",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welches 4. Argument passt zu Tarifnamen wie \"Flower 7\"?",
+      "options": [
+        "FALSCH, weil der Name exakt gefunden werden muss",
+        "WAHR, weil Text immer ungefähr gesucht wird",
+        "WAHR, weil das Weglassen sonst einen Fehler ergibt",
+        "FALSCH, weil sonst die Tabelle sortiert werden muss"
+      ],
+      "correctAnswer": "FALSCH, weil der Name exakt gefunden werden muss",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Du kopierst eine Formel von G5 nach I8. Was wird aus den Bezügen $B$2, $F5 und G$4?",
+      "options": [
+        "$B$2 bleibt, $F5 wird $I8, G$4 wird I$8",
+        "$B$2 bleibt, $F5 wird $F8, G$4 wird I$4",
+        "$B$2 wird $D$5, $F5 wird $F8, G$4 wird I$4",
+        "$B$2 bleibt, $F5 bleibt $F5, G$4 wird I$8"
+      ],
+      "correctAnswer": "$B$2 bleibt, $F5 wird $F8, G$4 wird I$4",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Farbskala, Skala Rot-Gelb-Grün: Enns Q1 (15) ist der kleinste, Linz Q3 (78) der größte Wert. Welche Farben haben die beiden Zellen?",
+      "options": [
+        "Enns grün, Linz rot",
+        "Enns rot, Linz grün",
+        "Enns gelb, Linz grün",
+        "Enns rot, Linz gelb"
+      ],
+      "correctAnswer": "Enns rot, Linz grün",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie gibst du im deutschen Excel eine Dropdownliste mit Stammkunde und Neukunde als Quelle ein?",
+      "options": [
+        "Stammkunde,Neukunde",
+        "Stammkunde Neukunde",
+        "Stammkunde|Neukunde",
+        "Stammkunde;Neukunde"
+      ],
+      "correctAnswer": "Stammkunde;Neukunde",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Schutz: B3 = 100 ist entsperrt, B4 =B3*1,2 ist gesperrt, das Blatt ist geschützt. Du tippst in B3 die Zahl 250. Was zeigt B4?",
+      "options": [
+        "300",
+        "120",
+        "250",
+        "350"
+      ],
+      "correctAnswer": "300",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt WENNS im englischen Excel?",
+      "options": [
+        "IFELSE",
+        "IFTHEN",
+        "ELSEIF",
+        "IFS"
+      ],
+      "correctAnswer": "IFS",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"verschachtelte WENN-Funktion\" im Englischen?",
+      "options": [
+        "nested IF",
+        "IFS",
+        "IF-OR",
+        "stacked IF"
+      ],
+      "correctAnswer": "nested IF",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt SVERWEIS im englischen Excel?",
+      "options": [
+        "HLOOKUP",
+        "VLOOKUP",
+        "XLOOKUP",
+        "VSEARCH"
+      ],
+      "correctAnswer": "VLOOKUP",
+      "points": 5,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"absoluter Bezug\" im englischen Excel?",
+      "options": [
+        "relative reference",
+        "mixed reference",
+        "absolute reference",
+        "fixed address"
+      ],
+      "correctAnswer": "absolute reference",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"Datenbalken\" im englischen Excel?",
+      "options": [
+        "Data Bars",
+        "Bar Charts",
+        "Color Scales",
+        "Data Lines"
+      ],
+      "correctAnswer": "Data Bars",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Mit welcher Einstellung erlaubst du in einer Zelle nur die Noten 1 bis 5?",
+      "options": [
+        "Dezimal, zwischen, Minimum 1, Maximum 5",
+        "Textlänge, zwischen, Minimum 1, Maximum 5",
+        "Ganze Zahl, zwischen, Minimum 1, Maximum 5",
+        "Ganze Zahl, nicht zwischen, Minimum 1, Maximum 5"
+      ],
+      "correctAnswer": "Ganze Zahl, zwischen, Minimum 1, Maximum 5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"Blatt schützen\" im englischen Excel?",
+      "options": [
+        "Lock Sheet",
+        "Secure Sheet",
+        "Protect Sheet",
+        "Freeze Sheet"
+      ],
+      "correctAnswer": "Protect Sheet",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "true-false",
+      "text": "Textergebnisse wie \"Ja\" müssen in der WENN-Funktion in Anführungszeichen stehen, sonst erscheint #NAME?.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "true-false",
+      "text": "Für die Filmkategorien liefern die verschachtelte WENN und WENNS dieselben Ergebnisse.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Wohnung hat 25 m². Der SVERWEIS mit WAHR in der Heizkostentabelle (erste Zeile: ab 30 m²) liefert 56 €.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "true-false",
+      "text": "Der gemischte Bezug $F5 fixiert die Zeile 5.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Regel mit der fixen Zahl 40000 statt $F$2 passt sich automatisch an, wenn F2 geändert wird.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"Datenüberprüfung\" im englischen Excel?",
+      "options": [
+        "Data Verification",
+        "Data Validation",
+        "Data Protection",
+        "Data Review"
+      ],
+      "correctAnswer": "Data Validation",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "Ein vergessenes Kennwort lässt sich nicht wiederherstellen.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "open-ended",
+      "text": "Hotel Schober ist Neukunde und hat genau 40.000 Flaschen bestellt. Warum ergibt die ODER-Formel (Treuebonus) \"Ja\", die UND-Formel (Gratislieferung) aber \"Nein\"?",
+      "options": [],
+      "correctAnswer": "40.000 >= 40.000 ist WAHR. ODER braucht nur eine WAHRE Bedingung, also \"Ja\". UND braucht zusätzlich Stammkunde, das ist hier FALSCH (Neukunde), also \"Nein\".",
+      "points": 20,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "open-ended",
+      "text": "Schreibe für die Heizkosten (Tabelle B16:C20: ab 30 m² 56 €, ab 55 m² 78 €, ab 75 m² 109 €, ab 95 m² 130 €, ab 125 m² 168 €; Fläche in C3) die verschachtelte WENN-Formel mit fixierten Tabellenzellen. Begründe die Reihenfolge.",
+      "options": [],
+      "correctAnswer": "=WENN(C3>=$B$20;$C$20;WENN(C3>=$B$19;$C$19;WENN(C3>=$B$18;$C$18;WENN(C3>=$B$17;$C$17;$C$16)))). Die Formel verwendet >=, also beginnt sie mit der größten Grenze, denn Excel nimmt die erste WAHRE Prüfung. 5 Ergebnisse = 4 WENN = 4 schließende Klammern. Die Dollarzeichen fixieren die Tabelle, damit die Formel kopierbar ist.",
+      "points": 25,
+      "topic": "nested-if"
+    },
+    {
+      "type": "open-ended",
+      "text": "Erkläre den Unterschied zwischen WAHR und FALSCH im 4. Argument von SVERWEIS und sage, wann du welches verwendest.",
+      "options": [],
+      "correctAnswer": "WAHR = ungefähre Übereinstimmung: findet den größten Wert ≤ Suchkriterium, die erste Spalte muss aufsteigend sortiert sein, für \"ab\"-Tabellen (ab m², ab Stock). Lässt man das Argument weg, gilt WAHR. Bei unsortierter Tabelle gibt es falsche Werte ohne Fehler. FALSCH = genaue Übereinstimmung: findet genau das Suchkriterium, beliebige Reihenfolge, für Namen, Artikelnummern, Tarife. Nicht in der Tabelle → #NV.",
+      "points": 20,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "open-ended",
+      "text": "Erkläre die drei Bezugsarten (relativ, absolut, gemischt) mit je einem Beispiel und sage, was beim Kopieren passiert.",
+      "options": [],
+      "correctAnswer": "Relativ (B5): wandert beim Kopieren mit, aus =B5+C5 in D5 wird in D6 =B6+C6. Absolut ($B$2): ändert sich nie, das Dollarzeichen fixiert Spalte und Zeile, zum Beispiel der MwSt-Satz. Gemischt ($F5 oder G$4): fixiert nur einen Teil, $F5 fixiert die Spalte F, G$4 die Zeile 4, nützlich für Tabellen, die in zwei Richtungen rechnen, zum Beispiel =$F5*(1-G$4).",
+      "points": 20,
+      "topic": "cell-references"
+    },
+    {
+      "type": "open-ended",
+      "text": "Beschreibe die Schritte, um in Blatt Bedingt alle Zeilen A4:B15 rosa zu markieren, in denen der Wert in Spalte B mindestens so groß ist wie die Zielmenge in F2.",
+      "options": [],
+      "correctAnswer": "A4:B15 markieren. Start › Bedingte Formatierung › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden. Regel =$B4>=$F$2 eingeben und eine rosa Füllung wählen. $F$2 ist absolut, damit jede Zeile dasselbe Ziel nimmt und die Markierung bei Änderung von F2 mitgeht. $B4 fixiert die Spalte, die Zeile bleibt relativ. Ergebnis bei 40.000: Juni bis September (4 Monate).",
+      "points": 20,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Eingabemeldung erscheint, sobald die Zelle markiert ist, eine Fehlermeldung erst nach einer falschen Eingabe.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "Der Arbeitsmappenschutz verhindert Änderungen an den Inhalten gesperrter Zellen.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "protection"
+    }
+  ]
+}

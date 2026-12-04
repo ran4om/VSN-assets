@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – Cell References and AutoFill",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Bezuege: B2 holds the VAT rate 20 %. C5 contains =B5*B2 (without dollar signs) and is copied to C6. What is in C6?",
+      "options": [
+        "=B6*B3",
+        "=B6*B2",
+        "=B6*$B$2",
+        "=B5*B3"
+      ],
+      "correctAnswer": "=B6*B3",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which formula in C5 can be copied down and always calculates with the VAT rate in B2?",
+      "options": [
+        "=B5*B2",
+        "=$B5*$B2",
+        "=B5*$B2",
+        "=B5*$B$2"
+      ],
+      "correctAnswer": "=B5*$B$2",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "G5 contains =$F5*(1-G$4) and is copied to I8. Which formula is then in I8 and what does it give if F8 = 100 € and I4 = 15 %?",
+      "options": [
+        "=$I8*(1-I$4), the result is 0 €",
+        "=$F8*(1-I$8), the result is 100 €",
+        "=$F8*(1-I$4), the result is 85 €",
+        "=$F5*(1-G$4), the result is 9.50 €"
+      ],
+      "correctAnswer": "=$F8*(1-I$4), the result is 85 €",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "You copy a formula from G5 to I8. What do the references $B$2, $F5 and G$4 become?",
+      "options": [
+        "$B$2 stays, $F5 becomes $I8, G$4 becomes I$8",
+        "$B$2 stays, $F5 becomes $F8, G$4 becomes I$4",
+        "$B$2 becomes $D$5, $F5 becomes $F8, G$4 becomes I$4",
+        "$B$2 stays, $F5 stays $F5, G$4 becomes I$8"
+      ],
+      "correctAnswer": "$B$2 stays, $F5 becomes $F8, G$4 becomes I$4",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What happens when you press F4 several times in a reference A1?",
+      "options": [
+        "A1 → $A$1 → A$1 → $A1 → A1",
+        "A1 → $A$1 → $A1 → A$1 → A1",
+        "A1 → A$1 → $A$1 → $A1 → A1",
+        "A1 → $A1 → A$1 → $A$1 → A1"
+      ],
+      "correctAnswer": "A1 → $A$1 → A$1 → $A1 → A1",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Autoausfuellen: B4 = 5 and B5 = 10 are selected and dragged down to row 15. What is in B15?",
+      "options": [
+        "55",
+        "120",
+        "10",
+        "60"
+      ],
+      "correctAnswer": "60",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which German term means \"absolute reference\"?",
+      "options": [
+        "relativer Bezug",
+        "gemischter Bezug",
+        "absoluter Bezug",
+        "fester Verweis"
+      ],
+      "correctAnswer": "absoluter Bezug",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "true-false",
+      "text": "A single number like 5 is only copied when you drag the fill handle and not continued as 6, 7, 8.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "true-false",
+      "text": "The mixed reference $F5 fixes row 5.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "open-ended",
+      "text": "Explain the three reference types (relative, absolute, mixed) with one example each and say what happens when copying.",
+      "options": [],
+      "correctAnswer": "Relative (B5): shifts when copied, =B5+C5 in D5 becomes =B6+C6 in D6. Absolute ($B$2): never changes, the dollar signs fix column and row, for example the VAT rate. Mixed ($F5 or G$4): fixes only one part, $F5 fixes column F, G$4 fixes row 4, useful for tables that calculate in two directions, for example =$F5*(1-G$4).",
+      "points": 20,
+      "topic": "cell-references"
+    }
+  ]
+}

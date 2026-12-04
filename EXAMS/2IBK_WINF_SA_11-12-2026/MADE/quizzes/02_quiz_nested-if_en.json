@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – Nested IF",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "A formula must return 5 different results. How many IFs does the nested formula need?",
+      "options": [
+        "5 IFs, so 5 closing brackets",
+        "3 IFs, so 3 closing brackets",
+        "4 IFs, so 4 closing brackets",
+        "6 IFs, so 6 closing brackets"
+      ],
+      "correctAnswer": "4 IFs, so 4 closing brackets",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Table G4:H6: Kinderfilm 12, Jugendfilm 18, nicht jugendfrei 18. C4 contains =IF(B4<=$H$4,$G$4,IF(B4<$H$5,$G$5,$G$6)). The film has age 18 in B4. What does C4 show?",
+      "options": [
+        "Jugendfilm",
+        "nicht jugendfrei",
+        "Kinderfilm",
+        "#N/A"
+      ],
+      "correctAnswer": "nicht jugendfrei",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Heating costs from 30 m² 56 €, from 55 m² 78 €, from 75 m² 109 €, from 95 m² 130 €, from 125 m² 168 € are in B16:C20. C3 contains 56 m². Which amount does =IF(C3>=$B$20,$C$20,IF(C3>=$B$19,$C$19,IF(C3>=$B$18,$C$18,IF(C3>=$B$17,$C$17,$C$16)))) return?",
+      "options": [
+        "78 €",
+        "56 €",
+        "109 €",
+        "130 €"
+      ],
+      "correctAnswer": "78 €",
+      "points": 15,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Why does B4<=12 come before B4<18 in the film formula?",
+      "options": [
+        "Excel checks all conditions and takes the last TRUE result at the end",
+        "Excel demands that tests always start with the smallest number in the table",
+        "Excel always runs tests with <= earlier than tests with <",
+        "Excel stops at the first TRUE test, otherwise age 12 would already count as \"under 18\""
+      ],
+      "correctAnswer": "Excel stops at the first TRUE test, otherwise age 12 would already count as \"under 18\"",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "You write a nested IF for a \"from\" table that uses >=. Where do you start?",
+      "options": [
+        "With the smallest limit, then upwards",
+        "With the middle limit, then outwards",
+        "With the largest limit, then downwards",
+        "The order does not matter, Excel checks all at once"
+      ],
+      "correctAnswer": "With the largest limit, then downwards",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The SA asks for a \"verschachtelte WENN-Funktion\". What do you write?",
+      "options": [
+        "An IFS, because it gives the same results",
+        "A nested IF, even though IFS gives the same result",
+        "An IF with OR, because it covers several cases",
+        "An IF with AND, because it covers several cases"
+      ],
+      "correctAnswer": "A nested IF, even though IFS gives the same result",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which German term means \"nested IF\"?",
+      "options": [
+        "verschachtelte WENN-Funktion",
+        "WENNS-Funktion",
+        "WENN-ODER-Funktion",
+        "geteilte WENN-Funktion"
+      ],
+      "correctAnswer": "verschachtelte WENN-Funktion",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "true-false",
+      "text": "In a nested IF with <= you start with the largest limit.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "true-false",
+      "text": "For the film categories the nested IF and IFS give the same results.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "open-ended",
+      "text": "For the heating costs (table B16:C20: from 30 m² 56 €, from 55 m² 78 €, from 75 m² 109 €, from 95 m² 130 €, from 125 m² 168 €; area in C3) write the nested IF formula with fixed table cells. Justify the order.",
+      "options": [],
+      "correctAnswer": "=IF(C3>=$B$20,$C$20,IF(C3>=$B$19,$C$19,IF(C3>=$B$18,$C$18,IF(C3>=$B$17,$C$17,$C$16)))). The formula uses >=, so it starts with the largest limit, because Excel takes the first TRUE test. 5 results = 4 IFs = 4 closing brackets. The dollar signs fix the table so the formula can be copied.",
+      "points": 25,
+      "topic": "nested-if"
+    }
+  ]
+}

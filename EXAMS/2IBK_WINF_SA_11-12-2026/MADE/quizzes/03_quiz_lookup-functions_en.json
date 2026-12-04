@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – VLOOKUP, HLOOKUP, XLOOKUP",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Sheet XVERWEIS: column A = Art.-Nr., column B = Artikelname. For a name you want the number that is LEFT of the name. Which function fits?",
+      "options": [
+        "VLOOKUP, because the table runs down",
+        "HLOOKUP, because the number is in another column",
+        "VLOOKUP, because Excel automatically searches to the left",
+        "XLOOKUP, because the search column does not have to be the first"
+      ],
+      "correctAnswer": "XLOOKUP, because the search column does not have to be the first",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The lift fee table I11:L12 lies across: the floors are in the first row, the fees below. Which function fits?",
+      "options": [
+        "VLOOKUP, because the fees are numbers",
+        "XLOOKUP, because only it can handle tables lying across",
+        "HLOOKUP, because the search criterion is in the first row",
+        "VLOOKUP, because Excel automatically turns the table"
+      ],
+      "correctAnswer": "HLOOKUP, because the search criterion is in the first row",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "H4:I8 contains: from 30 m² 56 €, from 55 m² 78 €, from 75 m² 109 €, from 95 m² 130 €, from 125 m² 168 €. What does =VLOOKUP(B4,$H$4:$I$8,2,TRUE) return when B4 contains 100 m²?",
+      "options": [
+        "168 €, because Excel rounds up to the next larger value",
+        "130 €, because 95 is the largest value ≤ 100",
+        "#N/A, because there is no row 100",
+        "100 €, because Excel returns the lookup value"
+      ],
+      "correctAnswer": "130 €, because 95 is the largest value ≤ 100",
+      "points": 15,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which 4th argument fits tariff names like \"Flower 7\"?",
+      "options": [
+        "FALSE, because the name must be found exactly",
+        "TRUE, because text is always searched approximately",
+        "TRUE, because leaving it out otherwise gives an error",
+        "FALSE, because otherwise the table must be sorted"
+      ],
+      "correctAnswer": "FALSE, because the name must be found exactly",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Tariff \"Flower 7\" is in C13, its price per minute to other mobile networks (column 3 of table A5:H7) is 0.06 €, B15 holds 147 minutes. What does =VLOOKUP($C$13,$A$5:$H$7,3,FALSE)*B15 return?",
+      "options": [
+        "88.20 €",
+        "0.06 €",
+        "147.06 €",
+        "8.82 €"
+      ],
+      "correctAnswer": "8.82 €",
+      "points": 15,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet XVERWEIS: A4:A9 holds Art.-Nr. 4711 to 4716, B4:B9 the article names. E4 contains \"Rotwein\", which is not in B4:B9. What does =XLOOKUP(E4,B4:B9,A4:A9,\"nicht gefunden\") show?",
+      "options": [
+        "#N/A",
+        "0",
+        "nicht gefunden",
+        "4711"
+      ],
+      "correctAnswer": "nicht gefunden",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is VLOOKUP called in German Excel?",
+      "options": [
+        "WVERWEIS",
+        "SVERWEIS",
+        "XVERWEIS",
+        "SUCHEN"
+      ],
+      "correctAnswer": "SVERWEIS",
+      "points": 5,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "true-false",
+      "text": "HLOOKUP is called WVERWEIS in German Excel.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "true-false",
+      "text": "A flat has 25 m². The VLOOKUP with TRUE in the heating cost table (first row: from 30 m²) returns 56 €.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "open-ended",
+      "text": "Explain the difference between TRUE and FALSE in the 4th argument of VLOOKUP and say when you use which.",
+      "options": [],
+      "correctAnswer": "TRUE = approximate match: finds the largest value ≤ lookup value, the first column must be sorted ascending, used for \"from\" tables (from m², from floor). If the argument is left out, TRUE applies. With an unsorted table you get wrong values without an error. FALSE = exact match: finds exactly the lookup value, any order, used for names, article numbers, tariffs. Not in the table → #N/A.",
+      "points": 20,
+      "topic": "lookup-functions"
+    }
+  ]
+}

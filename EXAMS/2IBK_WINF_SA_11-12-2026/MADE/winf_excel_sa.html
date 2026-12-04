@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excel Entscheidungen, Verweise, Bezüge · VSN WINF 2IBK SA 11.12.2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Roboto+Mono:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    /* =====================================================
+       DESIGN TOKENS
+    ===================================================== */
+    :root {
+      --vsn-primary:   #1e2e48;
+      --vsn-secondary: #fbc92d;
+      --vsn-accent:    #dc4ebf;
+      --vsn-blue:      #2980b9;
+      --vsn-light-bg:  #f7f8fb;
+      --vsn-border:    #dde2ea;
+      --vsn-text:      #1a2236;
+      --vsn-muted:     #6b7a99;
+
+      --callout-def-bg:  rgba(220, 78, 191, 0.12);
+      --callout-def-border: #dc4ebf;
+      --callout-info-bg: rgba(41, 128, 185, 0.10);
+      --callout-info-border: #2980b9;
+      --callout-tip-bg:  rgba(251, 201, 45, 0.15);
+      --callout-tip-border: #d4a800;
+
+      --radius: 8px;
+      --shadow: 0 2px 8px rgba(30,46,72,0.08);
+      --shadow-md: 0 4px 16px rgba(30,46,72,0.12);
+    }
+
+    /* =====================================================
+       RESET & BASE
+    ===================================================== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { font-size: 11pt; }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: var(--vsn-text);
+      background: #fff;
+      line-height: 1.65;
+    }
+
+    code, .mono, kbd, samp, .formula {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.88em;
+      background: rgba(30,46,72,0.06);
+      padding: 1px 5px;
+      border-radius: 3px;
+    }
+
+    strong { font-weight: 700; }
+    em { font-style: italic; color: var(--vsn-primary); }
+
+    /* =====================================================
+       PAGE & PRINT SETUP
+    ===================================================== */
+    /* All pages: standard A4 margins */
+    @page {
+      size: A4;
+      margin: 15mm 18mm 18mm 18mm;
+    }
+
+    /* Cover page (first): no margins so the dark bg fills edge-to-edge */
+    @page :first {
+      margin: 0;
+    }
+
+    @media print {
+      html { font-size: 10pt; }
+      body { background: #fff; }
+
+      .page-break {
+        page-break-after: always;
+        break-after: always;
+      }
+      .no-break {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .no-break-before {
+        page-break-before: avoid;
+        break-before: avoid;
+      }
+
+      /* Preserve background colors, shadows, etc. */
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      /* Cover fills exactly one A4 page */
+      .cover {
+        height: 297mm;
+        width: 210mm;
+      }
+
+      /* TOC and section pages: compensate for the zero-margin first page
+         by adding top padding so content starts below the normal margin line */
+      .toc-page,
+      .section {
+        padding-top: 8mm;
+      }
+
+      .callout-box, .table-wrap, .bilingual-grid { orphans: 3; widows: 3; }
+    }
+
+    /* =====================================================
+       COVER PAGE
+    ===================================================== */
+    .cover {
+      width: 100%;
+      /* Screen: fills the viewport */
+      min-height: 100vh;
+      background: var(--vsn-primary);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover-bg-pattern {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      opacity: 0.04;
+      background-image:
+        repeating-linear-gradient(
+          45deg,
+          #fff 0,
+          #fff 1px,
+          transparent 0,
+          transparent 50%
+        );
+      background-size: 30px 30px;
+      z-index: 0;
+    }
+
+    .cover-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      padding: 40px 50px;
+    }
+
+    .cover-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 60px;
+    }
+
+    .cover-logo {
+      height: 64px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .cover-badge {
+      background: var(--vsn-secondary);
+      color: var(--vsn-primary);
+      font-weight: 700;
+      font-size: 0.75em;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 20px;
+    }
+
+    .cover-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .cover-label {
+      font-size: 0.7em;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--vsn-secondary);
+      margin-bottom: 16px;
+    }
+
+    .cover-title {
+      font-family: 'Playfair Display', 'Open Sans', serif;
+      font-size: 3.4em;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .cover-title-de {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 1.6em;
+      font-weight: 300;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 40px;
+      letter-spacing: 0.01em;
+    }
+
+    .cover-divider {
+      width: 80px;
+      height: 4px;
+      background: var(--vsn-secondary);
+      border-radius: 2px;
+      margin-bottom: 32px;
+    }
+
+    .cover-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cover-meta-item {
+      font-size: 0.82em;
+      color: rgba(255,255,255,0.65);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cover-meta-item::before {
+      content: '';
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--vsn-secondary);
+      flex-shrink: 0;
+    }
+
+    .cover-footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cover-footer-text {
+      font-size: 0.72em;
+      color: rgba(255,255,255,0.35);
+      letter-spacing: 0.05em;
+    }
+
+    .cover-accent-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, var(--vsn-secondary) 0%, var(--vsn-accent) 100%);
+    }
+
+    /* =====================================================
+       TABLE OF CONTENTS
+    ===================================================== */
+    .toc-page {
+      padding: 48px 0 0;
+    }
+
+    .toc-header {
+      margin-bottom: 36px;
+      padding-bottom: 16px;
+      border-bottom: 3px solid var(--vsn-secondary);
+    }
+
+    .toc-header h2 {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 0.68em;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--vsn-muted);
+      margin-bottom: 6px;
+    }
+
+    .toc-header h1 {
+      font-size: 1.8em;
+      font-weight: 700;
+      color: var(--vsn-primary);
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .toc-item {
+      display: flex;
+      align-items: stretch;
+      border-bottom: 1px solid var(--vsn-border);
+      padding: 12px 0;
+    }
+
+    .toc-num {
+      font-weight: 700;
+      font-size: 1.3em;
+      color: var(--vsn-secondary);
+      width: 36px;
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .toc-content {
+      flex: 1;
+    }
+
+    .toc-title-en {
+      font-weight: 700;
+      color: var(--vsn-primary);
+      font-size: 1em;
+    }
+
+    .toc-title-de {
+      font-size: 0.85em;
+      color: var(--vsn-muted);
+      font-weight: 400;
+    }
+
+    /* =====================================================
+       SECTION STRUCTURE
+    ===================================================== */
+    .section {
+      padding: 36px 0 24px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding-bottom: 16px;
+      border-bottom: 3px solid var(--vsn-secondary);
+    }
+
+    .section-num {
+      background: var(--vsn-primary);
+      color: var(--vsn-secondary);
+      font-weight: 700;
+      font-size: 1.1em;
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+
+    .section-title-block {}
+
+    .section-title-en {
+      font-size: 1.4em;
+      font-weight: 700;
+      color: var(--vsn-primary);
+      line-height: 1.2;
+    }
+
+    .section-title-de {
+      font-size: 0.85em;
+      color: var(--vsn-accent);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    /* =====================================================
+       BILINGUAL GRID
+    ===================================================== */
+    .bilingual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+
+    .col-en {
+      padding-right: 22px;
+      border-right: 3px solid var(--vsn-secondary);
+    }
+
+    .col-de {
+      padding-left: 22px;
+    }
+
+    .col-label {
+      font-size: 0.65em;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--vsn-muted);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .col-label-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--vsn-secondary);
+      display: inline-block;
+    }
+
+    /* =====================================================
+       CONTENT ELEMENTS
+    ===================================================== */
+    .content-text {
+      font-size: 0.92em;
+      line-height: 1.7;
+      color: var(--vsn-text);
+      margin-bottom: 12px;
+    }
+
+    h3.subsection-title {
+      font-size: 1em;
+      font-weight: 700;
+      color: var(--vsn-primary);
+      margin: 18px 0 10px;
+      padding-left: 10px;
+      border-left: 3px solid var(--vsn-accent);
+    }
+
+    h4.subtype-title {
+      font-size: 0.92em;
+      font-weight: 700;
+      color: var(--vsn-primary);
+      margin: 14px 0 6px;
+    }
+
+    ul.content-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 12px;
+    }
+
+    ul.content-list > li {
+      padding: 4px 0 4px 20px;
+      position: relative;
+      font-size: 0.9em;
+      line-height: 1.6;
+    }
+
+    ul.content-list > li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 12px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--vsn-secondary);
+    }
+
+    ol.content-list-num {
+      padding-left: 22px;
+      margin-bottom: 12px;
+    }
+
+    ol.content-list-num > li {
+      font-size: 0.9em;
+      line-height: 1.6;
+      padding: 3px 0;
+      color: var(--vsn-text);
+    }
+
+    .example-block {
+      background: var(--vsn-light-bg);
+      border-left: 3px solid var(--vsn-primary);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 8px 12px;
+      margin: 8px 0;
+      font-size: 0.88em;
+    }
+
+    .example-block .example-label {
+      font-size: 0.75em;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--vsn-muted);
+      margin-bottom: 4px;
+    }
+
+    .example-block p {
+      margin: 3px 0;
+    }
+
+    .highlight-conj {
+      font-weight: 700;
+      background: rgba(251,201,45,0.35);
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+
+    .wrong { color: #c0392b; }
+    .correct { color: #27ae60; }
+    .wrong::before { content: "✗ "; font-weight: 700; }
+    .correct::before { content: "✓ "; font-weight: 700; }
+
+    /* =====================================================
+       CALLOUT BOXES
+    ===================================================== */
+    .callout-box {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .callout-icon {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      margin-top: 1px;
+    }
+
+    .callout-content {
+      flex: 1;
+    }
+
+    .callout-label {
+      font-size: 0.68em;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .callout-text {
+      font-size: 0.88em;
+      line-height: 1.6;
+    }
+
+    /* Definition — Magenta */
+    .callout-def {
+      background: var(--callout-def-bg);
+      border-left: 4px solid var(--callout-def-border);
+    }
+    .callout-def .callout-label { color: #c0359e; }
+    .callout-def .callout-text { color: var(--vsn-text); }
+
+    /* Supplemental Info — Blue */
+    .callout-info {
+      background: var(--callout-info-bg);
+      border-left: 4px solid var(--callout-info-border);
+    }
+    .callout-info .callout-label { color: #1a6a9a; }
+    .callout-info .callout-text { color: var(--vsn-text); }
+
+    /* Practical Tip — Yellow */
+    .callout-tip {
+      background: var(--callout-tip-bg);
+      border-left: 4px solid var(--callout-tip-border);
+    }
+    .callout-tip .callout-label { color: #8a6b00; }
+    .callout-tip .callout-text { color: var(--vsn-text); }
+
+    /* =====================================================
+       SVG ICON DEFINITIONS (inline)
+    ===================================================== */
+
+    /* =====================================================
+       TABLES
+    ===================================================== */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    table.vsn-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85em;
+    }
+
+    table.vsn-table th {
+      background: var(--vsn-primary);
+      color: #fff;
+      font-weight: 700;
+      padding: 9px 11px;
+      text-align: left;
+      letter-spacing: 0.03em;
+      font-size: 0.88em;
+    }
+
+    table.vsn-table th:first-child { border-radius: var(--radius) 0 0 0; }
+    table.vsn-table th:last-child  { border-radius: 0 var(--radius) 0 0; }
+
+    table.vsn-table td {
+      padding: 8px 11px;
+      border-bottom: 1px solid var(--vsn-border);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+
+    table.vsn-table tr:nth-child(even) td {
+      background: #f3f5f9;
+    }
+
+    table.vsn-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    table.vsn-table td.type-cell {
+      font-weight: 700;
+      color: var(--vsn-primary);
+      white-space: nowrap;
+    }
+
+    table.vsn-table td.conj-cell {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.82em;
+      color: #555;
+    }
+
+    table.vsn-table td.q-cell {
+      font-style: italic;
+      color: var(--vsn-muted);
+      font-size: 0.88em;
+    }
+
+    table.vsn-table td.ex-cell {
+      font-size: 0.85em;
+    }
+
+    table.vsn-table td.ex-cell em {
+      font-style: italic;
+      color: var(--vsn-primary);
+    }
+
+    /* Declension table specifics */
+    table.vsn-table td.case-cell {
+      font-weight: 700;
+      color: var(--vsn-primary);
+    }
+
+    table.vsn-table td.rel-cell {
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.9em;
+      font-weight: 500;
+    }
+
+    table.vsn-table td.highlight-cell {
+      background: rgba(251,201,45,0.2) !important;
+      font-weight: 700;
+    }
+
+    /* =====================================================
+       SVG DIAGRAM
+    ===================================================== */
+    .diagram-wrap {
+      margin: 18px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .diagram-caption {
+      text-align: center;
+      font-size: 0.75em;
+      color: var(--vsn-muted);
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    /* =====================================================
+       SECTION SPECIFIC STYLES
+    ===================================================== */
+    .conj-pill {
+      display: inline-block;
+      background: rgba(30,46,72,0.08);
+      border: 1px solid var(--vsn-border);
+      border-radius: 12px;
+      padding: 2px 8px;
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.80em;
+      margin: 2px 2px;
+      color: var(--vsn-primary);
+    }
+
+    .conj-pills {
+      margin: 6px 0;
+    }
+
+    .degree-example {
+      background: var(--vsn-light-bg);
+      border-radius: var(--radius);
+      padding: 10px 14px;
+      margin: 8px 0;
+      font-size: 0.88em;
+    }
+
+    .degree-example .ns-label {
+      display: inline-block;
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.78em;
+      font-weight: 700;
+      background: var(--vsn-primary);
+      color: var(--vsn-secondary);
+      padding: 1px 6px;
+      border-radius: 3px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+
+    .two-column-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 12px 0;
+    }
+
+    .grid-card {
+      background: var(--vsn-light-bg);
+      border: 1px solid var(--vsn-border);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+    }
+
+    .grid-card-title {
+      font-weight: 700;
+      font-size: 0.9em;
+      color: var(--vsn-primary);
+      margin-bottom: 6px;
+    }
+
+    /* =====================================================
+       PAGE NUMBERS / FOOTER
+    ===================================================== */
+    @media print {
+      @page {
+        @bottom-right {
+          content: counter(page);
+          font-family: 'Open Sans', sans-serif;
+          font-size: 9pt;
+          color: #999;
+        }
+        @bottom-left {
+          content: "VSN · Wirtschaftsinformatik: Excel 2IBK SA 11.12.2026";
+          font-family: 'Open Sans', sans-serif;
+          font-size: 9pt;
+          color: #999;
+        }
+      }
+    }
+
+    /* =====================================================
+       UTILITY
+    ===================================================== */
+    .mt-4 { margin-top: 4px; }
+    .mt-8 { margin-top: 8px; }
+    .mt-12 { margin-top: 12px; }
+    .mt-16 { margin-top: 16px; }
+    .mb-8 { margin-bottom: 8px; }
+    .mb-12 { margin-bottom: 12px; }
+    .text-muted { color: var(--vsn-muted); font-size: 0.88em; }
+    .text-accent { color: var(--vsn-accent); }
+    .text-bold { font-weight: 700; }
+    .full-width-table { grid-column: 1 / -1; }
+    /* figures (imagegen illustrations) */
+    figure { margin: 18px 0; text-align: center; page-break-inside: avoid; }
+    figure img { max-width: 100%; max-height: 120mm; border-radius: var(--radius, 8px); box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    figcaption { font-size: 0.8em; color: #5a6475; margin-top: 6px; font-style: italic; }
+  </style>
+
+<style>
+  .bilingual-grid { break-inside: avoid; page-break-inside: avoid; }
+  .shot { margin: 10px 0 12px; break-inside: avoid; page-break-inside: avoid; }
+  .shot img { width: 100%; display: block; border-radius: 6px; box-shadow: 0 2px 8px rgba(30,46,72,.12); }
+  .shot figcaption { font-size: 8.6pt; color: #6b7a99; margin-top: 5px; line-height: 1.35; }
+  .shot figcaption b { color: #1e2e48; }
+  .shot-tag { display:inline-block; background:#1e2e48; color:#fbc92d; font-size:7pt; font-weight:700; letter-spacing:.06em; padding:1px 6px; border-radius:3px; margin-right:6px; vertical-align:1px; }
+  .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 12px; break-inside: avoid; page-break-inside: avoid; }
+  .shot-pair .shot { margin: 0; }
+  .shot.w80 { width: 80%; margin-left: auto; margin-right: auto; }
+  .shot.w65 { width: 65%; margin-left: auto; margin-right: auto; }
+  .kw-table td:first-child, .kw-table th:first-child { width: 50%; }
+  .kw-table code { font-size: .92em; }
+  .formula-line { font-family: 'Roboto Mono', monospace; font-size: 8.8pt; background: #f7f8fb; border: 1px solid #dde2ea; border-radius: 5px; padding: 4px 7px; margin: 4px 0; word-break: break-all; }
+  .formula-line .fl { display:inline-block; font-family:'Open Sans',sans-serif; font-size:7pt; font-weight:700; color:#fff; background:#2980b9; border-radius:3px; padding:0 5px; margin-right:6px; }
+  .formula-line.de .fl { background:#dc4ebf; }
+</style>
+</head>
+<body>
+<div class="cover page-break"><div class="cover-bg-pattern"></div><div class="cover-content">
+<div class="cover-header"><img class="cover-logo" src="assets/VSN_new.png" alt="VSN Logo"><span class="cover-badge">2IBK · SA · 11.12.2026</span></div>
+<div class="cover-main"><div class="cover-label">Wirtschaftsinformatik · Business Informatics</div>
+<div class="cover-title">Excel: Entscheidungen, Verweise, Bezüge &amp; Schutz</div>
+<div class="cover-title-de">Excel: Decisions, Lookups, References &amp; Protection</div>
+<div class="cover-divider"></div><div class="cover-meta">
+<div class="cover-meta-item">7 Kapitel · 7 Chapters · echte Excel-Screenshots</div>
+<div class="cover-meta-item">WENN · SVERWEIS · XVERWEIS · $A$1 · Bedingte Formatierung · Datenüberprüfung · Schutz</div>
+<div class="cover-meta-item">Zweisprachig: Deutsch / Englisch · jede Formel in beiden Excel-Sprachen</div>
+</div></div><div class="cover-footer"><span class="cover-footer-text">VSN Lernunterlage © 2026</span><span class="cover-footer-text">Klasse 2IBK · Wirtschaftsinformatik</span></div>
+</div><div class="cover-accent-bar"></div></div><div class="toc-page page-break"><div class="toc-header"><h2>Inhaltsverzeichnis · Table of Contents</h2><h1>Übersicht der Kapitel</h1></div>
+<ul class="toc-list"><li class="toc-item no-break"><span class="toc-num">1</span><div class="toc-content"><div class="toc-title-en">Decision Functions: IF, IFS, AND, OR</div><div class="toc-title-de">Entscheidungsfunktionen: WENN, WENNS, UND, ODER</div></div></li><li class="toc-item no-break"><span class="toc-num">2</span><div class="toc-content"><div class="toc-title-en">Nested IF Function</div><div class="toc-title-de">Verschachtelte WENN-Funktion</div></div></li><li class="toc-item no-break"><span class="toc-num">3</span><div class="toc-content"><div class="toc-title-en">Lookup Functions: VLOOKUP, HLOOKUP, XLOOKUP</div><div class="toc-title-de">Verweisfunktionen: SVERWEIS, WVERWEIS, XVERWEIS</div></div></li><li class="toc-item no-break"><span class="toc-num">4</span><div class="toc-content"><div class="toc-title-en">Cell References and AutoFill</div><div class="toc-title-de">Bezüge und Autoausfüllen</div></div></li><li class="toc-item no-break"><span class="toc-num">5</span><div class="toc-content"><div class="toc-title-en">Conditional Formatting</div><div class="toc-title-de">Bedingte Formatierung</div></div></li><li class="toc-item no-break"><span class="toc-num">6</span><div class="toc-content"><div class="toc-title-en">Data Validation</div><div class="toc-title-de">Datenüberprüfung</div></div></li><li class="toc-item no-break"><span class="toc-num">7</span><div class="toc-content"><div class="toc-title-en">Protection: Sheet, Workbook, File</div><div class="toc-title-de">Schutz: Blattschutz, Arbeitsmappenschutz, Dateischutz</div></div></li></ul>
+<h3 class="subsection-title">Keyword bridge · Begriffsbrücke</h3><div class="table-wrap no-break"><table class="vsn-table kw-table"><thead><tr><th>English Excel</th><th>Deutsches Excel</th></tr></thead><tbody><tr><td>IF · IFS · AND · OR</td><td>WENN · WENNS · UND · ODER</td></tr><tr><td>VLOOKUP · HLOOKUP · XLOOKUP</td><td>SVERWEIS · WVERWEIS · XVERWEIS</td></tr><tr><td>TRUE · FALSE · #N/A</td><td>WAHR · FALSCH · #NV</td></tr><tr><td><code>=IF(A1>5,"x","y")</code></td><td><code>=WENN(A1>5;"x";"y")</code></td></tr></tbody></table></div>
+<p style="font-size:9pt;color:#6b7a99">Screenshots: real English Excel. In the SA you use German Excel: same buttons, German names, semicolons instead of commas. · Screenshots: echtes englisches Excel. In der SA arbeitest du mit deutschem Excel: gleiche Schaltflächen, deutsche Namen, Strichpunkt statt Beistrich.</p></div><div class="section page-break" id="s1"><div class="section-header no-break"><div class="section-num">1</div>
+<div class="section-title-block"><div class="section-title-en">Decision Functions: IF, IFS, AND, OR</div><div class="section-title-de">Entscheidungsfunktionen: WENN, WENNS, UND, ODER</div></div></div><figure class="shot w80"><img src="assets/xl_wenn.jpg" alt="Excel screenshot: Sheet WENN: C5 is selected, the formula bar shows the IF formula. 35,000 bottles is the limit."><figcaption><span class="shot-tag">EXCEL</span>Sheet WENN: C5 is selected, the formula bar shows the IF formula. 35,000 bottles is the limit. · <i>Blatt WENN: C5 ist markiert, die Bearbeitungsleiste zeigt die WENN-Formel.</i></figcaption></figure><div class="diagram-wrap no-break"><svg viewBox="0 0 680 262" style="width:100%;height:auto;display:block" font-family="Roboto Mono, monospace"><text x="0" y="88" font-size="11" font-family="Open Sans" font-weight="700" fill="#2980b9">EN</text><text x="0" y="182" font-size="11" font-family="Open Sans" font-weight="700" fill="#dc4ebf">DE</text><rect x="18" y="65" width="52.4" height="28" rx="5" fill="#2980b9" fill-opacity=".18" stroke="#2980b9"/><rect x="18" y="159" width="76.6" height="28" rx="5" fill="#2980b9" fill-opacity=".18" stroke="#2980b9"/><line x1="44.2" y1="94" x2="56.3" y2="158" stroke="#2980b9" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="44.2" y1="65" x2="44.2" y2="64" stroke="#2980b9" stroke-width="1"/><line x1="56.3" y1="187" x2="56.3" y2="198" stroke="#2980b9" stroke-width="1"/><text x="44.2" y="60" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">function</text><text x="56.3" y="210" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">Funktion</text><text x="20" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">=IF(</text><text x="20" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">=WENN(</text><rect x="68.4" y="65" width="100.8" height="28" rx="5" fill="#dc4ebf" fill-opacity=".18" stroke="#dc4ebf"/><rect x="92.6" y="159" width="100.8" height="28" rx="5" fill="#dc4ebf" fill-opacity=".18" stroke="#dc4ebf"/><line x1="118.80000000000001" y1="94" x2="143.0" y2="158" stroke="#dc4ebf" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="118.80000000000001" y1="65" x2="118.80000000000001" y2="46" stroke="#dc4ebf" stroke-width="1"/><line x1="143.0" y1="187" x2="143.0" y2="216" stroke="#dc4ebf" stroke-width="1"/><text x="118.80000000000001" y="42" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">logical_test</text><text x="143.0" y="228" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">Prüfung</text><text x="70.4" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">B4&gt;35000</text><text x="94.6" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">B4&gt;35000</text><text x="169.2" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">,</text><text x="193.39999999999998" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">;</text><rect x="181.29999999999998" y="65" width="52.4" height="28" rx="5" fill="#2a8a3e" fill-opacity=".18" stroke="#2a8a3e"/><rect x="205.49999999999997" y="159" width="52.4" height="28" rx="5" fill="#2a8a3e" fill-opacity=".18" stroke="#2a8a3e"/><line x1="207.49999999999997" y1="94" x2="231.69999999999996" y2="158" stroke="#2a8a3e" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="207.49999999999997" y1="65" x2="207.49999999999997" y2="64" stroke="#2a8a3e" stroke-width="1"/><line x1="231.69999999999996" y1="187" x2="231.69999999999996" y2="198" stroke="#2a8a3e" stroke-width="1"/><text x="207.49999999999997" y="60" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">value_if_true</text><text x="231.69999999999996" y="210" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">Dann_Wert</text><text x="183.29999999999998" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">&quot;Ja&quot;</text><text x="207.49999999999997" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">&quot;Ja&quot;</text><text x="233.7" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">,</text><text x="257.9" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">;</text><rect x="245.79999999999998" y="65" width="161.29999999999998" height="28" rx="5" fill="#d4a800" fill-opacity=".18" stroke="#d4a800"/><rect x="270.0" y="159" width="161.29999999999998" height="28" rx="5" fill="#d4a800" fill-opacity=".18" stroke="#d4a800"/><line x1="326.45" y1="94" x2="350.65" y2="158" stroke="#d4a800" stroke-width="1.4" stroke-dasharray="4 3"/><line x1="326.45" y1="65" x2="326.45" y2="46" stroke="#d4a800" stroke-width="1"/><line x1="350.65" y1="187" x2="350.65" y2="216" stroke="#d4a800" stroke-width="1"/><text x="326.45" y="42" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">value_if_false</text><text x="350.65" y="228" font-size="12" font-family="Open Sans" font-weight="700" text-anchor="middle" fill="#1e2e48">Sonst_Wert</text><text x="247.79999999999998" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">&quot;kein Rabatt&quot;</text><text x="272.0" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">&quot;kein Rabatt&quot;</text><text x="407.09999999999997" y="86" font-size="20" fill="#1e2e48" xml:space="preserve">)</text><text x="431.29999999999995" y="180" font-size="20" fill="#1e2e48" xml:space="preserve">)</text><text x="676" y="256" font-size="9" font-family="Open Sans" text-anchor="end" fill="#6b7a99">English Excel: comma ( , ) · Deutsches Excel: Strichpunkt ( ; )</text></svg><div class="diagram-caption">One formula, two Excel languages · Eine Formel, zwei Excel-Sprachen</div></div><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">The <strong>IF function</strong> checks a condition. TRUE gives the first value, FALSE the second.</div></div></div><ul class="content-list"><li>Text goes in quotes: <code>"Ja"</code>. Numbers and cells do not.</li><li>Operators: <code>= &lt;&gt; &gt; &lt; &gt;= &lt;=</code></li><li><strong>IFS</strong> checks several tests in a row. It has no else part.</li></ul><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>AND</strong> is <strong>restrictive</strong>: all tests must be TRUE. <strong>OR</strong> is <strong>extended</strong>: one TRUE test is enough.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text">"über" means &gt;, "ab" means &gt;=. Write 35000 without a dot.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Die <strong>WENN-Funktion</strong> prüft eine Bedingung. WAHR liefert den Dann_Wert, FALSCH den Sonst_Wert.</div></div></div><ul class="content-list"><li>Text steht unter Anführungszeichen: <code>"Ja"</code>. Zahlen und Zellen nicht.</li><li>Operatoren: <code>= &lt;&gt; &gt; &lt; &gt;= &lt;=</code></li><li><strong>WENNS</strong> prüft mehrere Bedingungen der Reihe nach. Es gibt keinen Sonst_Wert.</li></ul><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>UND</strong> ist <strong>einschränkend</strong>: alle Prüfungen müssen WAHR sein. <strong>ODER</strong> ist <strong>erweitert</strong>: eine WAHRE Prüfung reicht.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text">"über" heißt &gt;, "ab" heißt &gt;=. 35000 ohne Punkt schreiben.</div></div></div></div></div><div class="shot-pair"><figure class="shot "><img src="assets/xl_und.jpg" alt="Excel screenshot: AND: 2 × Ja"><figcaption><span class="shot-tag">EXCEL</span>AND: 2 × Ja · <i>UND: 2 × Ja</i></figcaption></figure><figure class="shot "><img src="assets/xl_oder.jpg" alt="Excel screenshot: OR: 5 × Ja"><figcaption><span class="shot-tag">EXCEL</span>OR: 5 × Ja · <i>ODER: 5 × Ja</i></figcaption></figure></div><div class="formula-line"><span class="fl">EN</span>=IF(AND(C4&gt;=40000,B4=&quot;Stammkunde&quot;),&quot;Ja&quot;,&quot;Nein&quot;)</div><div class="formula-line de"><span class="fl">DE</span>=WENN(UND(C4&gt;=40000;B4=&quot;Stammkunde&quot;);&quot;Ja&quot;;&quot;Nein&quot;)</div><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>Hotel Schober: Neukunde, 40,000 bottles. Why OR = Ja, AND = Nein?</strong></p><p>40000 &gt;= 40000 is TRUE · ist WAHR → OR / ODER: Ja.</p><p>Stammkunde is FALSE · ist FALSCH → AND / UND: Nein.</p></div></div><div class="section page-break" id="s2"><div class="section-header no-break"><div class="section-num">2</div>
+<div class="section-title-block"><div class="section-title-en">Nested IF Function</div><div class="section-title-de">Verschachtelte WENN-Funktion</div></div></div><figure class="shot "><img src="assets/xl_verschachtelt.jpg" alt="Excel screenshot: Sheet Film: C4 holds a nested IF. The yellow table G4:H6 holds the limits."><figcaption><span class="shot-tag">EXCEL</span>Sheet Film: C4 holds a nested IF. The yellow table G4:H6 holds the limits. · <i>Blatt Film: C4 enthält ein verschachteltes WENN, die Grenzen stehen in G4:H6.</i></figcaption></figure><div class="diagram-wrap no-break"><svg viewBox="0 0 680 190" style="width:100%;height:auto;display:block" font-family="Open Sans, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2e48"/></marker></defs><rect x="20" y="70" width="150" height="50" rx="6" fill="#eef4fb" stroke="#2980b9" stroke-width="1.5"/><text x="95.0" y="92.16666666666667" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">Age ≤ 12?</text><text x="95.0" y="105.16666666666667" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">Alter ≤ 12?</text><rect x="250" y="70" width="150" height="50" rx="6" fill="#eef4fb" stroke="#2980b9" stroke-width="1.5"/><text x="325.0" y="92.16666666666667" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">Age &lt; 18?</text><text x="325.0" y="105.16666666666667" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">Alter &lt; 18?</text><rect x="220" y="2" width="210" height="40" rx="6" fill="#fff4cc" stroke="#d4a800" stroke-width="1.5"/><text x="325.0" y="25.666666666666668" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">Kinderfilm</text><rect x="470" y="2" width="200" height="40" rx="6" fill="#fff4cc" stroke="#d4a800" stroke-width="1.5"/><text x="570.0" y="25.666666666666668" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">Jugendfilm</text><rect x="470" y="140" width="200" height="44" rx="6" fill="#fbe3f6" stroke="#dc4ebf" stroke-width="1.5"/><text x="570.0" y="165.66666666666666" font-size="11" text-anchor="middle" fill="#1e2e48" font-weight="700">nicht jugendfrei</text><line x1="95" y1="70" x2="218" y2="30" stroke="#2a8a3e" stroke-width="2" marker-end="url(#ah)"/><text x="146.5" y="42.0" font-size="10" font-weight="700" fill="#2a8a3e" text-anchor="middle">TRUE · WAHR</text><line x1="170" y1="95" x2="248" y2="95" stroke="#dc4ebf" stroke-width="2" marker-end="url(#ah)"/><text x="209.0" y="87.0" font-size="10" font-weight="700" fill="#dc4ebf" text-anchor="middle">FALSE · FALSCH</text><line x1="400" y1="85" x2="470" y2="30" stroke="#2a8a3e" stroke-width="2" marker-end="url(#ah)"/><text x="435.0" y="59.5" font-size="10" font-weight="700" fill="#2a8a3e" text-anchor="middle">TRUE · WAHR</text><line x1="400" y1="105" x2="470" y2="160" stroke="#dc4ebf" stroke-width="2" marker-end="url(#ah)"/><text x="435.0" y="130.5" font-size="10" font-weight="700" fill="#dc4ebf" text-anchor="middle">FALSE · FALSCH</text><text x="95" y="140" font-size="9.5" text-anchor="middle" fill="#6b7a99">IF 1 · WENN 1</text><text x="325" y="140" font-size="9.5" text-anchor="middle" fill="#6b7a99">IF 2 sits in value_if_false</text><text x="325" y="153" font-size="9.5" text-anchor="middle" fill="#6b7a99">WENN 2 steht im Sonst_Wert</text></svg><div class="diagram-caption">The second IF sits in the FALSE branch of the first IF · Das zweite WENN steht im Sonst-Zweig des ersten</div></div><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">A <strong>nested IF</strong> puts a second IF into value_if_false. n results need n − 1 IFs.</div></div></div><h3 class="subsection-title">Order of the checks</h3><ul class="content-list"><li>Excel stops at the first TRUE test.</li><li>With &lt; or &lt;= start at the smallest limit.</li><li>With &gt; or &gt;= start at the largest limit.</li></ul><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text">Count brackets: one closing bracket per IF. Fix table cells with $ before you copy.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Eine <strong>verschachtelte WENN-Funktion</strong> setzt ein zweites WENN in den Sonst_Wert. n Ergebnisse brauchen n − 1 WENN.</div></div></div><h3 class="subsection-title">Reihenfolge der Prüfungen</h3><ul class="content-list"><li>Excel stoppt bei der ersten WAHREN Prüfung.</li><li>Bei &lt; oder &lt;= mit der kleinsten Grenze beginnen.</li><li>Bei &gt; oder &gt;= mit der größten Grenze beginnen.</li></ul><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text">Klammern zählen: pro WENN eine schließende Klammer. Tabellenzellen vor dem Kopieren mit $ fixieren.</div></div></div></div></div><div class="formula-line"><span class="fl">EN</span>=IF(B4&lt;=$H$4,$G$4,IF(B4&lt;$H$5,$G$5,$G$6))</div><div class="formula-line de"><span class="fl">DE</span>=WENN(B4&lt;=$H$4;$G$4;WENN(B4&lt;$H$5;$G$5;$G$6))</div><figure class="shot w80"><img src="assets/xl_wenns.jpg" alt="Excel screenshot: Column D gives the same results with IFS. The last case needs its own test."><figcaption><span class="shot-tag">EXCEL</span>Column D gives the same results with IFS. The last case needs its own test. · <i>Spalte D liefert mit WENNS dasselbe. Der letzte Fall braucht eine eigene Prüfung.</i></figcaption></figure><div class="formula-line"><span class="fl">EN</span>=IFS(B4&lt;=$H$4,$G$4,B4&lt;$H$5,$G$5,B4&gt;=$H$5,$G$6)</div><div class="formula-line de"><span class="fl">DE</span>=WENNS(B4&lt;=$H$4;$G$4;B4&lt;$H$5;$G$5;B4&gt;=$H$5;$G$6)</div><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>Why is B4&lt;=12 checked before B4&lt;18?</strong></p><p>Age 12 is also below 18 · Alter 12 ist auch unter 18.</p><p>Checked first, &lt;18 would turn every Kinderfilm into a Jugendfilm · würde jeden Kinderfilm zum Jugendfilm machen.</p></div></div><div class="section page-break" id="s3"><div class="section-header no-break"><div class="section-num">3</div>
+<div class="section-title-block"><div class="section-title-en">Lookup Functions: VLOOKUP, HLOOKUP, XLOOKUP</div><div class="section-title-de">Verweisfunktionen: SVERWEIS, WVERWEIS, XVERWEIS</div></div></div><figure class="shot "><img src="assets/xl_sverweis.jpg" alt="Excel screenshot: Sheet S_W_VERWEIS: D4 finds the Heizkosten with VLOOKUP in the yellow table H4:I8."><figcaption><span class="shot-tag">EXCEL</span>Sheet S_W_VERWEIS: D4 finds the Heizkosten with VLOOKUP in the yellow table H4:I8. · <i>D4 sucht die Heizkosten mit SVERWEIS in der gelben Tabelle H4:I8.</i></figcaption></figure><div class="diagram-wrap no-break"><svg viewBox="0 0 680 194" style="width:100%;height:auto;display:block" font-family="Open Sans, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2e48"/></marker></defs><text x="20" y="16" font-size="11" font-weight="700" fill="#1e2e48">VLOOKUP · SVERWEIS (senkrecht)</text><rect x="40" y="26" width="80" height="24" rx="0" fill="#1e2e48" stroke="#b0b7c3" stroke-width="1.5"/><text x="80.0" y="41.333333333333336" font-size="10" text-anchor="middle" fill="#fff" font-weight="700">ab m²</text><rect x="120" y="26" width="90" height="24" rx="0" fill="#1e2e48" stroke="#b0b7c3" stroke-width="1.5"/><text x="165.0" y="41.333333333333336" font-size="10" text-anchor="middle" fill="#fff" font-weight="700">Heizkosten</text><rect x="40" y="50" width="80" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="80.0" y="65.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">30</text><rect x="120" y="50" width="90" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="165.0" y="65.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">56 €</text><rect x="40" y="74" width="80" height="24" rx="0" fill="#fbe3f6" stroke="#b0b7c3" stroke-width="1.5"/><text x="80.0" y="89.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">55</text><rect x="120" y="74" width="90" height="24" rx="0" fill="#fbe3f6" stroke="#b0b7c3" stroke-width="1.5"/><text x="165.0" y="89.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">78 €</text><rect x="40" y="98" width="80" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="80.0" y="113.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">75</text><rect x="120" y="98" width="90" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="165.0" y="113.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">109 €</text><rect x="40" y="122" width="80" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="80.0" y="137.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">95</text><rect x="120" y="122" width="90" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="165.0" y="137.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">130 €</text><rect x="40" y="146" width="80" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="80.0" y="161.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">125</text><rect x="120" y="146" width="90" height="24" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="165.0" y="161.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">168 €</text><rect x="232" y="30" width="96" height="36" rx="6" fill="#eef4fb" stroke="#2980b9" stroke-width="1.5"/><text x="280.0" y="45.416666666666664" font-size="9.5" text-anchor="middle" fill="#1e2e48" font-weight="700">Suchkriterium</text><text x="280.0" y="56.916666666666664" font-size="9.5" text-anchor="middle" fill="#1e2e48" font-weight="700">56 m²</text><line x1="30" y1="52" x2="30" y2="134" stroke="#dc4ebf" stroke-width="2" marker-end="url(#ah)"/><text x="18" y="100" font-size="9" fill="#dc4ebf" transform="rotate(-90 18 100)" text-anchor="middle">1st column · 1. Spalte</text><line x1="124" y1="110" x2="196" y2="110" stroke="#dc4ebf" stroke-width="2" marker-end="url(#ah)"/><text x="160" y="186" font-size="9.5" text-anchor="middle" fill="#6b7a99">largest value ≤ 56 → 55 → column 2 → 78 €</text><text x="360" y="16" font-size="11" font-weight="700" fill="#1e2e48">HLOOKUP · WVERWEIS (waagrecht)</text><rect x="360" y="60" width="76" height="26" rx="0" fill="#1e2e48" stroke="#b0b7c3" stroke-width="1.5"/><text x="398.0" y="76.33333333333333" font-size="10" text-anchor="middle" fill="#fff" font-weight="700">ab Stock</text><rect x="360" y="86" width="76" height="26" rx="0" fill="#1e2e48" stroke="#b0b7c3" stroke-width="1.5"/><text x="398.0" y="102.33333333333333" font-size="10" text-anchor="middle" fill="#fff" font-weight="700">Liftgebühr</text><rect x="436" y="60" width="52" height="26" rx="0" fill="#fbe3f6" stroke="#b0b7c3" stroke-width="1.5"/><text x="462.0" y="76.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">1</text><rect x="436" y="86" width="52" height="26" rx="0" fill="#fbe3f6" stroke="#b0b7c3" stroke-width="1.5"/><text x="462.0" y="102.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">15 €</text><rect x="488" y="60" width="52" height="26" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="514.0" y="76.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">3</text><rect x="488" y="86" width="52" height="26" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="514.0" y="102.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">25 €</text><rect x="540" y="60" width="52" height="26" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="566.0" y="76.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">5</text><rect x="540" y="86" width="52" height="26" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="566.0" y="102.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">35 €</text><rect x="592" y="60" width="52" height="26" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="618.0" y="76.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">7</text><rect x="592" y="86" width="52" height="26" rx="0" fill="#fff4cc" stroke="#b0b7c3" stroke-width="1.5"/><text x="618.0" y="102.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="400">55 €</text><line x1="440" y1="50" x2="646" y2="50" stroke="#dc4ebf" stroke-width="2" marker-end="url(#ah)"/><text x="543" y="44" font-size="9" fill="#dc4ebf" text-anchor="middle">1st row · 1. Zeile</text><line x1="462" y1="74" x2="462" y2="102" stroke="#dc4ebf" stroke-width="2" marker-end="url(#ah)"/><rect x="400" y="130" width="120" height="36" rx="6" fill="#eef4fb" stroke="#2980b9" stroke-width="1.5"/><text x="460.0" y="145.41666666666666" font-size="9.5" text-anchor="middle" fill="#1e2e48" font-weight="700">Suchkriterium</text><text x="460.0" y="156.91666666666666" font-size="9.5" text-anchor="middle" fill="#1e2e48" font-weight="700">Stock 1</text><text x="510" y="186" font-size="9.5" text-anchor="middle" fill="#6b7a99">Stock 1 → row 2 → 15 €</text></svg><div class="diagram-caption">VLOOKUP searches down the first column, HLOOKUP along the first row · SVERWEIS sucht in der 1. Spalte, WVERWEIS in der 1. Zeile</div></div><div class="formula-line"><span class="fl">EN</span>=VLOOKUP(B4,$H$4:$I$8,2,TRUE)</div><div class="formula-line de"><span class="fl">DE</span>=SVERWEIS(B4;$H$4:$I$8;2;WAHR)</div><div class="formula-line"><span class="fl">EN</span>=HLOOKUP(C4,$I$11:$L$12,2,TRUE)</div><div class="formula-line de"><span class="fl">DE</span>=WVERWEIS(C4;$I$11:$L$12;2;WAHR)</div><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>Rieser Martin: 56 m², Stock 1. Total? · Gesamt?</strong></p><p>Heizkosten: largest value ≤ 56 is 55 → 78 €.</p><p>Liftgebühr: Stock 1 → 15 €.</p><p>Gesamt: 78 € + 15 € = 93 €.</p></div><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>VLOOKUP</strong> finds the <strong>search criterion</strong> in the first column and returns a value from the same row.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>HLOOKUP</strong> does the same for a table that lies across: search row on top.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>XLOOKUP</strong> is the joker. The search column can be anywhere, also right of the result.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text"><strong>range lookup</strong> TRUE needs a table sorted ascending. For names always use FALSE.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>SVERWEIS</strong> sucht das <strong>Suchkriterium</strong> in der ersten Spalte und liefert einen Wert aus derselben Zeile.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>WVERWEIS</strong> macht dasselbe für eine waagrechte Tabelle: Suchzeile oben.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>XVERWEIS</strong> ist der Joker. Die Suchspalte darf überall stehen, auch rechts vom Ergebnis.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text"><strong>Bereich_Verweis</strong> WAHR braucht eine aufsteigend sortierte Tabelle. Bei Namen immer FALSCH.</div></div></div></div></div><div class="table-wrap no-break"><table class="vsn-table "><thead><tr><th></th><th>TRUE · WAHR</th><th>FALSE · FALSCH</th></tr></thead><tbody><tr><td>finds · findet</td><td>largest value ≤ criterion · größter Wert ≤ Suchkriterium</td><td>exact value · genau den Wert</td></tr><tr><td>table · Tabelle</td><td>sorted ascending · aufsteigend sortiert</td><td>any order · beliebig</td></tr><tr><td>use · Einsatz</td><td>ab-tables (ab m², ab Stock)</td><td>names, numbers · Namen, Nummern</td></tr></tbody></table></div><div class="shot-pair"><figure class="shot "><img src="assets/xl_wverweis.jpg" alt="Excel screenshot: E4: Liftgebühr with HLOOKUP"><figcaption><span class="shot-tag">EXCEL</span>E4: Liftgebühr with HLOOKUP · <i>Liftgebühr mit WVERWEIS</i></figcaption></figure><figure class="shot "><img src="assets/xl_xverweis.jpg" alt="Excel screenshot: F4: XLOOKUP returns the number left of the name"><figcaption><span class="shot-tag">EXCEL</span>F4: XLOOKUP returns the number left of the name · <i>XVERWEIS liefert die Nummer links vom Namen</i></figcaption></figure></div><div class="formula-line"><span class="fl">EN</span>=XLOOKUP(E4,B4:B9,A4:A9,&quot;nicht gefunden&quot;)</div><div class="formula-line de"><span class="fl">DE</span>=XVERWEIS(E4;B4:B9;A4:A9;&quot;nicht gefunden&quot;)</div></div><div class="section page-break" id="s4"><div class="section-header no-break"><div class="section-num">4</div>
+<div class="section-title-block"><div class="section-title-en">Cell References and AutoFill</div><div class="section-title-de">Bezüge und Autoausfüllen</div></div></div><figure class="shot "><img src="assets/xl_bezug_formeln.jpg" alt="Excel screenshot: Formulas › Show Formulas: column C keeps $B$2 in every row, B5 becomes B6, B7 ..."><figcaption><span class="shot-tag">EXCEL</span>Formulas › Show Formulas: column C keeps $B$2 in every row, B5 becomes B6, B7 ... · <i>Formeln › Formeln anzeigen: Spalte C behält $B$2, aus B5 wird B6, B7 ...</i></figcaption></figure><div class="diagram-wrap no-break"><svg viewBox="0 0 680 214" style="width:100%;height:auto;display:block" font-family="Open Sans, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2e48"/></marker></defs><rect x="288" y="14" width="104" height="36" rx="18" fill="#fff4cc" stroke="#d4a800" stroke-width="1.5"/><text x="340" y="39" font-size="16" font-family="Roboto Mono" font-weight="700" text-anchor="middle" fill="#1e2e48">A1</text><text x="340" y="8" font-size="9.5" text-anchor="middle" fill="#6b7a99">relative · relativ</text><rect x="508" y="84" width="104" height="36" rx="18" fill="#fff4cc" stroke="#d4a800" stroke-width="1.5"/><text x="560" y="109" font-size="16" font-family="Roboto Mono" font-weight="700" text-anchor="middle" fill="#1e2e48">$A$1</text><text x="560" y="136" font-size="9.5" text-anchor="middle" fill="#6b7a99">absolute · absolut (fix)</text><rect x="288" y="154" width="104" height="36" rx="18" fill="#fff4cc" stroke="#d4a800" stroke-width="1.5"/><text x="340" y="179" font-size="16" font-family="Roboto Mono" font-weight="700" text-anchor="middle" fill="#1e2e48">A$1</text><text x="340" y="206" font-size="9.5" text-anchor="middle" fill="#6b7a99">row fixed · Zeile fix</text><rect x="68" y="84" width="104" height="36" rx="18" fill="#fff4cc" stroke="#d4a800" stroke-width="1.5"/><text x="120" y="109" font-size="16" font-family="Roboto Mono" font-weight="700" text-anchor="middle" fill="#1e2e48">$A1</text><text x="120" y="136" font-size="9.5" text-anchor="middle" fill="#6b7a99">column fixed · Spalte fix</text><line x1="395" y1="34" x2="520" y2="80" stroke="#1e2e48" stroke-width="2" marker-end="url(#ah)"/><line x1="520" y1="128" x2="395" y2="172" stroke="#1e2e48" stroke-width="2" marker-end="url(#ah)"/><line x1="285" y1="172" x2="160" y2="128" stroke="#1e2e48" stroke-width="2" marker-end="url(#ah)"/><line x1="160" y1="80" x2="285" y2="34" stroke="#1e2e48" stroke-width="2" marker-end="url(#ah)"/><rect x="290" y="88" width="100" height="34" rx="6" fill="#1e2e48" stroke="#1e2e48" stroke-width="1.5"/><text x="340.0" y="110.0" font-size="15" text-anchor="middle" fill="#fbc92d" font-weight="700">F4</text><text x="340" y="140" font-size="9.5" text-anchor="middle" fill="#6b7a99">each press · jedes Drücken</text></svg><div class="diagram-caption">Press F4 inside a reference to switch the type · F4 im Bezug drücken wechselt die Art</div></div><figure class="shot "><img src="assets/xl_bezug_f4_edit.jpg" alt="Excel screenshot: Edit mode (F2) on C6: Excel colours each reference. Here F4 changes the one under the cursor."><figcaption><span class="shot-tag">EXCEL</span>Edit mode (F2) on C6: Excel colours each reference. Here F4 changes the one under the cursor. · <i>Bearbeitungsmodus (F2) in C6: Excel färbt jeden Bezug ein. F4 ändert den Bezug beim Cursor.</i></figcaption></figure><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">A <strong>relative reference</strong> like B5 moves when you copy it. An <strong>absolute reference</strong> like $B$2 stays fixed.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">A <strong>mixed reference</strong> fixes one part: $F5 fixes the column, G$4 fixes the row.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>AutoFill</strong>: drag the <strong>fill handle</strong> at the bottom right of a cell. It copies formulas and continues series.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text">Missing $ is the classic SA mistake: =B5*B2 turns into =B6*B3, and B3 is empty.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Ein <strong>relativer Bezug</strong> wie B5 wandert beim Kopieren mit. Ein <strong>absoluter Bezug</strong> wie $B$2 bleibt fix.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Ein <strong>gemischter Bezug</strong> fixiert einen Teil: $F5 fixiert die Spalte, G$4 die Zeile.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>Autoausfüllen</strong>: das <strong>Ausfüllkästchen</strong> rechts unten an der Zelle ziehen. Es kopiert Formeln und setzt Reihen fort.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text">Fehlendes $ ist der Klassiker bei der SA: =B5*B2 wird zu =B6*B3, und B3 ist leer.</div></div></div></div></div><div class="shot-pair"><figure class="shot "><img src="assets/xl_autofill_drag.jpg" alt="Excel screenshot: Dragging the fill handle: the tip shows the next value"><figcaption><span class="shot-tag">EXCEL</span>Dragging the fill handle: the tip shows the next value · <i>Ziehen am Ausfüllkästchen: der Tipp zeigt den nächsten Wert</i></figcaption></figure><figure class="shot "><img src="assets/xl_autofill_done.jpg" alt="Excel screenshot: Result: Woche 1 to 9, 5 to 45, one Monday per week"><figcaption><span class="shot-tag">EXCEL</span>Result: Woche 1 to 9, 5 to 45, one Monday per week · <i>Ergebnis: Woche 1 bis 9, 5 bis 45, je ein Montag</i></figcaption></figure></div><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>G5 =$F5*(1-G$4) is copied to I8. Result? · Ergebnis?</strong></p><p>Formula · Formel: =$F8*(1-I$4).</p><p>100 € · (1 − 15 %) = 85 €.</p></div></div><div class="section page-break" id="s5"><div class="section-header no-break"><div class="section-num">5</div>
+<div class="section-title-block"><div class="section-title-en">Conditional Formatting</div><div class="section-title-de">Bedingte Formatierung</div></div></div><figure class="shot w80"><img src="assets/xl_bedingt.jpg" alt="Excel screenshot: Sheet Bedingt: months at or above the Zielmenge in F2 turn pink, column C shows data bars."><figcaption><span class="shot-tag">EXCEL</span>Sheet Bedingt: months at or above the Zielmenge in F2 turn pink, column C shows data bars. · <i>Monate ab der Zielmenge in F2 werden rosa, Spalte C zeigt Datenbalken.</i></figcaption></figure><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>Conditional formatting</strong> formats cells by itself when they meet a rule. Path: Home › Conditional Formatting.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">A <strong>rule with a cell reference</strong> compares with a cell, not a number. Change F2 and the colours follow.</div></div></div><ul class="content-list"><li><strong>Data bars</strong>: longer bar, larger value.</li><li><strong>Colour scales</strong>: red for small, green for large values.</li></ul><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text">Write $F$2 in the rule, not 40000. $B4 lets every row check its own value.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Die <strong>bedingte Formatierung</strong> formatiert Zellen von selbst, wenn eine Regel zutrifft. Weg: Start › Bedingte Formatierung.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Eine <strong>Regel mit Zellbezug</strong> vergleicht mit einer Zelle statt einer Zahl. Ändert sich F2, ändern sich die Farben.</div></div></div><ul class="content-list"><li><strong>Datenbalken</strong>: längerer Balken, größerer Wert.</li><li><strong>Farbskalen</strong>: Rot für kleine, Grün für große Werte.</li></ul><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text">In der Regel $F$2 schreiben, nicht 40000. $B4 lässt jede Zeile ihren eigenen Wert prüfen.</div></div></div></div></div><figure class="shot w80"><img src="assets/xl_regeln.jpg" alt="Excel screenshot: Manage Rules shows the formula rule =$B4&gt;=$F$2 for $B$4:$B$15"><figcaption><span class="shot-tag">EXCEL</span>Manage Rules shows the formula rule =$B4>=$F$2 for $B$4:$B$15 · <i>Regeln verwalten zeigt die Formelregel =$B4>=$F$2</i></figcaption></figure><div class="table-wrap no-break"><table class="vsn-table kw-table"><thead><tr><th>English Excel</th><th>Deutsches Excel</th></tr></thead><tbody><tr><td>Home › Conditional Formatting › New Rule</td><td>Start › Bedingte Formatierung › Neue Regel</td></tr><tr><td>Use a formula to determine which cells to format</td><td>Formel zur Ermittlung der zu formatierenden Zellen verwenden</td></tr><tr><td>Data Bars · Color Scales · Manage Rules</td><td>Datenbalken · Farbskalen · Regeln verwalten</td></tr></tbody></table></div><figure class="shot w65"><img src="assets/xl_farbskala.jpg" alt="Excel screenshot: Colour scale on the branch sales: Enns Q1 is red, Linz Q3 is green"><figcaption><span class="shot-tag">EXCEL</span>Colour scale on the branch sales: Enns Q1 is red, Linz Q3 is green · <i>Farbskala auf den Filialumsätzen: Enns Q1 rot, Linz Q3 grün</i></figcaption></figure><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>F2 changes from 40,000 to 35,000. How many pink months? · Wie viele rosa Monate?</strong></p><p>Before · vorher: Juni, Juli, August, September = 4.</p><p>Now Mai and Oktober join · kommen dazu → 6.</p></div></div><div class="section page-break" id="s6"><div class="section-header no-break"><div class="section-num">6</div>
+<div class="section-title-block"><div class="section-title-en">Data Validation</div><div class="section-title-de">Datenüberprüfung</div></div></div><figure class="shot "><img src="assets/xl_dv_dialog.jpg" alt="Excel screenshot: Data › Data Validation: C4 allows a whole number between 1 and 500"><figcaption><span class="shot-tag">EXCEL</span>Data › Data Validation: C4 allows a whole number between 1 and 500 · <i>Daten › Datenüberprüfung: C4 erlaubt eine ganze Zahl zwischen 1 und 500</i></figcaption></figure><div class="shot-pair"><figure class="shot "><img src="assets/xl_dropdown.jpg" alt="Excel screenshot: B6: the drop-down list offers two entries"><figcaption><span class="shot-tag">EXCEL</span>B6: the drop-down list offers two entries · <i>Die Dropdownliste bietet zwei Einträge</i></figcaption></figure><figure class="shot "><img src="assets/xl_dv_fehler.jpg" alt="Excel screenshot: C6: 900 is blocked by the Stop alert"><figcaption><span class="shot-tag">EXCEL</span>C6: 900 is blocked by the Stop alert · <i>900 wird von der Stopp-Meldung blockiert</i></figcaption></figure></div><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>Data validation</strong> sets which entries a cell accepts. Tabs: Settings, Input Message, Error Alert.</div></div></div><ul class="content-list"><li>Allow: Whole number, Decimal, List, Date, Text length.</li><li>A <strong>drop-down list</strong> uses Allow = List. Source: <code>Stammkunde,Neukunde</code>.</li><li>An <strong>input message</strong> shows when you select the cell.</li></ul><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">An <strong>error alert</strong> appears after a wrong entry. Only the style Stop really blocks it.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text">Select the whole range first, then open the dialog.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Die <strong>Datenüberprüfung</strong> legt fest, welche Eingaben eine Zelle annimmt. Register: Einstellungen, Eingabemeldung, Fehlermeldung.</div></div></div><ul class="content-list"><li>Zulassen: Ganze Zahl, Dezimal, Liste, Datum, Textlänge.</li><li>Eine <strong>Dropdownliste</strong> nutzt Zulassen = Liste. Quelle: <code>Stammkunde;Neukunde</code>.</li><li>Eine <strong>Eingabemeldung</strong> erscheint beim Markieren der Zelle.</li></ul><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Eine <strong>Fehlermeldung</strong> erscheint nach einer falschen Eingabe. Nur der Typ Stopp blockiert wirklich.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text">Zuerst den ganzen Bereich markieren, dann den Dialog öffnen.</div></div></div></div></div><div class="table-wrap no-break"><table class="vsn-table "><thead><tr><th>Style · Typ</th><th>After a wrong entry · Nach falscher Eingabe</th></tr></thead><tbody><tr><td>Stop · Stopp</td><td>blocked: Retry or Cancel · blockiert: Wiederholen oder Abbrechen</td></tr><tr><td>Warning · Warnung</td><td>Continue? Yes keeps the value · Fortfahren? Ja behält den Wert</td></tr><tr><td>Information</td><td>OK keeps the value · OK behält den Wert</td></tr></tbody></table></div><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>Only grades 1 to 5 · Nur Noten 1 bis 5</strong></p><p>Allow · Zulassen: Whole number · Ganze Zahl, between · zwischen.</p><p>Minimum 1, Maximum 5, Error Alert · Fehlermeldung: Stop · Stopp.</p></div></div><div class="section page-break" id="s7"><div class="section-header no-break"><div class="section-num">7</div>
+<div class="section-title-block"><div class="section-title-en">Protection: Sheet, Workbook, File</div><div class="section-title-de">Schutz: Blattschutz, Arbeitsmappenschutz, Dateischutz</div></div></div><div class="diagram-wrap no-break"><svg viewBox="0 0 680 200" style="width:100%;height:auto;display:block" font-family="Open Sans, sans-serif"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2e48"/></marker></defs><rect x="20" y="20" width="640" height="170" rx="6" fill="#f7f8fb" stroke="#b0b7c3" stroke-width="1.5"/><text x="340.0" y="108.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="700"></text><text x="36" y="40" font-size="10.5" font-weight="700" fill="#1e2e48">File · Datei  →  Dateischutz (Kennwort zum Öffnen)</text><rect x="50" y="54" width="580" height="124" rx="6" fill="#eef4fb" stroke="#2980b9" stroke-width="1.5"/><text x="340.0" y="119.33333333333333" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="700"></text><text x="66" y="74" font-size="10.5" font-weight="700" fill="#2980b9">Workbook structure · Arbeitsmappe  →  Arbeitsmappenschutz</text><rect x="80" y="88" width="160" height="78" rx="6" fill="#fbe3f6" stroke="#dc4ebf" stroke-width="1.5"/><text x="160.0" y="130.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="700"></text><text x="160" y="104" font-size="10" font-weight="700" text-anchor="middle" fill="#1e2e48">Tabelle1</text><text x="160" y="126" font-size="9.5" text-anchor="middle" fill="#dc4ebf" font-weight="700">Sheet · Blatt  →  Blattschutz</text><text x="160" y="144" font-size="9" text-anchor="middle" fill="#1e2e48">locked cells · gesperrte Zellen</text><text x="160" y="158" font-size="9" text-anchor="middle" fill="#1e2e48">cannot be changed</text><rect x="260" y="88" width="160" height="78" rx="6" fill="#ffffff" stroke="#b0b7c3" stroke-width="1.5"/><text x="340.0" y="130.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="700"></text><text x="340" y="104" font-size="10" font-weight="700" text-anchor="middle" fill="#1e2e48">Tabelle2</text><rect x="440" y="88" width="160" height="78" rx="6" fill="#ffffff" stroke="#b0b7c3" stroke-width="1.5"/><text x="520.0" y="130.33333333333334" font-size="10" text-anchor="middle" fill="#1e2e48" font-weight="700"></text><text x="520" y="104" font-size="10" font-weight="700" text-anchor="middle" fill="#1e2e48">Tabelle3</text><text x="440" y="132" font-size="9" text-anchor="middle" fill="#6b7a99">add, delete, rename, move, hide sheets: blocked</text><text x="440" y="146" font-size="9" text-anchor="middle" fill="#6b7a99">Blätter einfügen, löschen, umbenennen: gesperrt</text></svg><div class="diagram-caption">Three layers of protection, from cells to the whole file · Drei Schutzstufen, von der Zelle bis zur Datei</div></div><div class="bilingual-grid"><div class="col-en"><div class="col-label"><span class="col-label-dot"></span>English</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>Protect Sheet</strong> blocks changes to locked cells. All cells start locked, but this only works once the sheet is protected.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>Protect Workbook</strong> structure stops adding, deleting, renaming, moving and hiding sheets.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text"><strong>File protection</strong> puts a password on the file: File › Info › Protect Workbook › Encrypt with Password.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Exam Tip</div><div class="callout-text">Order: unlock the input cells first (Ctrl + 1 › Protection), then protect the sheet.</div></div></div></div><div class="col-de"><div class="col-label"><span class="col-label-dot"></span>Deutsch</div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Der <strong>Blattschutz</strong> sperrt Änderungen an gesperrten Zellen. Alle Zellen sind gesperrt, das wirkt aber erst mit Blattschutz.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Der <strong>Arbeitsmappenschutz</strong> verhindert Einfügen, Löschen, Umbenennen, Verschieben und Ausblenden von Blättern.</div></div></div><div class="callout-box callout-def no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="#dc4ebf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Definition</div><div class="callout-text">Der <strong>Dateischutz</strong> setzt ein Kennwort auf die Datei: Datei › Informationen › Arbeitsmappe schützen › Mit Kennwort verschlüsseln.</div></div></div><div class="callout-box callout-tip no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" stroke="#d4a800" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="callout-content"><div class="callout-label">Prüfungstipp</div><div class="callout-text">Reihenfolge: zuerst Eingabezellen entsperren (Strg + 1 › Schutz), dann das Blatt schützen.</div></div></div></div></div><div class="shot-pair"><figure class="shot "><img src="assets/xl_blattschutz.jpg" alt="Excel screenshot: Review › Protect Sheet"><figcaption><span class="shot-tag">EXCEL</span>Review › Protect Sheet · <i>Überprüfen › Blatt schützen</i></figcaption></figure><figure class="shot "><img src="assets/xl_mappenschutz.jpg" alt="Excel screenshot: Review › Protect Workbook: Structure"><figcaption><span class="shot-tag">EXCEL</span>Review › Protect Workbook: Structure · <i>Überprüfen › Arbeitsmappe schützen: Struktur</i></figcaption></figure></div><figure class="shot w65"><img src="assets/xl_dateischutz_menu.jpg" alt="Excel screenshot: File › Info › Protect Workbook lists all options, including Encrypt with Password"><figcaption><span class="shot-tag">EXCEL</span>File › Info › Protect Workbook lists all options, including Encrypt with Password · <i>Datei › Informationen › Arbeitsmappe schützen zeigt alle Optionen</i></figcaption></figure><div class="callout-box callout-info no-break"><svg class="callout-icon" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#2980b9" stroke-width="2"/><path d="M12 16v-4" stroke="#2980b9" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8" r="1" fill="#2980b9"/></svg><div class="callout-content"><div class="callout-label">Note</div><div class="callout-text">A forgotten password cannot be recovered · Ein vergessenes Kennwort lässt sich nicht wiederherstellen.</div></div></div><div class="example-block no-break"><div class="example-label">Example · Beispiel</div><p><strong>Which protection? · Welcher Schutz?</strong></p><p>Formulas must stay safe → Blattschutz · Protect Sheet.</p><p>No deleting sheets → Arbeitsmappenschutz · Protect Workbook.</p><p>Strangers must not open the file → Dateischutz · File protection.</p></div></div>
+</body>
+</html>

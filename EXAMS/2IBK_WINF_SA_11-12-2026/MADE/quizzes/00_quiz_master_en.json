@@ -1,0 +1,486 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – Master Quiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "A free delivery is given for at least 40000 bottles (C4) and a Stammkunde (B4). Which formula is correct?",
+      "options": [
+        "=IF(OR(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+        "=IF(AND(C4>40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+        "=AND(IF(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+        "=IF(AND(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")"
+      ],
+      "correctAnswer": "=IF(AND(C4>=40000,B4=\"Stammkunde\"),\"Ja\",\"Nein\")",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Table G4:H6: Kinderfilm 12, Jugendfilm 18, nicht jugendfrei 18. C4 contains =IF(B4<=$H$4,$G$4,IF(B4<$H$5,$G$5,$G$6)). The film has age 18 in B4. What does C4 show?",
+      "options": [
+        "Jugendfilm",
+        "nicht jugendfrei",
+        "Kinderfilm",
+        "#N/A"
+      ],
+      "correctAnswer": "nicht jugendfrei",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet XVERWEIS: column A = Art.-Nr., column B = Artikelname. For a name you want the number that is LEFT of the name. Which function fits?",
+      "options": [
+        "VLOOKUP, because the table runs down",
+        "HLOOKUP, because the number is in another column",
+        "VLOOKUP, because Excel automatically searches to the left",
+        "XLOOKUP, because the search column does not have to be the first"
+      ],
+      "correctAnswer": "XLOOKUP, because the search column does not have to be the first",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Bezuege: B2 holds the VAT rate 20 %. C5 contains =B5*B2 (without dollar signs) and is copied to C6. What is in C6?",
+      "options": [
+        "=B6*B3",
+        "=B6*B2",
+        "=B6*$B$2",
+        "=B5*B3"
+      ],
+      "correctAnswer": "=B6*B3",
+      "points": 10,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The rule =$B4>=$F$2 is applied to A4:B15. Why is it $B4 and not B4 or $B$4?",
+      "options": [
+        "The row is fixed and the column relative, so all rows check the same value from B",
+        "The column is fixed and the row relative, so each row checks its own value from B in both columns",
+        "Both are fixed, so the rule stays exactly the same for every cell of the range",
+        "The dollar sign protects cell B4 from being overwritten by the rule"
+      ],
+      "correctAnswer": "The column is fixed and the row relative, so each row checks its own value from B in both columns",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In C4:C8 only whole numbers between 1 and 500 are allowed (error alert Stop). Which entry is rejected?",
+      "options": [
+        "120",
+        "500",
+        "12.5",
+        "250"
+      ],
+      "correctAnswer": "12.5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A number is entered in B3, B4 contains a formula. The formula must not be overwritten. Which protection fits?",
+      "options": [
+        "Protect Sheet, after B4 was unlocked",
+        "Protect Workbook structure, after B3 was unlocked",
+        "File protection with a password to open",
+        "Protect Sheet, after B3 was unlocked"
+      ],
+      "correctAnswer": "Protect Sheet, after B3 was unlocked",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Six customers (type, quantity): Stammkunde 52,000; Neukunde 61,000; Stammkunde 18,500; Neukunde 9,800; Stammkunde 44,000; Neukunde 40,000. How often does \"Ja\" appear with the AND formula (at least 40,000 bottles AND Stammkunde) and how often with the OR formula (at least 40,000 bottles OR Stammkunde)?",
+      "options": [
+        "AND 5 times, OR 2 times",
+        "AND 2 times, OR 6 times",
+        "AND 2 times, OR 5 times",
+        "AND 3 times, OR 5 times"
+      ],
+      "correctAnswer": "AND 2 times, OR 5 times",
+      "points": 15,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Heating costs from 30 m² 56 €, from 55 m² 78 €, from 75 m² 109 €, from 95 m² 130 €, from 125 m² 168 € are in B16:C20. C3 contains 56 m². Which amount does =IF(C3>=$B$20,$C$20,IF(C3>=$B$19,$C$19,IF(C3>=$B$18,$C$18,IF(C3>=$B$17,$C$17,$C$16)))) return?",
+      "options": [
+        "78 €",
+        "56 €",
+        "109 €",
+        "130 €"
+      ],
+      "correctAnswer": "78 €",
+      "points": 15,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "H4:I8 contains: from 30 m² 56 €, from 55 m² 78 €, from 75 m² 109 €, from 95 m² 130 €, from 125 m² 168 €. What does =VLOOKUP(B4,$H$4:$I$8,2,TRUE) return when B4 contains 100 m²?",
+      "options": [
+        "168 €, because Excel rounds up to the next larger value",
+        "130 €, because 95 is the largest value ≤ 100",
+        "#N/A, because there is no row 100",
+        "100 €, because Excel returns the lookup value"
+      ],
+      "correctAnswer": "130 €, because 95 is the largest value ≤ 100",
+      "points": 15,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "G5 contains =$F5*(1-G$4) and is copied to I8. Which formula is then in I8 and what does it give if F8 = 100 € and I4 = 15 %?",
+      "options": [
+        "=$I8*(1-I$4), the result is 0 €",
+        "=$F8*(1-I$8), the result is 100 €",
+        "=$F8*(1-I$4), the result is 85 €",
+        "=$F5*(1-G$4), the result is 9.50 €"
+      ],
+      "correctAnswer": "=$F8*(1-I$4), the result is 85 €",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "F2 holds the target quantity 40,000, the rule =$B4>=$F$2 marks 4 months (Juni to September). F2 is changed to 35,000. How many months are pink afterwards?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "6",
+      "points": 15,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "With which error alert styles can the wrong value still stay in the cell?",
+      "options": [
+        "Only with Stop",
+        "With Warning and Information",
+        "With Stop and Warning",
+        "With no style"
+      ],
+      "correctAnswer": "With Warning and Information",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Strangers must not be able to open the file at all. Which protection fits?",
+      "options": [
+        "File protection with a password to modify",
+        "File protection with a password to open",
+        "Protect Sheet with a password",
+        "Protect Workbook structure with a password"
+      ],
+      "correctAnswer": "File protection with a password to open",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What does AND do inside an IF function?",
+      "options": [
+        "It is extended: one TRUE condition is enough, so there are more hits",
+        "It is restrictive: all conditions must be TRUE, so there are fewer hits",
+        "It is restrictive: one TRUE condition is enough, so there are fewer hits",
+        "It is extended: all conditions must be TRUE, so there are more hits"
+      ],
+      "correctAnswer": "It is restrictive: all conditions must be TRUE, so there are fewer hits",
+      "points": 10,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "You write a nested IF for a \"from\" table that uses >=. Where do you start?",
+      "options": [
+        "With the smallest limit, then upwards",
+        "With the middle limit, then outwards",
+        "With the largest limit, then downwards",
+        "The order does not matter, Excel checks all at once"
+      ],
+      "correctAnswer": "With the largest limit, then downwards",
+      "points": 10,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which 4th argument fits tariff names like \"Flower 7\"?",
+      "options": [
+        "FALSE, because the name must be found exactly",
+        "TRUE, because text is always searched approximately",
+        "TRUE, because leaving it out otherwise gives an error",
+        "FALSE, because otherwise the table must be sorted"
+      ],
+      "correctAnswer": "FALSE, because the name must be found exactly",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "You copy a formula from G5 to I8. What do the references $B$2, $F5 and G$4 become?",
+      "options": [
+        "$B$2 stays, $F5 becomes $I8, G$4 becomes I$8",
+        "$B$2 stays, $F5 becomes $F8, G$4 becomes I$4",
+        "$B$2 becomes $D$5, $F5 becomes $F8, G$4 becomes I$4",
+        "$B$2 stays, $F5 stays $F5, G$4 becomes I$8"
+      ],
+      "correctAnswer": "$B$2 stays, $F5 becomes $F8, G$4 becomes I$4",
+      "points": 15,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Farbskala, Red-Yellow-Green scale: Enns Q1 (15) is the smallest, Linz Q3 (78) the largest value. Which colours do the two cells have?",
+      "options": [
+        "Enns green, Linz red",
+        "Enns red, Linz green",
+        "Enns yellow, Linz green",
+        "Enns red, Linz yellow"
+      ],
+      "correctAnswer": "Enns red, Linz green",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "How do you enter a drop-down list with Stammkunde and Neukunde as the source in English Excel?",
+      "options": [
+        "Stammkunde;Neukunde",
+        "Stammkunde Neukunde",
+        "Stammkunde|Neukunde",
+        "Stammkunde,Neukunde"
+      ],
+      "correctAnswer": "Stammkunde,Neukunde",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Sheet Schutz: B3 = 100 is unlocked, B4 =B3*1.2 is locked, the sheet is protected. You type 250 into B3. What does B4 show?",
+      "options": [
+        "300",
+        "120",
+        "250",
+        "350"
+      ],
+      "correctAnswer": "300",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is IFS called in German Excel?",
+      "options": [
+        "WENNDANN",
+        "SONSTWENN",
+        "WENNALS",
+        "WENNS"
+      ],
+      "correctAnswer": "WENNS",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which German term means \"nested IF\"?",
+      "options": [
+        "verschachtelte WENN-Funktion",
+        "WENNS-Funktion",
+        "WENN-ODER-Funktion",
+        "geteilte WENN-Funktion"
+      ],
+      "correctAnswer": "verschachtelte WENN-Funktion",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is VLOOKUP called in German Excel?",
+      "options": [
+        "WVERWEIS",
+        "SVERWEIS",
+        "XVERWEIS",
+        "SUCHEN"
+      ],
+      "correctAnswer": "SVERWEIS",
+      "points": 5,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which German term means \"absolute reference\"?",
+      "options": [
+        "relativer Bezug",
+        "gemischter Bezug",
+        "absoluter Bezug",
+        "fester Verweis"
+      ],
+      "correctAnswer": "absoluter Bezug",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which German term means \"Data Bars\"?",
+      "options": [
+        "Datenbalken",
+        "Farbskalen",
+        "Datenreihen",
+        "Balkendiagramm"
+      ],
+      "correctAnswer": "Datenbalken",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which setting allows only the grades 1 to 5 in a cell?",
+      "options": [
+        "Decimal, between, minimum 1, maximum 5",
+        "Text length, between, minimum 1, maximum 5",
+        "Whole number, between, minimum 1, maximum 5",
+        "Whole number, not between, minimum 1, maximum 5"
+      ],
+      "correctAnswer": "Whole number, between, minimum 1, maximum 5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is \"Protect Sheet\" called in German Excel?",
+      "options": [
+        "Arbeitsmappe schützen",
+        "Datei schützen",
+        "Blatt schützen",
+        "Zellen schützen"
+      ],
+      "correctAnswer": "Blatt schützen",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "true-false",
+      "text": "Text results like \"Ja\" must be written in quotation marks inside the IF function, otherwise #NAME? appears.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "true-false",
+      "text": "For the film categories the nested IF and IFS give the same results.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "nested-if"
+    },
+    {
+      "type": "true-false",
+      "text": "A flat has 25 m². The VLOOKUP with TRUE in the heating cost table (first row: from 30 m²) returns 56 €.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "true-false",
+      "text": "The mixed reference $F5 fixes row 5.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "cell-references"
+    },
+    {
+      "type": "true-false",
+      "text": "A rule with the fixed number 40000 instead of $F$2 adapts automatically when F2 is changed.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is \"Data Validation\" called in German Excel?",
+      "options": [
+        "Dateiüberprüfung",
+        "Datenüberprüfung",
+        "Datenüberwachung",
+        "Zellenüberprüfung"
+      ],
+      "correctAnswer": "Datenüberprüfung",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "A forgotten password cannot be recovered.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "open-ended",
+      "text": "Hotel Schober is a Neukunde and ordered exactly 40,000 bottles. Why does the OR formula (Treuebonus) give \"Ja\" but the AND formula (Gratislieferung) gives \"Nein\"?",
+      "options": [],
+      "correctAnswer": "40,000 >= 40,000 is TRUE. OR needs only one TRUE condition, so \"Ja\". AND also needs Stammkunde, which is FALSE here (Neukunde), so \"Nein\".",
+      "points": 20,
+      "topic": "if-and-or"
+    },
+    {
+      "type": "open-ended",
+      "text": "For the heating costs (table B16:C20: from 30 m² 56 €, from 55 m² 78 €, from 75 m² 109 €, from 95 m² 130 €, from 125 m² 168 €; area in C3) write the nested IF formula with fixed table cells. Justify the order.",
+      "options": [],
+      "correctAnswer": "=IF(C3>=$B$20,$C$20,IF(C3>=$B$19,$C$19,IF(C3>=$B$18,$C$18,IF(C3>=$B$17,$C$17,$C$16)))). The formula uses >=, so it starts with the largest limit, because Excel takes the first TRUE test. 5 results = 4 IFs = 4 closing brackets. The dollar signs fix the table so the formula can be copied.",
+      "points": 25,
+      "topic": "nested-if"
+    },
+    {
+      "type": "open-ended",
+      "text": "Explain the difference between TRUE and FALSE in the 4th argument of VLOOKUP and say when you use which.",
+      "options": [],
+      "correctAnswer": "TRUE = approximate match: finds the largest value ≤ lookup value, the first column must be sorted ascending, used for \"from\" tables (from m², from floor). If the argument is left out, TRUE applies. With an unsorted table you get wrong values without an error. FALSE = exact match: finds exactly the lookup value, any order, used for names, article numbers, tariffs. Not in the table → #N/A.",
+      "points": 20,
+      "topic": "lookup-functions"
+    },
+    {
+      "type": "open-ended",
+      "text": "Explain the three reference types (relative, absolute, mixed) with one example each and say what happens when copying.",
+      "options": [],
+      "correctAnswer": "Relative (B5): shifts when copied, =B5+C5 in D5 becomes =B6+C6 in D6. Absolute ($B$2): never changes, the dollar signs fix column and row, for example the VAT rate. Mixed ($F5 or G$4): fixes only one part, $F5 fixes column F, G$4 fixes row 4, useful for tables that calculate in two directions, for example =$F5*(1-G$4).",
+      "points": 20,
+      "topic": "cell-references"
+    },
+    {
+      "type": "open-ended",
+      "text": "Describe the steps to highlight in pink all rows A4:B15 of sheet Bedingt in which the value in column B is at least as large as the target quantity in F2.",
+      "options": [],
+      "correctAnswer": "Select A4:B15. Home › Conditional Formatting › New Rule › Use a formula to determine which cells to format. Enter the rule =$B4>=$F$2 and choose a pink fill. $F$2 is absolute so every row uses the same target and the highlighting follows when F2 changes. $B4 fixes the column, the row stays relative. Result at 40,000: Juni to September (4 months).",
+      "points": 20,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "true-false",
+      "text": "An input message appears as soon as the cell is selected, an error alert only after a wrong entry.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "Protect Workbook structure prevents changes to the contents of locked cells.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "protection"
+    }
+  ]
+}

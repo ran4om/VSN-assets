@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – Schutz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "In B3 wird eine Zahl eingegeben, in B4 steht eine Formel. Die Formel darf nicht überschrieben werden. Welcher Schutz passt?",
+      "options": [
+        "Blattschutz, nachdem B4 entsperrt wurde",
+        "Arbeitsmappenschutz, nachdem B3 entsperrt wurde",
+        "Dateischutz mit Kennwort zum Öffnen",
+        "Blattschutz, nachdem B3 entsperrt wurde"
+      ],
+      "correctAnswer": "Blattschutz, nachdem B3 entsperrt wurde",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blätter sollen nicht gelöscht oder umbenannt werden können, Zellinhalte dürfen änderbar bleiben. Welcher Schutz passt?",
+      "options": [
+        "Blattschutz, damit alle Blätter gesperrt sind",
+        "Dateischutz mit Kennwort zum Ändern",
+        "Arbeitsmappenschutz, die Zellinhalte bleiben änderbar",
+        "Dateischutz mit Kennwort zum Öffnen"
+      ],
+      "correctAnswer": "Arbeitsmappenschutz, die Zellinhalte bleiben änderbar",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Fremde dürfen die Datei gar nicht öffnen. Welcher Schutz passt?",
+      "options": [
+        "Dateischutz mit Kennwort zum Ändern",
+        "Dateischutz mit Kennwort zum Öffnen",
+        "Blattschutz mit Kennwort",
+        "Arbeitsmappenschutz mit Kennwort"
+      ],
+      "correctAnswer": "Dateischutz mit Kennwort zum Öffnen",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Schutz: B3 = 100 ist entsperrt, B4 =B3*1,2 ist gesperrt, das Blatt ist geschützt. Du tippst in B3 die Zahl 250. Was zeigt B4?",
+      "options": [
+        "300",
+        "120",
+        "250",
+        "350"
+      ],
+      "correctAnswer": "300",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In welcher Reihenfolge machst du nur die Zelle B3 änderbar?",
+      "options": [
+        "Erst das Blatt schützen, dann B3 entsperren",
+        "Nur B3 entsperren, das Blatt muss nicht geschützt werden",
+        "Das Blatt schützen, B3 entsperrt sich dabei von selbst",
+        "Erst B3 entsperren, dann das Blatt schützen"
+      ],
+      "correctAnswer": "Erst B3 entsperren, dann das Blatt schützen",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"Blatt schützen\" im englischen Excel?",
+      "options": [
+        "Lock Sheet",
+        "Secure Sheet",
+        "Protect Sheet",
+        "Freeze Sheet"
+      ],
+      "correctAnswer": "Protect Sheet",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie öffnet sich eine Datei, die nur mit einem Kennwort zum Ändern gesichert ist, ohne dieses Kennwort?",
+      "options": [
+        "Gar nicht, die Datei bleibt zu",
+        "Schreibgeschützt, sie lässt sich ansehen",
+        "Normal, das Kennwort wird ignoriert",
+        "Mit entfernten Formeln"
+      ],
+      "correctAnswer": "Schreibgeschützt, sie lässt sich ansehen",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "true-false",
+      "text": "Ein vergessenes Kennwort lässt sich nicht wiederherstellen.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "protection"
+    },
+    {
+      "type": "true-false",
+      "text": "Der Arbeitsmappenschutz verhindert Änderungen an den Inhalten gesperrter Zellen.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "protection"
+    },
+    {
+      "type": "open-ended",
+      "text": "Beschreibe, wie du in Blatt Schutz die Eingabezelle B3 entsperrst und danach das Blatt schützt. Warum ist die Reihenfolge wichtig?",
+      "options": [],
+      "correctAnswer": "B3 markieren. Zellen formatieren (Strg + 1) › Schutz › Haken bei Gesperrt entfernen. Danach Überprüfen › Blatt schützen. Alle Zellen sind standardmäßig gesperrt, die Sperre wirkt aber erst, wenn das Blatt geschützt ist. Entsperren ohne Blattschutz schützt nichts. Danach lässt sich B3 ändern, B4 (Formel) wird verweigert.",
+      "points": 20,
+      "topic": "protection"
+    }
+  ]
+}

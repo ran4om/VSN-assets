@@ -1,0 +1,120 @@
+{
+  "title": "Wirtschaftsinformatik SA 11.12.2026 – Bedingte Formatierung",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Die Regel =$B4>=$F$2 wird auf A4:B15 angewendet. Warum steht $B4 und nicht B4 oder $B$4?",
+      "options": [
+        "Die Zeile ist fix und die Spalte relativ, so prüfen alle Zeilen denselben Wert aus B",
+        "Die Spalte ist fix und die Zeile relativ, so prüft jede Zeile in beiden Spalten ihren Wert aus B",
+        "Beides ist fix, so bleibt die Regel für jede Zelle des Bereichs genau gleich",
+        "Das Dollarzeichen schützt die Zelle B4 davor, von der Regel überschrieben zu werden"
+      ],
+      "correctAnswer": "Die Spalte ist fix und die Zeile relativ, so prüft jede Zeile in beiden Spalten ihren Wert aus B",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "In F2 steht die Zielmenge 40.000, die Regel =$B4>=$F$2 markiert 4 Monate (Juni bis September). F2 wird auf 35.000 geändert. Wie viele Monate sind danach rosa?",
+      "options": [
+        "6",
+        "4",
+        "5",
+        "8"
+      ],
+      "correctAnswer": "6",
+      "points": 15,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Markierung soll sich bei Änderung von F2 anpassen. Welche Regel ist richtig?",
+      "options": [
+        "=$B4>=40000",
+        "=$B4>=F2",
+        "=B4>=$F$2",
+        "=$B4>=$F$2"
+      ],
+      "correctAnswer": "=$B4>=$F$2",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche bedingte Formatierung zeichnet in jede Zelle einen Balken, wobei ein längerer Balken einen größeren Wert bedeutet?",
+      "options": [
+        "Farbskalen",
+        "Neue Regel",
+        "Datenbalken",
+        "Regeln verwalten"
+      ],
+      "correctAnswer": "Datenbalken",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Blatt Farbskala, Skala Rot-Gelb-Grün: Enns Q1 (15) ist der kleinste, Linz Q3 (78) der größte Wert. Welche Farben haben die beiden Zellen?",
+      "options": [
+        "Enns grün, Linz rot",
+        "Enns rot, Linz grün",
+        "Enns gelb, Linz grün",
+        "Enns rot, Linz gelb"
+      ],
+      "correctAnswer": "Enns rot, Linz grün",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Wie heißt \"Datenbalken\" im englischen Excel?",
+      "options": [
+        "Data Bars",
+        "Bar Charts",
+        "Color Scales",
+        "Data Lines"
+      ],
+      "correctAnswer": "Data Bars",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welcher Weg führt zur Regel mit einer Formel?",
+      "options": [
+        "Daten › Datenüberprüfung › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden",
+        "Überprüfen › Bedingte Formatierung › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden",
+        "Start › Zellen formatieren › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden",
+        "Start › Bedingte Formatierung › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden"
+      ],
+      "correctAnswer": "Start › Bedingte Formatierung › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "true-false",
+      "text": "Mit \"Regeln verwalten\" kann man bestehende Regeln der bedingten Formatierung bearbeiten oder löschen.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Regel mit der fixen Zahl 40000 statt $F$2 passt sich automatisch an, wenn F2 geändert wird.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "conditional-formatting"
+    },
+    {
+      "type": "open-ended",
+      "text": "Beschreibe die Schritte, um in Blatt Bedingt alle Zeilen A4:B15 rosa zu markieren, in denen der Wert in Spalte B mindestens so groß ist wie die Zielmenge in F2.",
+      "options": [],
+      "correctAnswer": "A4:B15 markieren. Start › Bedingte Formatierung › Neue Regel › Formel zur Ermittlung der zu formatierenden Zellen verwenden. Regel =$B4>=$F$2 eingeben und eine rosa Füllung wählen. $F$2 ist absolut, damit jede Zeile dasselbe Ziel nimmt und die Markierung bei Änderung von F2 mitgeht. $B4 fixiert die Spalte, die Zeile bleibt relativ. Ergebnis bei 40.000: Juni bis September (4 Monate).",
+      "points": 20,
+      "topic": "conditional-formatting"
+    }
+  ]
+}

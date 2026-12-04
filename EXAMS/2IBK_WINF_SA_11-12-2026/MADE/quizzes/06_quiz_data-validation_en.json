@@ -1,0 +1,120 @@
+{
+  "title": "Business Informatics SA 11.12.2026 – Data Validation",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "In C4:C8 only whole numbers between 1 and 500 are allowed (error alert Stop). Which entry is rejected?",
+      "options": [
+        "120",
+        "500",
+        "12.5",
+        "250"
+      ],
+      "correctAnswer": "12.5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "With which error alert styles can the wrong value still stay in the cell?",
+      "options": [
+        "Only with Stop",
+        "With Warning and Information",
+        "With Stop and Warning",
+        "With no style"
+      ],
+      "correctAnswer": "With Warning and Information",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The value 900 must never remain in C6. Which error alert style do you choose?",
+      "options": [
+        "Stop",
+        "Warning",
+        "Information",
+        "Input Message"
+      ],
+      "correctAnswer": "Stop",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "How do you enter a drop-down list with Stammkunde and Neukunde as the source in English Excel?",
+      "options": [
+        "Stammkunde;Neukunde",
+        "Stammkunde Neukunde",
+        "Stammkunde|Neukunde",
+        "Stammkunde,Neukunde"
+      ],
+      "correctAnswer": "Stammkunde,Neukunde",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which setting allows only the grades 1 to 5 in a cell?",
+      "options": [
+        "Decimal, between, minimum 1, maximum 5",
+        "Text length, between, minimum 1, maximum 5",
+        "Whole number, between, minimum 1, maximum 5",
+        "Whole number, not between, minimum 1, maximum 5"
+      ],
+      "correctAnswer": "Whole number, between, minimum 1, maximum 5",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is \"Data Validation\" called in German Excel?",
+      "options": [
+        "Dateiüberprüfung",
+        "Datenüberprüfung",
+        "Datenüberwachung",
+        "Zellenüberprüfung"
+      ],
+      "correctAnswer": "Datenüberprüfung",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which three tabs does the Data Validation dialog have?",
+      "options": [
+        "Settings, Input Message, Error Alert",
+        "Settings, Warning, Stop",
+        "Allow, Source, Error Alert",
+        "Input Message, Error Alert, Protection"
+      ],
+      "correctAnswer": "Settings, Input Message, Error Alert",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "An input message appears as soon as the cell is selected, an error alert only after a wrong entry.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "data-validation"
+    },
+    {
+      "type": "true-false",
+      "text": "If \"Stammkundin\" is typed into a cell with the list Stammkunde,Neukunde and error style Stop, the entry is accepted because it looks similar.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 10,
+      "topic": "data-validation"
+    },
+    {
+      "type": "open-ended",
+      "text": "Set up data validation for C4:C8: only whole numbers from 1 to 500, with a Stop alert titled \"Invalid quantity\" for wrong entries. Describe the path and settings.",
+      "options": [],
+      "correctAnswer": "Select C4:C8. Data › Data Validation. Settings tab: Allow = Whole number, Data = between, minimum 1, maximum 500. Error Alert tab: style Stop, title \"Invalid quantity\", a text asking for a whole number from 1 to 500. Afterwards 0, 900 and 12.5 are blocked, 120 and 500 are allowed.",
+      "points": 20,
+      "topic": "data-validation"
+    }
+  ]
+}
