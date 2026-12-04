@@ -1,0 +1,120 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Solving methods",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Both equations of a system already read “y = …” (for example y = −5 + 4x and y = 5x + 20). Which statement about choosing the method is correct?",
+   "options": [
+    "The addition method only fits with coefficient 1",
+    "The substitution method only works with fractions",
+    "The equating method fits best",
+    "The graphical method gives a different result"
+   ],
+   "correctAnswer": "The equating method fits best",
+   "points": 5,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In the system I: 9x − 8y = 16 and II: −9x − 7y = 14 the x terms have opposite coefficients. Which method is fastest?",
+   "options": [
+    "Substitution method, because a coefficient is 1",
+    "Addition method, because x drops out when adding",
+    "Equating method, because both equations read y = …",
+    "Graphical solving, because two points are enough"
+   ],
+   "correctAnswer": "Addition method, because x drops out when adding",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Solve the system I: 4x + 3y = 24 and II: 2x − y = 2. What is the solution (x | y)?",
+   "options": [
+    "(4 | 3)",
+    "(6 | 0)",
+    "(3 | −4)",
+    "(3 | 4)"
+   ],
+   "correctAnswer": "(3 | 4)",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In the system I: 3x + 4y = 18 and II: 5x − 2y = 4 you want to eliminate y. Which step works?",
+   "options": [
+    "Multiply II by 2, then add I and II",
+    "Multiply II by 2, then subtract II from I",
+    "Multiply I by 2, then add I and II",
+    "Multiply II by −2, then add I and II"
+   ],
+   "correctAnswer": "Multiply II by 2, then add I and II",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Equating method: I: y = 20 − x and II: y = 32 − 2x. Which solution do you get?",
+   "options": [
+    "x = 8 und y = 12",
+    "x = −12 und y = 32",
+    "x = 12 und y = 8",
+    "x = 52 und y = 32"
+   ],
+   "correctAnswer": "x = 12 und y = 8",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Substitution method: I: 3x + 5y = 59 and II: x = y + 1. If you insert II into I, which working is correct?",
+   "options": [
+    "3y + 1 + 5y = 59, also y = 7,25",
+    "3y + 3 + 5y = 59, also y = 7",
+    "3y − 3 + 5y = 59, also y = 7,75",
+    "3y + 3 − 5y = 59, also y = −28"
+   ],
+   "correctAnswer": "3y + 3 + 5y = 59, also y = 7",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "You want to draw 3x + 2y = 16 and rewrite it as y = k·x + d. Which result is correct?",
+   "options": [
+    "y = 1,5x + 8",
+    "y = −1,5x + 16",
+    "y = −2/3·x + 8",
+    "y = −1,5x + 8"
+   ],
+   "correctAnswer": "y = −1,5x + 8",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "true-false",
+   "text": "With the elimination method you may only add the equations, never subtract them.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "true-false",
+   "text": "You do the check in both original equations.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "open-ended",
+   "text": "Solve the system I: 2x + 3y = 12 and II: 4x − y = 10 with a method of your choice and check the result.",
+   "options": [],
+   "correctAnswer": "Elimination: II · 3 gives 12x − 3y = 30. Add I: 14x = 42, so x = 3. Insert into II: 12 − y = 10, so y = 2. Solution (3 | 2). Check: 2·3 + 3·2 = 12 ✓ and 4·3 − 2 = 10 ✓. (Substitution also works: y = 4x − 10.)",
+   "points": 20,
+   "topic": "solving-methods"
+  }
+ ]
+}

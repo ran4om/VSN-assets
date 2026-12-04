@@ -1,0 +1,120 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Lösungsverfahren",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Beide Gleichungen eines Systems lauten schon „y = …“ (zum Beispiel y = −5 + 4x und y = 5x + 20). Welche Aussage über die Wahl des Verfahrens stimmt?",
+   "options": [
+    "Das Additionsverfahren passt nur bei Koeffizient 1",
+    "Das Einsetzungsverfahren geht nur bei Brüchen",
+    "Das Gleichsetzungsverfahren passt am besten",
+    "Das grafische Verfahren gibt ein anderes Ergebnis"
+   ],
+   "correctAnswer": "Das Gleichsetzungsverfahren passt am besten",
+   "points": 5,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Im System I: 9x − 8y = 16 und II: −9x − 7y = 14 haben die x-Terme entgegengesetzte Koeffizienten. Welches Verfahren ist am schnellsten?",
+   "options": [
+    "Einsetzungsverfahren, weil ein Koeffizient 1 ist",
+    "Additionsverfahren, weil x beim Addieren wegfällt",
+    "Gleichsetzungsverfahren, weil beide Gleichungen y = … lauten",
+    "Grafisches Lösen, weil zwei Punkte genügen"
+   ],
+   "correctAnswer": "Additionsverfahren, weil x beim Addieren wegfällt",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Löse das System I: 4x + 3y = 24 und II: 2x − y = 2. Wie lautet die Lösung (x | y)?",
+   "options": [
+    "(4 | 3)",
+    "(6 | 0)",
+    "(3 | −4)",
+    "(3 | 4)"
+   ],
+   "correctAnswer": "(3 | 4)",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Im System I: 3x + 4y = 18 und II: 5x − 2y = 4 soll y eliminiert werden. Welcher Schritt führt zum Ziel?",
+   "options": [
+    "II mit 2 multiplizieren, dann I und II addieren",
+    "II mit 2 multiplizieren, dann II von I subtrahieren",
+    "I mit 2 multiplizieren, dann I und II addieren",
+    "II mit −2 multiplizieren, dann I und II addieren"
+   ],
+   "correctAnswer": "II mit 2 multiplizieren, dann I und II addieren",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Gleichsetzungsverfahren: I: y = 20 − x und II: y = 32 − 2x. Welche Lösung ergibt sich?",
+   "options": [
+    "x = 8 und y = 12",
+    "x = −12 und y = 32",
+    "x = 12 und y = 8",
+    "x = 52 und y = 32"
+   ],
+   "correctAnswer": "x = 12 und y = 8",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Einsetzungsverfahren: I: 3x + 5y = 59 und II: x = y + 1. Setzt man II in I ein, welche Umformung ist richtig?",
+   "options": [
+    "3y + 1 + 5y = 59, also y = 7,25",
+    "3y + 3 + 5y = 59, also y = 7",
+    "3y − 3 + 5y = 59, also y = 7,75",
+    "3y + 3 − 5y = 59, also y = −28"
+   ],
+   "correctAnswer": "3y + 3 + 5y = 59, also y = 7",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Du willst 3x + 2y = 16 zeichnen und formst nach y um (y = k·x + d). Welches Ergebnis ist richtig?",
+   "options": [
+    "y = 1,5x + 8",
+    "y = −1,5x + 16",
+    "y = −2/3·x + 8",
+    "y = −1,5x + 8"
+   ],
+   "correctAnswer": "y = −1,5x + 8",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "true-false",
+   "text": "Beim Additionsverfahren darf man die Gleichungen nur addieren, niemals subtrahieren.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "true-false",
+   "text": "Die Probe macht man in beiden ursprünglichen Gleichungen.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "open-ended",
+   "text": "Löse das System I: 2x + 3y = 12 und II: 4x − y = 10 mit einem Verfahren deiner Wahl und mache die Probe.",
+   "options": [],
+   "correctAnswer": "Additionsverfahren: II · 3 gibt 12x − 3y = 30. Addiere I: 14x = 42, also x = 3. Einsetzen in II: 12 − y = 10, also y = 2. Lösung (3 | 2). Probe: 2·3 + 3·2 = 12 ✓ und 4·3 − 2 = 10 ✓. (Auch Einsetzen möglich: y = 4x − 10.)",
+   "points": 20,
+   "topic": "solving-methods"
+  }
+ ]
+}

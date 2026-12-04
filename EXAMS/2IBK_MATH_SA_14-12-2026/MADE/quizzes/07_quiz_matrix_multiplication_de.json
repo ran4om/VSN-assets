@@ -1,0 +1,115 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Matrizenmultiplikation",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Welches Format hat das Produkt einer 5×3-Matrix mit einer 3×4-Matrix?",
+   "options": [
+    "5×4",
+    "4×5",
+    "3×3",
+    "Das Produkt existiert nicht"
+   ],
+   "correctAnswer": "5×4",
+   "points": 5,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A hat das Format 3×2 und B das Format 2×2. Welche Aussage stimmt?",
+   "options": [
+    "B·A existiert (Format 2×3), A·B existiert nicht",
+    "A·B und B·A existieren beide (Format 2×2)",
+    "Keines der beiden Produkte existiert",
+    "A·B existiert (Format 3×2), B·A existiert nicht"
+   ],
+   "correctAnswer": "A·B existiert (Format 3×2), B·A existiert nicht",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Berechne A·B für A = [1 3; 0 5] und B = [2 −1; 1 1].",
+   "options": [
+    "[2 1; 1 8]",
+    "[5 2; 5 5]",
+    "[2 −3; 0 5]",
+    "[3 2; 1 6]"
+   ],
+   "correctAnswer": "[5 2; 5 5]",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Berechne [2 −1; 3 4] · (5, 2)ᵀ.",
+   "options": [
+    "(16, 3)ᵀ",
+    "(−1, 26)ᵀ",
+    "(12, 23)ᵀ",
+    "(8, 23)ᵀ"
+   ],
+   "correctAnswer": "(8, 23)ᵀ",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für [5 2 1; 4 −3 6] · [−1 3; 0 9; 8 −2] ergibt sich eine 2×2-Matrix C. Welchen Wert hat das Element c₂₁?",
+   "options": [
+    "44",
+    "31",
+    "−27",
+    "3"
+   ],
+   "correctAnswer": "44",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für welchen Wert von x gilt A·B = B·A mit A = [1 x; 2 3] und B = [1 1; 1 2]?",
+   "options": [
+    "x = 3",
+    "x = 1",
+    "x = 2",
+    "x = −2"
+   ],
+   "correctAnswer": "x = 2",
+   "points": 15,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "true-false",
+   "text": "Für zwei quadratische Matrizen gleicher Größe gilt immer A·B = B·A.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "true-false",
+   "text": "Bei Sachaufgaben müssen die Spaltenüberschriften des ersten Faktors zu den Zeilenüberschriften des zweiten passen und verschwinden im Ergebnis.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "open-ended",
+   "text": "Berechne, falls möglich, A·B, B·A und B² für A = [2 5; 7 1; 0 8] und B = [5 3; 4 3]. Prüfe zuerst die Formate.",
+   "options": [],
+   "correctAnswer": "Formate: A ist 3×2, B ist 2×2. A·B: (3×2)·(2×2), innen 2 = 2, Ergebnis 3×2: [30 21; 39 24; 32 24]. B·A: (2×2)·(3×2), innen 2 ≠ 3, nicht möglich. B²: (2×2)·(2×2) = [37 24; 32 21].",
+   "points": 20,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "open-ended",
+   "text": "Yannick kauft 7 Stück zu 1,29 € und 3 Stück zu 11,99 €. Preisvektor p = (1,29 11,99), Mengenvektor x = (7, 3)ᵀ. Berechne p · x und deute das Ergebnis.",
+   "options": [],
+   "correctAnswer": "Formate: (1×2)·(2×1) = 1×1. p · x = 1,29·7 + 11,99·3 = 9,03 + 35,97 = 45. Yannick zahlt insgesamt 45 €.",
+   "points": 15,
+   "topic": "matrix-multiplication"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Modelling with linear systems",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Laura mixes 15 L of juice 1 (x % fruit) with 30 L of juice 2 (y %). The 45 L mixture has 40 % fruit. Which equation for the fruit amount is correct (x and y in percent)?",
+   "options": [
+    "15x + 30y = 40",
+    "x + y = 40",
+    "15x + 30y = 600",
+    "15x + 30y = 1800"
+   ],
+   "correctAnswer": "15x + 30y = 1800",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A dealer mixes tea at € 6 per kg with tea at € 10 per kg. He wants 8 kg of mixture at € 7,50 per kg. How much does he take of each kind?",
+   "options": [
+    "5 kg at € 6 and 3 kg at € 10",
+    "3 kg at € 6 and 5 kg at € 10",
+    "4 kg at € 6 and 4 kg at € 10",
+    "6 kg at € 6 and 2 kg at € 10"
+   ],
+   "correctAnswer": "5 kg at € 6 and 3 kg at € 10",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Dajana leaves at 9:00 at 18 km/h. Jenny starts 30 min later at 50 km/h. With t₂ as Jenny's travel time in hours: which equation describes the catching up?",
+   "options": [
+    "18·(t₂ + 30) = 50·t₂",
+    "18·(t₂ + 0,5) = 50·t₂",
+    "18·(t₂ − 0,5) = 50·t₂",
+    "18·t₂ + 50·t₂ = 0,5"
+   ],
+   "correctAnswer": "18·(t₂ + 0,5) = 50·t₂",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A bus leaves at 8:00 at 60 km/h. A car starts at 8:30 at 90 km/h from the same place. When does the car catch up with the bus?",
+   "options": [
+    "10:00",
+    "9:30",
+    "9:00",
+    "8:54"
+   ],
+   "correctAnswer": "9:30",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A pool holds 984 m³. After emptying, 2960 hL remain. How many litres have run out?",
+   "options": [
+    "981 040 L",
+    "954 400 L",
+    "1 280 000 L",
+    "688 000 L"
+   ],
+   "correctAnswer": "688 000 L",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A swimmer manages 3 km/h against the current and 11.1 km/h with the current. How fast does the river flow?",
+   "options": [
+    "4,05 km/h",
+    "7,05 km/h",
+    "8,1 km/h",
+    "14,1 km/h"
+   ],
+   "correctAnswer": "4,05 km/h",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "The costs follow K(x) = k·x + F. For 10 pieces the costs are € 4 600, for 40 pieces € 9 100. What are k and F?",
+   "options": [
+    "k = 3 100 and F = 150",
+    "k = 227.5 and F = 0",
+    "k = 150 and F = 3 100",
+    "k = 450 and F = 100"
+   ],
+   "correctAnswer": "k = 150 and F = 3 100",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "true-false",
+   "text": "In mixture problems the amounts of pure substance add up.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "modelling"
+  },
+  {
+   "type": "true-false",
+   "text": "30 minutes equal 0.3 hours.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "modelling"
+  },
+  {
+   "type": "open-ended",
+   "text": "Tea blend: linden tea costs € 6,40 per kg, camomile tea € 5,20 per kg. You want 6 kg of mixture at 60 cent per 100 g (so € 36 for 6 kg). Set up the system, solve it and answer.",
+   "options": [],
+   "correctAnswer": "x … kg of linden tea, y … kg of camomile tea. I: x + y = 6. II: 6,40x + 5,20y = 36. From I: x = 6 − y. Insert: 38,4 − 6,40y + 5,20y = 36, so −1,20y = −2,4, y = 2, x = 4. Check: 6,40·4 + 5,20·2 = 25,6 + 10,4 = 36 ✓. Answer: 4 kg of linden tea and 2 kg of camomile tea.",
+   "points": 20,
+   "topic": "modelling"
+  }
+ ]
+}

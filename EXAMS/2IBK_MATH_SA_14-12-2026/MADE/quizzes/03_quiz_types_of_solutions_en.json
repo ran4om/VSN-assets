@@ -1,0 +1,107 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Types of solutions",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "While solving a system you get the statement 0 = −10. What does this mean?",
+   "options": [
+    "No solution, the lines are parallel",
+    "Exactly one solution, namely x = 0",
+    "Infinitely many solutions, the lines are identical",
+    "The solution is the point (0 | −10)"
+   ],
+   "correctAnswer": "No solution, the lines are parallel",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "How many solutions does the system I: 3x + 6y = 12 and II: x + 2y = 5 have?",
+   "options": [
+    "Exactly one, the lines intersect",
+    "Infinitely many, the lines are identical",
+    "None, because II · 3 gives 3x + 6y = 15",
+    "Exactly two, one per equation"
+   ],
+   "correctAnswer": "None, because II · 3 gives 3x + 6y = 15",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "How many solutions does the system I: 3x − y = 4 and II: 6x − 2y = 8 have?",
+   "options": [
+    "None, the lines are parallel",
+    "Infinitely many, II is I · 2 on both sides",
+    "Exactly one, the lines intersect",
+    "Exactly one, namely (4 | 8)"
+   ],
+   "correctAnswer": "Infinitely many, II is I · 2 on both sides",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "How can you tell without calculating that a system of two lines y = k·x + d has exactly one solution?",
+   "options": [
+    "The slopes are equal, the d values are different",
+    "The slopes and the d values are equal",
+    "Both lines have the same d",
+    "The slopes k are different"
+   ],
+   "correctAnswer": "The slopes k are different",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "For which value of a does the system I: 2x + 4y = 8 and II: a·x + 2y = 3 have no solution?",
+   "options": [
+    "a = 1",
+    "a = 2",
+    "a = 4",
+    "For no a"
+   ],
+   "correctAnswer": "a = 1",
+   "points": 15,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Equation I reads x + y = 20. Which equation II gives infinitely many solutions together with I?",
+   "options": [
+    "2x + 2y = 20",
+    "x − y = 20",
+    "2x + 2y = 40",
+    "2x + y = 32"
+   ],
+   "correctAnswer": "2x + 2y = 40",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "true-false",
+   "text": "If two lines have the same slope and the same y-intercept, the system has infinitely many solutions.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "true-false",
+   "text": "A linear system in two variables can have exactly two solutions.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "open-ended",
+   "text": "Decide for both systems how many solutions they have and give the solution set. a) I: 2y − x = 4, II: 2y − x = 2. b) I: 2.5x + 2.5y = 5, II: x + y = 2.",
+   "options": [],
+   "correctAnswer": "a) Same left side, different right sides: I − II gives 0 = 2, a false statement. The lines are parallel, no solution, L = { }. b) I : 2,5 gives x + y = 2, which is II. The lines are identical (0 = 0), infinitely many solutions, L = {(x | y) | y = −x + 2}.",
+   "points": 20,
+   "topic": "types-of-solutions"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Gozintographen",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "In V₁ (Zeilen: Seitenwände, Bodenbretter, Schrauben, Dübel; Spalten: Basisregal, CD-Einsatz, DVD-Einsatz) steht in Zeile 4, Spalte 2 der Wert 8. Was bedeutet das?",
+   "options": [
+    "Ein Dübel braucht 8 CD-Einsätze",
+    "Ein Basisregal braucht 8 Dübel",
+    "Ein Set A braucht 8 Dübel",
+    "Ein CD-Einsatz braucht 8 Dübel"
+   ],
+   "correctAnswer": "Ein CD-Einsatz braucht 8 Dübel",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "V₁ hat das Format 4×3 (4 Rohstoffe, 3 Zwischenprodukte) und V₂ das Format 3×2 (3 Zwischenprodukte, 2 Endprodukte). Welches Format hat V = V₁ · V₂?",
+   "options": [
+    "4×2",
+    "3×3",
+    "2×4",
+    "4×3"
+   ],
+   "correctAnswer": "4×2",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Rohstoffe R₁, R₂ gehen in Zwischenprodukte Z₁, Z₂ ein: V₁ = [1 2; 3 0]. Z₁, Z₂ gehen in Endprodukte E₁, E₂ ein: V₂ = [4 1; 2 5]. Wie lautet die Verflechtungsmatrix V der gesamten Produktion?",
+   "options": [
+    "[7 8; 17 4]",
+    "[4 2; 6 0]",
+    "[8 11; 12 3]",
+    "[5 3; 5 5]"
+   ],
+   "correctAnswer": "[8 11; 12 3]",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Mit welchem Produkt berechnet man den Rohstoffbedarf für den Nachfragevektor n?",
+   "options": [
+    "n · V₁ · V₂",
+    "V₁ · V₂ · n",
+    "V₂ · V₁ · n",
+    "V₁ · n · V₂"
+   ],
+   "correctAnswer": "V₁ · V₂ · n",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für zwei Regalsets gilt V = [2 2; 6 5; 12 12; 12 8] (Zeilen: Seitenwände, Bodenbretter, Schrauben, Dübel; Spalten: Set A, Set B). Es werden 30 Sets A und 40 Sets B bestellt. Wie viele Teile werden benötigt?",
+   "options": [
+    "(60, 180, 360, 360)ᵀ",
+    "(4, 11, 24, 20)ᵀ",
+    "(140, 390, 840, 720)ᵀ",
+    "(140, 380, 840, 680)ᵀ"
+   ],
+   "correctAnswer": "(140, 380, 840, 680)ᵀ",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "p ist der Preis-Zeilenvektor der Rohstoffe. Was liefert das Produkt p · V₁?",
+   "options": [
+    "Die Preise der Zwischenprodukte",
+    "Die Preise der Endprodukte",
+    "Den Bedarf an Rohstoffen",
+    "Den Bedarf an Zwischenprodukten"
+   ],
+   "correctAnswer": "Die Preise der Zwischenprodukte",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Schrank A braucht 3 Regalböden, 1 Schublade und 1 Hosenaufhängung. Ein Regalboden kostet 10 €, eine Schublade 30 €, eine Hosenaufhängung 30 €, eine Kleiderstange 5 €. Was kostet das Material für einen Schrank A?",
+   "options": [
+    "75 €",
+    "55 €",
+    "90 €",
+    "95 €"
+   ],
+   "correctAnswer": "90 €",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "true-false",
+   "text": "Ein Pfeil von Z₁ nach E₂ mit der Zahl 3 bedeutet: Ein Stück E₂ braucht 3 Stück Z₁.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "true-false",
+   "text": "In V₁ sind die Zeilen die Zwischenprodukte und die Spalten die Rohstoffe.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "open-ended",
+   "text": "Zwei Rohstoffe T₁, T₂ gehen in drei Zwischenprodukte Z₁ bis Z₃ ein: V₁ = [3 2 1; 2 2 2]. Diese gehen in drei Endprodukte E₁ bis E₃ ein: V₂ = [1 5 0; 3 1 3; 0 2 4]. a) Berechne V = V₁ · V₂. b) Deute das Element in Zeile 2, Spalte 2. c) Berechne den Rohstoffbedarf für 700 E₁, 300 E₂ und 500 E₃.",
+   "options": [],
+   "correctAnswer": "a) (2×3)·(3×3) = 2×3: V = [9 19 10; 8 16 14]. b) Zeile 2 (T₂), Spalte 2 (E₂): 16, also braucht ein Stück E₂ 16 Stück T₂. c) n = (700, 300, 500)ᵀ, V · n = (17000, 17400)ᵀ: 17 000 Stück T₁ und 17 400 Stück T₂.",
+   "points": 25,
+   "topic": "gozintographs"
+  }
+ ]
+}

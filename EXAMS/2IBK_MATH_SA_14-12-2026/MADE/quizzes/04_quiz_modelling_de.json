@@ -1,0 +1,120 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Modellierung mit LGS",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Laura mischt 15 L Saft 1 (x % Fruchtanteil) mit 30 L Saft 2 (y %). Die 45 L Mischung haben 40 % Fruchtanteil. Welche Gleichung für die Fruchtmenge stimmt (x und y in Prozent)?",
+   "options": [
+    "15x + 30y = 40",
+    "x + y = 40",
+    "15x + 30y = 600",
+    "15x + 30y = 1800"
+   ],
+   "correctAnswer": "15x + 30y = 1800",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Händler mischt Tee zu 6 € je kg mit Tee zu 10 € je kg. Er will 8 kg Mischung zu 7,50 € je kg. Wie viel nimmt er von jeder Sorte?",
+   "options": [
+    "5 kg zu 6 € und 3 kg zu 10 €",
+    "3 kg zu 6 € und 5 kg zu 10 €",
+    "4 kg zu 6 € und 4 kg zu 10 €",
+    "6 kg zu 6 € und 2 kg zu 10 €"
+   ],
+   "correctAnswer": "5 kg zu 6 € und 3 kg zu 10 €",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Dajana fährt um 9:00 mit 18 km/h los. Jenny startet 30 min später mit 50 km/h. Mit t₂ als Fahrzeit von Jenny in Stunden: Welche Gleichung beschreibt das Einholen?",
+   "options": [
+    "18·(t₂ + 30) = 50·t₂",
+    "18·(t₂ + 0,5) = 50·t₂",
+    "18·(t₂ − 0,5) = 50·t₂",
+    "18·t₂ + 50·t₂ = 0,5"
+   ],
+   "correctAnswer": "18·(t₂ + 0,5) = 50·t₂",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Bus fährt um 8:00 mit 60 km/h los. Ein Auto startet um 8:30 mit 90 km/h am selben Ort. Wann holt das Auto den Bus ein?",
+   "options": [
+    "10:00",
+    "9:30",
+    "9:00",
+    "8:54"
+   ],
+   "correctAnswer": "9:30",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Becken fasst 984 m³. Nach dem Auslaufen bleiben 2960 hL übrig. Wie viele Liter sind ausgelaufen?",
+   "options": [
+    "981 040 L",
+    "954 400 L",
+    "1 280 000 L",
+    "688 000 L"
+   ],
+   "correctAnswer": "688 000 L",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Schwimmer schafft gegen den Strom 3 km/h und mit dem Strom 11,1 km/h. Wie schnell fließt der Fluss?",
+   "options": [
+    "4,05 km/h",
+    "7,05 km/h",
+    "8,1 km/h",
+    "14,1 km/h"
+   ],
+   "correctAnswer": "4,05 km/h",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für die Kosten gilt K(x) = k·x + F. Bei 10 Stück betragen die Kosten 4 600 €, bei 40 Stück 9 100 €. Wie groß sind k und F?",
+   "options": [
+    "k = 3 100 und F = 150",
+    "k = 227,5 und F = 0",
+    "k = 150 und F = 3 100",
+    "k = 450 und F = 100"
+   ],
+   "correctAnswer": "k = 150 und F = 3 100",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "true-false",
+   "text": "Bei Mischungsaufgaben addieren sich die Mengen an Reinstoff.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "modelling"
+  },
+  {
+   "type": "true-false",
+   "text": "30 Minuten entsprechen 0,3 Stunden.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "modelling"
+  },
+  {
+   "type": "open-ended",
+   "text": "Teemischung: Lindenblütentee kostet 6,40 € je kg, Kamillentee 5,20 € je kg. Es sollen 6 kg Mischung zu 60 Cent je 100 g (also 36 € für 6 kg) entstehen. Stelle das System auf, löse es und antworte.",
+   "options": [],
+   "correctAnswer": "x … kg Lindenblütentee, y … kg Kamillentee. I: x + y = 6. II: 6,40x + 5,20y = 36. Aus I: x = 6 − y. Einsetzen: 38,4 − 6,40y + 5,20y = 36, also −1,20y = −2,4, y = 2, x = 4. Probe: 6,40·4 + 5,20·2 = 25,6 + 10,4 = 36 ✓. Antwort: 4 kg Lindenblütentee und 2 kg Kamillentee.",
+   "points": 20,
+   "topic": "modelling"
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Full Quiz",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "What does the solution of a system of two linear equations mean graphically?",
+   "options": [
+    "The intersection point S of the two lines",
+    "The y-intercept of the first line",
+    "The point where both lines meet the x-axis",
+    "The shared slope of both lines"
+   ],
+   "correctAnswer": "The intersection point S of the two lines",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Which pair solves the system I: 2x − y = 5 and II: x + 3y = 6?",
+   "options": [
+    "(3 | 1)",
+    "(1 | 3)",
+    "(2 | −1)",
+    "(0 | −5)"
+   ],
+   "correctAnswer": "(3 | 1)",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "One cheeseburger and three portions of fries cost € 6,00. Three cheeseburgers and two portions of fries cost € 6,80. With x = price of one cheeseburger and y = price of one portion of fries: which system is correct?",
+   "options": [
+    "I: x + 3y = 6,80 and II: 3x + 2y = 6,00",
+    "I: x + 3y = 6,00 and II: 3x + 2y = 6,80",
+    "I: 3x + y = 6,00 and II: 2x + 3y = 6,80",
+    "I: x + 3y = 6,00 and II: 2x + 3y = 6,80"
+   ],
+   "correctAnswer": "I: x + 3y = 6,00 and II: 3x + 2y = 6,80",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "true-false",
+   "text": "A pair (x | y) is a solution of a system only if it satisfies both equations.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In the system I: 9x − 8y = 16 and II: −9x − 7y = 14 the x terms have opposite coefficients. Which method is fastest?",
+   "options": [
+    "Substitution method, because a coefficient is 1",
+    "Addition method, because x drops out when adding",
+    "Equating method, because both equations read y = …",
+    "Graphical solving, because two points are enough"
+   ],
+   "correctAnswer": "Addition method, because x drops out when adding",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Solve the system I: 4x + 3y = 24 and II: 2x − y = 2. What is the solution (x | y)?",
+   "options": [
+    "(4 | 3)",
+    "(6 | 0)",
+    "(3 | −4)",
+    "(3 | 4)"
+   ],
+   "correctAnswer": "(3 | 4)",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In the system I: 3x + 4y = 18 and II: 5x − 2y = 4 you want to eliminate y. Which step works?",
+   "options": [
+    "Multiply II by 2, then add I and II",
+    "Multiply II by 2, then subtract II from I",
+    "Multiply I by 2, then add I and II",
+    "Multiply II by −2, then add I and II"
+   ],
+   "correctAnswer": "Multiply II by 2, then add I and II",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Substitution method: I: 3x + 5y = 59 and II: x = y + 1. If you insert II into I, which working is correct?",
+   "options": [
+    "3y + 1 + 5y = 59, also y = 7,25",
+    "3y + 3 + 5y = 59, also y = 7",
+    "3y − 3 + 5y = 59, also y = 7,75",
+    "3y + 3 − 5y = 59, also y = −28"
+   ],
+   "correctAnswer": "3y + 3 + 5y = 59, also y = 7",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "You want to draw 3x + 2y = 16 and rewrite it as y = k·x + d. Which result is correct?",
+   "options": [
+    "y = 1,5x + 8",
+    "y = −1,5x + 16",
+    "y = −2/3·x + 8",
+    "y = −1,5x + 8"
+   ],
+   "correctAnswer": "y = −1,5x + 8",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "open-ended",
+   "text": "Solve the system I: 2x + 3y = 12 and II: 4x − y = 10 with a method of your choice and check the result.",
+   "options": [],
+   "correctAnswer": "Elimination: II · 3 gives 12x − 3y = 30. Add I: 14x = 42, so x = 3. Insert into II: 12 − y = 10, so y = 2. Solution (3 | 2). Check: 2·3 + 3·2 = 12 ✓ and 4·3 − 2 = 10 ✓. (Substitution also works: y = 4x − 10.)",
+   "points": 20,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "How many solutions does the system I: 3x + 6y = 12 and II: x + 2y = 5 have?",
+   "options": [
+    "Exactly one, the lines intersect",
+    "Infinitely many, the lines are identical",
+    "None, because II · 3 gives 3x + 6y = 15",
+    "Exactly two, one per equation"
+   ],
+   "correctAnswer": "None, because II · 3 gives 3x + 6y = 15",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "For which value of a does the system I: 2x + 4y = 8 and II: a·x + 2y = 3 have no solution?",
+   "options": [
+    "a = 1",
+    "a = 2",
+    "a = 4",
+    "For no a"
+   ],
+   "correctAnswer": "a = 1",
+   "points": 15,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Equation I reads x + y = 20. Which equation II gives infinitely many solutions together with I?",
+   "options": [
+    "2x + 2y = 20",
+    "x − y = 20",
+    "2x + 2y = 40",
+    "2x + y = 32"
+   ],
+   "correctAnswer": "2x + 2y = 40",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "true-false",
+   "text": "If two lines have the same slope and the same y-intercept, the system has infinitely many solutions.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A dealer mixes tea at € 6 per kg with tea at € 10 per kg. He wants 8 kg of mixture at € 7,50 per kg. How much does he take of each kind?",
+   "options": [
+    "5 kg at € 6 and 3 kg at € 10",
+    "3 kg at € 6 and 5 kg at € 10",
+    "4 kg at € 6 and 4 kg at € 10",
+    "6 kg at € 6 and 2 kg at € 10"
+   ],
+   "correctAnswer": "5 kg at € 6 and 3 kg at € 10",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Dajana leaves at 9:00 at 18 km/h. Jenny starts 30 min later at 50 km/h. With t₂ as Jenny's travel time in hours: which equation describes the catching up?",
+   "options": [
+    "18·(t₂ + 30) = 50·t₂",
+    "18·(t₂ + 0,5) = 50·t₂",
+    "18·(t₂ − 0,5) = 50·t₂",
+    "18·t₂ + 50·t₂ = 0,5"
+   ],
+   "correctAnswer": "18·(t₂ + 0,5) = 50·t₂",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A bus leaves at 8:00 at 60 km/h. A car starts at 8:30 at 90 km/h from the same place. When does the car catch up with the bus?",
+   "options": [
+    "10:00",
+    "9:30",
+    "9:00",
+    "8:54"
+   ],
+   "correctAnswer": "9:30",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "The costs follow K(x) = k·x + F. For 10 pieces the costs are € 4 600, for 40 pieces € 9 100. What are k and F?",
+   "options": [
+    "k = 3 100 and F = 150",
+    "k = 227.5 and F = 0",
+    "k = 150 and F = 3 100",
+    "k = 450 and F = 100"
+   ],
+   "correctAnswer": "k = 150 and F = 3 100",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "true-false",
+   "text": "In mixture problems the amounts of pure substance add up.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "modelling"
+  },
+  {
+   "type": "open-ended",
+   "text": "Tea blend: linden tea costs € 6,40 per kg, camomile tea € 5,20 per kg. You want 6 kg of mixture at 60 cent per 100 g (so € 36 for 6 kg). Set up the system, solve it and answer.",
+   "options": [],
+   "correctAnswer": "x … kg of linden tea, y … kg of camomile tea. I: x + y = 6. II: 6,40x + 5,20y = 36. From I: x = 6 − y. Insert: 38,4 − 6,40y + 5,20y = 36, so −1,20y = −2,4, y = 2, x = 4. Check: 6,40·4 + 5,20·2 = 25,6 + 10,4 = 36 ✓. Answer: 4 kg of linden tea and 2 kg of camomile tea.",
+   "points": 20,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Given A = [4 9 1; 6 2 8]. What is the value of the element a₂₁ (row 2, column 1)?",
+   "options": [
+    "9",
+    "6",
+    "4",
+    "2"
+   ],
+   "correctAnswer": "6",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "What is the transposed matrix of A = [3 5; 7 0; −2 1]?",
+   "options": [
+    "[3 7 −2; 5 0 1]",
+    "[3 5; 7 0; −2 1]",
+    "[−2 7 3; 1 0 5]",
+    "[5 0 1; 3 7 −2]"
+   ],
+   "correctAnswer": "[3 7 −2; 5 0 1]",
+   "points": 10,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "true-false",
+   "text": "The transposed matrix of a 3×2 matrix again has the format 3×2.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Compute 2A + 3B for A = [7 3 −3; 1 0 2] and B = [1 −1 2; 3 0 −4].",
+   "options": [
+    "[15 5 −4; 5 0 0]",
+    "[16 4 −2; 8 0 −4]",
+    "[23 7 −5; 9 0 −2]",
+    "[17 3 0; 11 0 −8]"
+   ],
+   "correctAnswer": "[17 3 0; 11 0 −8]",
+   "points": 15,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "An order matrix W₂ is multiplied by 1,4 for week 3. What does that mean?",
+   "options": [
+    "All orders rise by 40 %",
+    "All orders rise by 4 %",
+    "All orders rise by 14 %",
+    "All orders fall by 40 %"
+   ],
+   "correctAnswer": "All orders rise by 40 %",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Sofas “Heaven” and “Una” (columns) in white, black, red (rows). In L − S (Linz minus Steyr) row 1, column 2 holds the value −8. What does this mean?",
+   "options": [
+    "Linz sold 8 more white “Una” than Steyr",
+    "Steyr sold 8 fewer white “Una” than Linz",
+    "Linz sold 8 fewer white “Una” than Steyr",
+    "Linz sold 8 fewer white “Heaven” than Steyr"
+   ],
+   "correctAnswer": "Linz sold 8 fewer white “Una” than Steyr",
+   "points": 10,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "true-false",
+   "text": "A 2×3 matrix and a 3×2 matrix can be added.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A has format 3×2 and B has format 2×2. Which statement is true?",
+   "options": [
+    "B·A exists (format 2×3), A·B does not exist",
+    "A·B and B·A both exist (format 2×2)",
+    "Neither product exists",
+    "A·B exists (format 3×2), B·A does not exist"
+   ],
+   "correctAnswer": "A·B exists (format 3×2), B·A does not exist",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Compute A·B for A = [1 3; 0 5] and B = [2 −1; 1 1].",
+   "options": [
+    "[2 1; 1 8]",
+    "[5 2; 5 5]",
+    "[2 −3; 0 5]",
+    "[3 2; 1 6]"
+   ],
+   "correctAnswer": "[5 2; 5 5]",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Compute [2 −1; 3 4] · (5, 2)ᵀ.",
+   "options": [
+    "(16, 3)ᵀ",
+    "(−1, 26)ᵀ",
+    "(12, 23)ᵀ",
+    "(8, 23)ᵀ"
+   ],
+   "correctAnswer": "(8, 23)ᵀ",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "For which value of x does A·B = B·A hold with A = [1 x; 2 3] and B = [1 1; 1 2]?",
+   "options": [
+    "x = 3",
+    "x = 1",
+    "x = 2",
+    "x = −2"
+   ],
+   "correctAnswer": "x = 2",
+   "points": 15,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "true-false",
+   "text": "For two square matrices of the same size A·B = B·A always holds.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "open-ended",
+   "text": "Compute, if possible, A·B, B·A and B² for A = [2 5; 7 1; 0 8] and B = [5 3; 4 3]. Check the formats first.",
+   "options": [],
+   "correctAnswer": "Formats: A is 3×2, B is 2×2. A·B: (3×2)·(2×2), inner 2 = 2, result 3×2: [30 21; 39 24; 32 24]. B·A: (2×2)·(3×2), inner 2 ≠ 3, not possible. B²: (2×2)·(2×2) = [37 24; 32 21].",
+   "points": 20,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "open-ended",
+   "text": "Yannick buys 7 items at € 1,29 and 3 items at € 11,99. Price vector p = (1,29 11,99), quantity vector x = (7, 3)ᵀ. Compute p · x and interpret the result.",
+   "options": [],
+   "correctAnswer": "Formats: (1×2)·(2×1) = 1×1. p · x = 1,29·7 + 11,99·3 = 9,03 + 35,97 = 45. Yannick pays € 45 in total.",
+   "points": 15,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In V₁ (rows: side panels, shelf boards, screws, dowels; columns: basic shelf, CD insert, DVD insert) row 4, column 2 holds the value 8. What does this mean?",
+   "options": [
+    "One dowel needs 8 CD inserts",
+    "One basic shelf needs 8 dowels",
+    "One Set A needs 8 dowels",
+    "One CD insert needs 8 dowels"
+   ],
+   "correctAnswer": "One CD insert needs 8 dowels",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Input materials R₁, R₂ go into intermediate products Z₁, Z₂: V₁ = [1 2; 3 0]. Z₁, Z₂ go into end products E₁, E₂: V₂ = [4 1; 2 5]. What is the total interconnection matrix V?",
+   "options": [
+    "[7 8; 17 4]",
+    "[4 2; 6 0]",
+    "[8 11; 12 3]",
+    "[5 3; 5 5]"
+   ],
+   "correctAnswer": "[8 11; 12 3]",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "For two shelf sets V = [2 2; 6 5; 12 12; 12 8] (rows: side panels, shelf boards, screws, dowels; columns: Set A, Set B). 30 sets A and 40 sets B are ordered. How many parts are needed?",
+   "options": [
+    "(60, 180, 360, 360)ᵀ",
+    "(4, 11, 24, 20)ᵀ",
+    "(140, 390, 840, 720)ᵀ",
+    "(140, 380, 840, 680)ᵀ"
+   ],
+   "correctAnswer": "(140, 380, 840, 680)ᵀ",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A wardrobe A needs 3 shelves, 1 drawer and 1 trouser rail. A shelf costs € 10, a drawer € 30, a trouser rail € 30, a clothes rail € 5. What does the material for one wardrobe A cost?",
+   "options": [
+    "€ 75",
+    "€ 55",
+    "€ 90",
+    "€ 95"
+   ],
+   "correctAnswer": "€ 90",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "true-false",
+   "text": "In V₁ the rows are the intermediate products and the columns are the input materials.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "open-ended",
+   "text": "Two input materials T₁, T₂ go into three intermediate products Z₁ to Z₃: V₁ = [3 2 1; 2 2 2]. These go into three end products E₁ to E₃: V₂ = [1 5 0; 3 1 3; 0 2 4]. a) Compute V = V₁ · V₂. b) Interpret the element in row 2, column 2. c) Compute the input material requirement for 700 E₁, 300 E₂ and 500 E₃.",
+   "options": [],
+   "correctAnswer": "a) (2×3)·(3×3) = 2×3: V = [9 19 10; 8 16 14]. b) Row 2 (T₂), column 2 (E₂): 16, so one piece of E₂ needs 16 pieces of T₂. c) n = (700, 300, 500)ᵀ, V · n = (17000, 17400)ᵀ: 17 000 pieces of T₁ and 17 400 pieces of T₂.",
+   "points": 25,
+   "topic": "gozintographs"
+  }
+ ]
+}

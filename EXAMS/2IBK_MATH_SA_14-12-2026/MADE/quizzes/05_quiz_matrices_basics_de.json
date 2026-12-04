@@ -1,0 +1,107 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Matrizen: Grundlagen",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Gegeben ist A = [4 9 1; 6 2 8]. Welchen Wert hat das Element a₂₁ (Zeile 2, Spalte 1)?",
+   "options": [
+    "9",
+    "6",
+    "4",
+    "2"
+   ],
+   "correctAnswer": "6",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Welches Format hat die Matrix [1 7 −1 3; 0 0 1 5; 6 0 0 1]?",
+   "options": [
+    "4×3 (4 Zeilen, 3 Spalten)",
+    "3×3 (quadratisch)",
+    "1×12 (Zeilenvektor)",
+    "3×4 (3 Zeilen, 4 Spalten)"
+   ],
+   "correctAnswer": "3×4 (3 Zeilen, 4 Spalten)",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Wie lautet die transponierte Matrix von A = [3 5; 7 0; −2 1]?",
+   "options": [
+    "[3 7 −2; 5 0 1]",
+    "[3 5; 7 0; −2 1]",
+    "[−2 7 3; 1 0 5]",
+    "[5 0 1; 3 7 −2]"
+   ],
+   "correctAnswer": "[3 7 −2; 5 0 1]",
+   "points": 10,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Eine Matrix A hat das Format 2×5. Welches Format hat die transponierte Matrix Aᵀ?",
+   "options": [
+    "2×5",
+    "10×1",
+    "5×2",
+    "5×5"
+   ],
+   "correctAnswer": "5×2",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Welche Aussage stimmt für A = [2; 4; 3]?",
+   "options": [
+    "A ist ein Zeilenvektor mit Format 1×3",
+    "A ist ein Spaltenvektor mit Format 3×1",
+    "A ist ein Spaltenvektor mit Format 1×3",
+    "A ist eine quadratische Matrix"
+   ],
+   "correctAnswer": "A ist ein Spaltenvektor mit Format 3×1",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Welchen Wert hat a₁₂ für A = [2; 4; 3]?",
+   "options": [
+    "2",
+    "4",
+    "0",
+    "a₁₂ existiert nicht"
+   ],
+   "correctAnswer": "a₁₂ existiert nicht",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "true-false",
+   "text": "Das Element a₁₂ steht in Zeile 1 und Spalte 2.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "true-false",
+   "text": "Die transponierte Matrix einer 3×2-Matrix hat wieder das Format 3×2.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "open-ended",
+   "text": "Gegeben ist A = [1 7 −1 3; 0 0 1 5; 6 0 0 1]. Gib das Format, a₁₂ und a₃₁, alle Spaltenvektoren und die transponierte Matrix Aᵀ an.",
+   "options": [],
+   "correctAnswer": "Format 3×4. a₁₂ = 7, a₃₁ = 6. Spaltenvektoren: (1, 0, 6)ᵀ, (7, 0, 0)ᵀ, (−1, 1, 0)ᵀ, (3, 5, 1)ᵀ. Aᵀ = [1 0 6; 7 0 0; −1 1 0; 3 5 1] (Format 4×3).",
+   "points": 15,
+   "topic": "matrices-basics"
+  }
+ ]
+}

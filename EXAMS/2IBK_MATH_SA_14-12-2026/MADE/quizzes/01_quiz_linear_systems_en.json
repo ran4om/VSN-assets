@@ -1,0 +1,107 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Linear systems",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "How many solutions does a single linear equation a·x + b·y = c in two variables have?",
+   "options": [
+    "Exactly one, namely a single point",
+    "Infinitely many, they lie on a straight line",
+    "Exactly two, one for each variable",
+    "None, as soon as c is not 0"
+   ],
+   "correctAnswer": "Infinitely many, they lie on a straight line",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "One piece of Sachertorte and 2 cups of coffee cost € 8,50 together. With x as the price of the cake and y as the price of one coffee, x + 2y = 8,50. Which pair (x | y) is a solution of this equation?",
+   "options": [
+    "(2,00 | 3,75)",
+    "(4,25 | 2,00)",
+    "(3,50 | 3,50)",
+    "(2,00 | 3,25)"
+   ],
+   "correctAnswer": "(2,00 | 3,25)",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "What does the solution of a system of two linear equations mean graphically?",
+   "options": [
+    "The intersection point S of the two lines",
+    "The y-intercept of the first line",
+    "The point where both lines meet the x-axis",
+    "The shared slope of both lines"
+   ],
+   "correctAnswer": "The intersection point S of the two lines",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Which pair solves the system I: 2x − y = 5 and II: x + 3y = 6?",
+   "options": [
+    "(3 | 1)",
+    "(1 | 3)",
+    "(2 | −1)",
+    "(0 | −5)"
+   ],
+   "correctAnswer": "(3 | 1)",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "One cheeseburger and three portions of fries cost € 6,00. Three cheeseburgers and two portions of fries cost € 6,80. With x = price of one cheeseburger and y = price of one portion of fries: which system is correct?",
+   "options": [
+    "I: x + 3y = 6,80 and II: 3x + 2y = 6,00",
+    "I: x + 3y = 6,00 and II: 3x + 2y = 6,80",
+    "I: 3x + y = 6,00 and II: 2x + 3y = 6,80",
+    "I: x + 3y = 6,00 and II: 2x + 3y = 6,80"
+   ],
+   "correctAnswer": "I: x + 3y = 6,00 and II: 3x + 2y = 6,80",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In which order do you solve a word problem with a linear system?",
+   "options": [
+    "Set up equations, define variables, solve, answer sentence with check",
+    "Solve, define variables, set up equations, answer sentence with check",
+    "Define variables, solve, set up equations, answer sentence with check",
+    "Define variables, set up equations, solve, answer sentence with check"
+   ],
+   "correctAnswer": "Define variables, set up equations, solve, answer sentence with check",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "true-false",
+   "text": "A pair (x | y) is a solution of a system only if it satisfies both equations.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "true-false",
+   "text": "In the system I: 2x − y = 5 and II: x + 6y = 3, y has the coefficient 1 in equation I.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "open-ended",
+   "text": "A cinema sells 120 tickets. Adults pay € 9, children pay € 5. The takings are € 780. Set up the system, solve it and write an answer sentence.",
+   "options": [],
+   "correctAnswer": "x … number of adult tickets, y … number of child tickets. I: x + y = 120. II: 9x + 5y = 780. I · (−5): −5x − 5y = −600. Add to II: 4x = 180, so x = 45, y = 75. Check: 9·45 + 5·75 = 405 + 375 = 780 ✓. Answer: 45 adult tickets and 75 child tickets were sold.",
+   "points": 20,
+   "topic": "linear-systems"
+  }
+ ]
+}

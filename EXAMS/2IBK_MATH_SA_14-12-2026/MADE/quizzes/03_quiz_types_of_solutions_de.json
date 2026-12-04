@@ -1,0 +1,107 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Lösungsfälle",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Beim Lösen eines Systems erhältst du die Aussage 0 = −10. Was bedeutet das?",
+   "options": [
+    "Keine Lösung, die Geraden sind parallel",
+    "Genau eine Lösung, nämlich x = 0",
+    "Unendlich viele Lösungen, die Geraden sind identisch",
+    "Die Lösung ist der Punkt (0 | −10)"
+   ],
+   "correctAnswer": "Keine Lösung, die Geraden sind parallel",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Wie viele Lösungen hat das System I: 3x + 6y = 12 und II: x + 2y = 5?",
+   "options": [
+    "Genau eine, die Geraden schneiden sich",
+    "Unendlich viele, die Geraden sind identisch",
+    "Keine, denn II · 3 gibt 3x + 6y = 15",
+    "Genau zwei, je eine pro Gleichung"
+   ],
+   "correctAnswer": "Keine, denn II · 3 gibt 3x + 6y = 15",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Wie viele Lösungen hat das System I: 3x − y = 4 und II: 6x − 2y = 8?",
+   "options": [
+    "Keine, die Geraden sind parallel",
+    "Unendlich viele, II ist I · 2 auf beiden Seiten",
+    "Genau eine, die Geraden schneiden sich",
+    "Genau eine, nämlich (4 | 8)"
+   ],
+   "correctAnswer": "Unendlich viele, II ist I · 2 auf beiden Seiten",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Wie erkennst du ohne Rechnen, dass ein System aus zwei Geraden y = k·x + d genau eine Lösung hat?",
+   "options": [
+    "Die Steigungen sind gleich, die d-Werte verschieden",
+    "Die Steigungen und die d-Werte sind gleich",
+    "Beide Geraden haben dasselbe d",
+    "Die Steigungen k sind verschieden"
+   ],
+   "correctAnswer": "Die Steigungen k sind verschieden",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für welchen Wert von a hat das System I: 2x + 4y = 8 und II: a·x + 2y = 3 keine Lösung?",
+   "options": [
+    "a = 1",
+    "a = 2",
+    "a = 4",
+    "Für kein a"
+   ],
+   "correctAnswer": "a = 1",
+   "points": 15,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Gleichung I lautet x + y = 20. Welche Gleichung II ergibt mit I unendlich viele Lösungen?",
+   "options": [
+    "2x + 2y = 20",
+    "x − y = 20",
+    "2x + 2y = 40",
+    "2x + y = 32"
+   ],
+   "correctAnswer": "2x + 2y = 40",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "true-false",
+   "text": "Haben zwei Geraden dieselbe Steigung und denselben y-Achsenabschnitt, hat das System unendlich viele Lösungen.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "true-false",
+   "text": "Ein lineares Gleichungssystem mit zwei Variablen kann genau zwei Lösungen haben.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "open-ended",
+   "text": "Entscheide für beide Systeme, wie viele Lösungen sie haben, und gib die Lösungsmenge an. a) I: 2y − x = 4, II: 2y − x = 2. b) I: 2,5x + 2,5y = 5, II: x + y = 2.",
+   "options": [],
+   "correctAnswer": "a) Gleiche linke Seite, verschiedene rechte Seiten: I − II gibt 0 = 2, eine falsche Aussage. Die Geraden sind parallel, keine Lösung, L = { }. b) I : 2,5 gibt x + y = 2, das ist II. Die Geraden sind identisch (0 = 0), unendlich viele Lösungen, L = {(x | y) | y = −x + 2}.",
+   "points": 20,
+   "topic": "types-of-solutions"
+  }
+ ]
+}

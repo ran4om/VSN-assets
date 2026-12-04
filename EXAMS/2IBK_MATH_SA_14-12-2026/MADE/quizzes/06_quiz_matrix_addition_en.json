@@ -1,0 +1,107 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Adding and subtracting matrices",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Which sum is possible?",
+   "options": [
+    "A 2×3 matrix plus a 3×2 matrix",
+    "A 3×3 matrix plus a 3×2 matrix",
+    "A 2×3 matrix plus a 2×3 matrix",
+    "A row vector (1×3) plus a column vector (3×1)"
+   ],
+   "correctAnswer": "A 2×3 matrix plus a 2×3 matrix",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Compute A − B for A = [7 3 −3; 1 0 2] and B = [1 −1 2; 3 0 −4].",
+   "options": [
+    "[−6 −4 5; 2 0 −6]",
+    "[6 4 −5; −2 0 6]",
+    "[8 2 −1; 4 0 −2]",
+    "[6 4 −5; −2 0 −6]"
+   ],
+   "correctAnswer": "[6 4 −5; −2 0 6]",
+   "points": 10,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Compute 2A + 3B for A = [7 3 −3; 1 0 2] and B = [1 −1 2; 3 0 −4].",
+   "options": [
+    "[15 5 −4; 5 0 0]",
+    "[16 4 −2; 8 0 −4]",
+    "[23 7 −5; 9 0 −2]",
+    "[17 3 0; 11 0 −8]"
+   ],
+   "correctAnswer": "[17 3 0; 11 0 −8]",
+   "points": 15,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "An order matrix W₂ is multiplied by 1,4 for week 3. What does that mean?",
+   "options": [
+    "All orders rise by 40 %",
+    "All orders rise by 4 %",
+    "All orders rise by 14 %",
+    "All orders fall by 40 %"
+   ],
+   "correctAnswer": "All orders rise by 40 %",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Sofas “Heaven” and “Una” (columns) in white, black, red (rows). In L − S (Linz minus Steyr) row 1, column 2 holds the value −8. What does this mean?",
+   "options": [
+    "Linz sold 8 more white “Una” than Steyr",
+    "Steyr sold 8 fewer white “Una” than Linz",
+    "Linz sold 8 fewer white “Una” than Steyr",
+    "Linz sold 8 fewer white “Heaven” than Steyr"
+   ],
+   "correctAnswer": "Linz sold 8 fewer white “Una” than Steyr",
+   "points": 10,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "The prices of trousers, dress and scarf are in the vector p = (30, 50, 12)ᵀ in euro. Which vector shows the prices after 10 % off everything?",
+   "options": [
+    "(3, 5, 1,2)ᵀ",
+    "(27, 45, 10,8)ᵀ",
+    "(20, 40, 2)ᵀ",
+    "(33, 55, 13,2)ᵀ"
+   ],
+   "correctAnswer": "(27, 45, 10,8)ᵀ",
+   "points": 10,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "true-false",
+   "text": "A 2×3 matrix and a 3×2 matrix can be added.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "true-false",
+   "text": "In r · A every element of A is multiplied by the number r.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "open-ended",
+   "text": "Eggs in boxes of 10: the orders of four branches (columns) by size M, L, XL (rows) were W₁ = [10 5 5 0; 25 10 15 10; 5 5 5 10] in week 1 and W₂ = [10 5 10 15; 15 20 20 5; 10 5 5 5] in week 2. Compute the total of both weeks and the order for week 3, which is 40 % higher than week 2.",
+   "options": [],
+   "correctAnswer": "Both matrices have format 3×4, so addition works. W₁ + W₂ = [20 10 15 15; 40 30 35 15; 15 10 10 15]. Week 3: 1,4 · W₂ = [14 7 14 21; 21 28 28 7; 14 7 7 7] (every element times 1,4).",
+   "points": 20,
+   "topic": "matrix-addition"
+  }
+ ]
+}

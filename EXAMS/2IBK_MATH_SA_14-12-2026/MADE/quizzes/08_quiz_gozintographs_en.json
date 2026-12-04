@@ -1,0 +1,120 @@
+{
+ "title": "Mathematics SA 14.12.2026 – Gozintographs",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "In V₁ (rows: side panels, shelf boards, screws, dowels; columns: basic shelf, CD insert, DVD insert) row 4, column 2 holds the value 8. What does this mean?",
+   "options": [
+    "One dowel needs 8 CD inserts",
+    "One basic shelf needs 8 dowels",
+    "One Set A needs 8 dowels",
+    "One CD insert needs 8 dowels"
+   ],
+   "correctAnswer": "One CD insert needs 8 dowels",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "V₁ has format 4×3 (4 input materials, 3 intermediate products) and V₂ has format 3×2 (3 intermediate products, 2 end products). What is the format of V = V₁ · V₂?",
+   "options": [
+    "4×2",
+    "3×3",
+    "2×4",
+    "4×3"
+   ],
+   "correctAnswer": "4×2",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Input materials R₁, R₂ go into intermediate products Z₁, Z₂: V₁ = [1 2; 3 0]. Z₁, Z₂ go into end products E₁, E₂: V₂ = [4 1; 2 5]. What is the total interconnection matrix V?",
+   "options": [
+    "[7 8; 17 4]",
+    "[4 2; 6 0]",
+    "[8 11; 12 3]",
+    "[5 3; 5 5]"
+   ],
+   "correctAnswer": "[8 11; 12 3]",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Which product gives the input material requirement for the demand vector n?",
+   "options": [
+    "n · V₁ · V₂",
+    "V₁ · V₂ · n",
+    "V₂ · V₁ · n",
+    "V₁ · n · V₂"
+   ],
+   "correctAnswer": "V₁ · V₂ · n",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "For two shelf sets V = [2 2; 6 5; 12 12; 12 8] (rows: side panels, shelf boards, screws, dowels; columns: Set A, Set B). 30 sets A and 40 sets B are ordered. How many parts are needed?",
+   "options": [
+    "(60, 180, 360, 360)ᵀ",
+    "(4, 11, 24, 20)ᵀ",
+    "(140, 390, 840, 720)ᵀ",
+    "(140, 380, 840, 680)ᵀ"
+   ],
+   "correctAnswer": "(140, 380, 840, 680)ᵀ",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "p is the price row vector of the input materials. What does the product p · V₁ give?",
+   "options": [
+    "The prices of the intermediate products",
+    "The prices of the end products",
+    "The input material requirement",
+    "The intermediate product requirement"
+   ],
+   "correctAnswer": "The prices of the intermediate products",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A wardrobe A needs 3 shelves, 1 drawer and 1 trouser rail. A shelf costs € 10, a drawer € 30, a trouser rail € 30, a clothes rail € 5. What does the material for one wardrobe A cost?",
+   "options": [
+    "€ 75",
+    "€ 55",
+    "€ 90",
+    "€ 95"
+   ],
+   "correctAnswer": "€ 90",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "true-false",
+   "text": "An arrow from Z₁ to E₂ labelled 3 means: one piece of E₂ needs 3 pieces of Z₁.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "true-false",
+   "text": "In V₁ the rows are the intermediate products and the columns are the input materials.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "open-ended",
+   "text": "Two input materials T₁, T₂ go into three intermediate products Z₁ to Z₃: V₁ = [3 2 1; 2 2 2]. These go into three end products E₁ to E₃: V₂ = [1 5 0; 3 1 3; 0 2 4]. a) Compute V = V₁ · V₂. b) Interpret the element in row 2, column 2. c) Compute the input material requirement for 700 E₁, 300 E₂ and 500 E₃.",
+   "options": [],
+   "correctAnswer": "a) (2×3)·(3×3) = 2×3: V = [9 19 10; 8 16 14]. b) Row 2 (T₂), column 2 (E₂): 16, so one piece of E₂ needs 16 pieces of T₂. c) n = (700, 300, 500)ᵀ, V · n = (17000, 17400)ᵀ: 17 000 pieces of T₁ and 17 400 pieces of T₂.",
+   "points": 25,
+   "topic": "gozintographs"
+  }
+ ]
+}

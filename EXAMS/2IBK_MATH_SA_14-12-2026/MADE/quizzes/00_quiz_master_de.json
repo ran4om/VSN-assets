@@ -1,0 +1,465 @@
+{
+ "title": "Mathematik SA 14.12.2026 – Gesamtquiz",
+ "questions": [
+  {
+   "type": "multiple-choice",
+   "text": "Was bedeutet die Lösung eines Systems aus zwei linearen Gleichungen grafisch?",
+   "options": [
+    "Den Schnittpunkt S der beiden Geraden",
+    "Den y-Achsenabschnitt der ersten Geraden",
+    "Den Punkt, an dem beide Geraden die x-Achse treffen",
+    "Die gemeinsame Steigung beider Geraden"
+   ],
+   "correctAnswer": "Den Schnittpunkt S der beiden Geraden",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Welches Zahlenpaar löst das System I: 2x − y = 5 und II: x + 3y = 6?",
+   "options": [
+    "(3 | 1)",
+    "(1 | 3)",
+    "(2 | −1)",
+    "(0 | −5)"
+   ],
+   "correctAnswer": "(3 | 1)",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Cheeseburger und drei Portionen Pommes kosten 6,00 €. Drei Cheeseburger und zwei Portionen Pommes kosten 6,80 €. Mit x = Preis eines Cheeseburgers und y = Preis einer Portion Pommes: Welches System ist richtig?",
+   "options": [
+    "I: x + 3y = 6,80 und II: 3x + 2y = 6,00",
+    "I: x + 3y = 6,00 und II: 3x + 2y = 6,80",
+    "I: 3x + y = 6,00 und II: 2x + 3y = 6,80",
+    "I: x + 3y = 6,00 und II: 2x + 3y = 6,80"
+   ],
+   "correctAnswer": "I: x + 3y = 6,00 und II: 3x + 2y = 6,80",
+   "points": 10,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "true-false",
+   "text": "Ein Zahlenpaar (x | y) ist nur dann Lösung eines Gleichungssystems, wenn es beide Gleichungen erfüllt.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "linear-systems"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Im System I: 9x − 8y = 16 und II: −9x − 7y = 14 haben die x-Terme entgegengesetzte Koeffizienten. Welches Verfahren ist am schnellsten?",
+   "options": [
+    "Einsetzungsverfahren, weil ein Koeffizient 1 ist",
+    "Additionsverfahren, weil x beim Addieren wegfällt",
+    "Gleichsetzungsverfahren, weil beide Gleichungen y = … lauten",
+    "Grafisches Lösen, weil zwei Punkte genügen"
+   ],
+   "correctAnswer": "Additionsverfahren, weil x beim Addieren wegfällt",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Löse das System I: 4x + 3y = 24 und II: 2x − y = 2. Wie lautet die Lösung (x | y)?",
+   "options": [
+    "(4 | 3)",
+    "(6 | 0)",
+    "(3 | −4)",
+    "(3 | 4)"
+   ],
+   "correctAnswer": "(3 | 4)",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Im System I: 3x + 4y = 18 und II: 5x − 2y = 4 soll y eliminiert werden. Welcher Schritt führt zum Ziel?",
+   "options": [
+    "II mit 2 multiplizieren, dann I und II addieren",
+    "II mit 2 multiplizieren, dann II von I subtrahieren",
+    "I mit 2 multiplizieren, dann I und II addieren",
+    "II mit −2 multiplizieren, dann I und II addieren"
+   ],
+   "correctAnswer": "II mit 2 multiplizieren, dann I und II addieren",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Einsetzungsverfahren: I: 3x + 5y = 59 und II: x = y + 1. Setzt man II in I ein, welche Umformung ist richtig?",
+   "options": [
+    "3y + 1 + 5y = 59, also y = 7,25",
+    "3y + 3 + 5y = 59, also y = 7",
+    "3y − 3 + 5y = 59, also y = 7,75",
+    "3y + 3 − 5y = 59, also y = −28"
+   ],
+   "correctAnswer": "3y + 3 + 5y = 59, also y = 7",
+   "points": 15,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Du willst 3x + 2y = 16 zeichnen und formst nach y um (y = k·x + d). Welches Ergebnis ist richtig?",
+   "options": [
+    "y = 1,5x + 8",
+    "y = −1,5x + 16",
+    "y = −2/3·x + 8",
+    "y = −1,5x + 8"
+   ],
+   "correctAnswer": "y = −1,5x + 8",
+   "points": 10,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "open-ended",
+   "text": "Löse das System I: 2x + 3y = 12 und II: 4x − y = 10 mit einem Verfahren deiner Wahl und mache die Probe.",
+   "options": [],
+   "correctAnswer": "Additionsverfahren: II · 3 gibt 12x − 3y = 30. Addiere I: 14x = 42, also x = 3. Einsetzen in II: 12 − y = 10, also y = 2. Lösung (3 | 2). Probe: 2·3 + 3·2 = 12 ✓ und 4·3 − 2 = 10 ✓. (Auch Einsetzen möglich: y = 4x − 10.)",
+   "points": 20,
+   "topic": "solving-methods"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Wie viele Lösungen hat das System I: 3x + 6y = 12 und II: x + 2y = 5?",
+   "options": [
+    "Genau eine, die Geraden schneiden sich",
+    "Unendlich viele, die Geraden sind identisch",
+    "Keine, denn II · 3 gibt 3x + 6y = 15",
+    "Genau zwei, je eine pro Gleichung"
+   ],
+   "correctAnswer": "Keine, denn II · 3 gibt 3x + 6y = 15",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für welchen Wert von a hat das System I: 2x + 4y = 8 und II: a·x + 2y = 3 keine Lösung?",
+   "options": [
+    "a = 1",
+    "a = 2",
+    "a = 4",
+    "Für kein a"
+   ],
+   "correctAnswer": "a = 1",
+   "points": 15,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Gleichung I lautet x + y = 20. Welche Gleichung II ergibt mit I unendlich viele Lösungen?",
+   "options": [
+    "2x + 2y = 20",
+    "x − y = 20",
+    "2x + 2y = 40",
+    "2x + y = 32"
+   ],
+   "correctAnswer": "2x + 2y = 40",
+   "points": 10,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "true-false",
+   "text": "Haben zwei Geraden dieselbe Steigung und denselben y-Achsenabschnitt, hat das System unendlich viele Lösungen.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "types-of-solutions"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Händler mischt Tee zu 6 € je kg mit Tee zu 10 € je kg. Er will 8 kg Mischung zu 7,50 € je kg. Wie viel nimmt er von jeder Sorte?",
+   "options": [
+    "5 kg zu 6 € und 3 kg zu 10 €",
+    "3 kg zu 6 € und 5 kg zu 10 €",
+    "4 kg zu 6 € und 4 kg zu 10 €",
+    "6 kg zu 6 € und 2 kg zu 10 €"
+   ],
+   "correctAnswer": "5 kg zu 6 € und 3 kg zu 10 €",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Dajana fährt um 9:00 mit 18 km/h los. Jenny startet 30 min später mit 50 km/h. Mit t₂ als Fahrzeit von Jenny in Stunden: Welche Gleichung beschreibt das Einholen?",
+   "options": [
+    "18·(t₂ + 30) = 50·t₂",
+    "18·(t₂ + 0,5) = 50·t₂",
+    "18·(t₂ − 0,5) = 50·t₂",
+    "18·t₂ + 50·t₂ = 0,5"
+   ],
+   "correctAnswer": "18·(t₂ + 0,5) = 50·t₂",
+   "points": 10,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Bus fährt um 8:00 mit 60 km/h los. Ein Auto startet um 8:30 mit 90 km/h am selben Ort. Wann holt das Auto den Bus ein?",
+   "options": [
+    "10:00",
+    "9:30",
+    "9:00",
+    "8:54"
+   ],
+   "correctAnswer": "9:30",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für die Kosten gilt K(x) = k·x + F. Bei 10 Stück betragen die Kosten 4 600 €, bei 40 Stück 9 100 €. Wie groß sind k und F?",
+   "options": [
+    "k = 3 100 und F = 150",
+    "k = 227,5 und F = 0",
+    "k = 150 und F = 3 100",
+    "k = 450 und F = 100"
+   ],
+   "correctAnswer": "k = 150 und F = 3 100",
+   "points": 15,
+   "topic": "modelling"
+  },
+  {
+   "type": "true-false",
+   "text": "Bei Mischungsaufgaben addieren sich die Mengen an Reinstoff.",
+   "options": [],
+   "correctAnswer": "True",
+   "points": 5,
+   "topic": "modelling"
+  },
+  {
+   "type": "open-ended",
+   "text": "Teemischung: Lindenblütentee kostet 6,40 € je kg, Kamillentee 5,20 € je kg. Es sollen 6 kg Mischung zu 60 Cent je 100 g (also 36 € für 6 kg) entstehen. Stelle das System auf, löse es und antworte.",
+   "options": [],
+   "correctAnswer": "x … kg Lindenblütentee, y … kg Kamillentee. I: x + y = 6. II: 6,40x + 5,20y = 36. Aus I: x = 6 − y. Einsetzen: 38,4 − 6,40y + 5,20y = 36, also −1,20y = −2,4, y = 2, x = 4. Probe: 6,40·4 + 5,20·2 = 25,6 + 10,4 = 36 ✓. Antwort: 4 kg Lindenblütentee und 2 kg Kamillentee.",
+   "points": 20,
+   "topic": "modelling"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Gegeben ist A = [4 9 1; 6 2 8]. Welchen Wert hat das Element a₂₁ (Zeile 2, Spalte 1)?",
+   "options": [
+    "9",
+    "6",
+    "4",
+    "2"
+   ],
+   "correctAnswer": "6",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Wie lautet die transponierte Matrix von A = [3 5; 7 0; −2 1]?",
+   "options": [
+    "[3 7 −2; 5 0 1]",
+    "[3 5; 7 0; −2 1]",
+    "[−2 7 3; 1 0 5]",
+    "[5 0 1; 3 7 −2]"
+   ],
+   "correctAnswer": "[3 7 −2; 5 0 1]",
+   "points": 10,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "true-false",
+   "text": "Die transponierte Matrix einer 3×2-Matrix hat wieder das Format 3×2.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrices-basics"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Berechne 2A + 3B für A = [7 3 −3; 1 0 2] und B = [1 −1 2; 3 0 −4].",
+   "options": [
+    "[15 5 −4; 5 0 0]",
+    "[16 4 −2; 8 0 −4]",
+    "[23 7 −5; 9 0 −2]",
+    "[17 3 0; 11 0 −8]"
+   ],
+   "correctAnswer": "[17 3 0; 11 0 −8]",
+   "points": 15,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Eine Bestellmatrix W₂ wird für Woche 3 mit 1,4 multipliziert. Was bedeutet das?",
+   "options": [
+    "Alle Bestellungen steigen um 40 %",
+    "Alle Bestellungen steigen um 4 %",
+    "Alle Bestellungen steigen um 14 %",
+    "Alle Bestellungen sinken um 40 %"
+   ],
+   "correctAnswer": "Alle Bestellungen steigen um 40 %",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Sofas „Heaven“ und „Una“ (Spalten) in Weiß, Schwarz, Rot (Zeilen). In L − S (Linz minus Steyr) steht in Zeile 1, Spalte 2 der Wert −8. Was bedeutet das?",
+   "options": [
+    "Linz verkaufte 8 weiße „Una“ mehr als Steyr",
+    "Steyr verkaufte 8 weiße „Una“ weniger als Linz",
+    "Linz verkaufte 8 weiße „Una“ weniger als Steyr",
+    "Linz verkaufte 8 weiße „Heaven“ weniger als Steyr"
+   ],
+   "correctAnswer": "Linz verkaufte 8 weiße „Una“ weniger als Steyr",
+   "points": 10,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "true-false",
+   "text": "Eine 2×3-Matrix und eine 3×2-Matrix kann man addieren.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrix-addition"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "A hat das Format 3×2 und B das Format 2×2. Welche Aussage stimmt?",
+   "options": [
+    "B·A existiert (Format 2×3), A·B existiert nicht",
+    "A·B und B·A existieren beide (Format 2×2)",
+    "Keines der beiden Produkte existiert",
+    "A·B existiert (Format 3×2), B·A existiert nicht"
+   ],
+   "correctAnswer": "A·B existiert (Format 3×2), B·A existiert nicht",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Berechne A·B für A = [1 3; 0 5] und B = [2 −1; 1 1].",
+   "options": [
+    "[2 1; 1 8]",
+    "[5 2; 5 5]",
+    "[2 −3; 0 5]",
+    "[3 2; 1 6]"
+   ],
+   "correctAnswer": "[5 2; 5 5]",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Berechne [2 −1; 3 4] · (5, 2)ᵀ.",
+   "options": [
+    "(16, 3)ᵀ",
+    "(−1, 26)ᵀ",
+    "(12, 23)ᵀ",
+    "(8, 23)ᵀ"
+   ],
+   "correctAnswer": "(8, 23)ᵀ",
+   "points": 10,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für welchen Wert von x gilt A·B = B·A mit A = [1 x; 2 3] und B = [1 1; 1 2]?",
+   "options": [
+    "x = 3",
+    "x = 1",
+    "x = 2",
+    "x = −2"
+   ],
+   "correctAnswer": "x = 2",
+   "points": 15,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "true-false",
+   "text": "Für zwei quadratische Matrizen gleicher Größe gilt immer A·B = B·A.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "open-ended",
+   "text": "Berechne, falls möglich, A·B, B·A und B² für A = [2 5; 7 1; 0 8] und B = [5 3; 4 3]. Prüfe zuerst die Formate.",
+   "options": [],
+   "correctAnswer": "Formate: A ist 3×2, B ist 2×2. A·B: (3×2)·(2×2), innen 2 = 2, Ergebnis 3×2: [30 21; 39 24; 32 24]. B·A: (2×2)·(3×2), innen 2 ≠ 3, nicht möglich. B²: (2×2)·(2×2) = [37 24; 32 21].",
+   "points": 20,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "open-ended",
+   "text": "Yannick kauft 7 Stück zu 1,29 € und 3 Stück zu 11,99 €. Preisvektor p = (1,29 11,99), Mengenvektor x = (7, 3)ᵀ. Berechne p · x und deute das Ergebnis.",
+   "options": [],
+   "correctAnswer": "Formate: (1×2)·(2×1) = 1×1. p · x = 1,29·7 + 11,99·3 = 9,03 + 35,97 = 45. Yannick zahlt insgesamt 45 €.",
+   "points": 15,
+   "topic": "matrix-multiplication"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "In V₁ (Zeilen: Seitenwände, Bodenbretter, Schrauben, Dübel; Spalten: Basisregal, CD-Einsatz, DVD-Einsatz) steht in Zeile 4, Spalte 2 der Wert 8. Was bedeutet das?",
+   "options": [
+    "Ein Dübel braucht 8 CD-Einsätze",
+    "Ein Basisregal braucht 8 Dübel",
+    "Ein Set A braucht 8 Dübel",
+    "Ein CD-Einsatz braucht 8 Dübel"
+   ],
+   "correctAnswer": "Ein CD-Einsatz braucht 8 Dübel",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Rohstoffe R₁, R₂ gehen in Zwischenprodukte Z₁, Z₂ ein: V₁ = [1 2; 3 0]. Z₁, Z₂ gehen in Endprodukte E₁, E₂ ein: V₂ = [4 1; 2 5]. Wie lautet die Verflechtungsmatrix V der gesamten Produktion?",
+   "options": [
+    "[7 8; 17 4]",
+    "[4 2; 6 0]",
+    "[8 11; 12 3]",
+    "[5 3; 5 5]"
+   ],
+   "correctAnswer": "[8 11; 12 3]",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Für zwei Regalsets gilt V = [2 2; 6 5; 12 12; 12 8] (Zeilen: Seitenwände, Bodenbretter, Schrauben, Dübel; Spalten: Set A, Set B). Es werden 30 Sets A und 40 Sets B bestellt. Wie viele Teile werden benötigt?",
+   "options": [
+    "(60, 180, 360, 360)ᵀ",
+    "(4, 11, 24, 20)ᵀ",
+    "(140, 390, 840, 720)ᵀ",
+    "(140, 380, 840, 680)ᵀ"
+   ],
+   "correctAnswer": "(140, 380, 840, 680)ᵀ",
+   "points": 15,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "multiple-choice",
+   "text": "Ein Schrank A braucht 3 Regalböden, 1 Schublade und 1 Hosenaufhängung. Ein Regalboden kostet 10 €, eine Schublade 30 €, eine Hosenaufhängung 30 €, eine Kleiderstange 5 €. Was kostet das Material für einen Schrank A?",
+   "options": [
+    "75 €",
+    "55 €",
+    "90 €",
+    "95 €"
+   ],
+   "correctAnswer": "90 €",
+   "points": 10,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "true-false",
+   "text": "In V₁ sind die Zeilen die Zwischenprodukte und die Spalten die Rohstoffe.",
+   "options": [],
+   "correctAnswer": "False",
+   "points": 5,
+   "topic": "gozintographs"
+  },
+  {
+   "type": "open-ended",
+   "text": "Zwei Rohstoffe T₁, T₂ gehen in drei Zwischenprodukte Z₁ bis Z₃ ein: V₁ = [3 2 1; 2 2 2]. Diese gehen in drei Endprodukte E₁ bis E₃ ein: V₂ = [1 5 0; 3 1 3; 0 2 4]. a) Berechne V = V₁ · V₂. b) Deute das Element in Zeile 2, Spalte 2. c) Berechne den Rohstoffbedarf für 700 E₁, 300 E₂ und 500 E₃.",
+   "options": [],
+   "correctAnswer": "a) (2×3)·(3×3) = 2×3: V = [9 19 10; 8 16 14]. b) Zeile 2 (T₂), Spalte 2 (E₂): 16, also braucht ein Stück E₂ 16 Stück T₂. c) n = (700, 300, 500)ᵀ, V · n = (17000, 17400)ᵀ: 17 000 Stück T₁ und 17 400 Stück T₂.",
+   "points": 25,
+   "topic": "gozintographs"
+  }
+ ]
+}

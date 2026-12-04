@@ -1,0 +1,68 @@
+{
+  "vault": "/home/kiarad/.cache/vsn/school-vault",
+  "examNotes": [],
+  "linkedNotes": [],
+  "lessons": [
+    {
+      "file": "02 Subjects/MATHEMATICS/Lessons/Lesson 1 - 2026-09-17/Aufgabe 1.03 - Lösung.excalidraw.md",
+      "date": "2026-09-17",
+      "lfsBytes": null
+    },
+    {
+      "file": "02 Subjects/MATHEMATICS/Lessons/Lesson 1 - 2026-09-17/Lesson 1 - MATHEMATICS - 2026-09-17.md",
+      "date": "2026-09-17",
+      "lfsBytes": null
+    },
+    {
+      "file": "02 Subjects/MATHEMATICS/Lessons/Lesson 2 - 2026-09-21/Lesson 2 - MATHEMATICS - 2026-09-21.md",
+      "date": "2026-09-21",
+      "lfsBytes": null
+    },
+    {
+      "file": "02 Subjects/MATHEMATICS/Lessons/Lesson 3 - 2026-09-25/Lesson 3 - MATHEMATICS - 2026-09-25.md",
+      "date": "2026-09-25",
+      "lfsBytes": null
+    },
+    {
+      "file": "02 Subjects/MATHEMATICS/Lessons/Lesson 4 - 2026-09-28/Lesson 4 - MATHEMATICS - 2026-09-28.md",
+      "date": "2026-09-28",
+      "lfsBytes": null
+    }
+  ],
+  "books": [
+    {
+      "file": "02 Subjects/MATHEMATICS/Angewandte-Mathematik-HAK-2.pdf",
+      "lfsBytes": null
+    }
+  ],
+  "subjectIndex": [
+    "02 Subjects/MATHEMATICS/Inhaltsverzeichnis.md",
+    "02 Subjects/MATHEMATICS/MATHEMATICS.md"
+  ],
+  "pageRefs": [
+    {
+      "in": "02 Subjects/MATHEMATICS/Lessons/Lesson 1 - 2026-09-17/Lesson 1 - MATHEMATICS - 2026-09-17.md",
+      "ref": "page 9"
+    },
+    {
+      "in": "02 Subjects/MATHEMATICS/Lessons/Lesson 1 - 2026-09-17/Lesson 1 - MATHEMATICS - 2026-09-17.md",
+      "ref": "page 11"
+    },
+    {
+      "in": "02 Subjects/MATHEMATICS/Lessons/Lesson 4 - 2026-09-28/Lesson 4 - MATHEMATICS - 2026-09-28.md",
+      "ref": "S. 9"
+    },
+    {
+      "in": "02 Subjects/MATHEMATICS/Lessons/Lesson 4 - 2026-09-28/Lesson 4 - MATHEMATICS - 2026-09-28.md",
+      "ref": "S. 11"
+    }
+  ],
+  "existingVsnAssetsRaw": [],
+  "window": {
+    "since": "2026-09-01",
+    "until": "2026-12-14"
+  },
+  "missing": [
+    "no exam note for this date/subject in 04 Exams — ask the user for the Stoff (topics/pages)"
+  ]
+}
