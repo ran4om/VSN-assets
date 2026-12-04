@@ -1,0 +1,120 @@
+{
+  "title": "Inventory and expense accounts – Topic Quiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Packaging stock increases from 1.670,00 to 2.210,00. Which inventory adjustment is correct?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 540,00 / 1340 Vorrat Verpackungsmaterial 540,00",
+        "1340 Vorrat Verpackungsmaterial 2.210,00 / 5340 Verpackungsmaterialverbrauch 2.210,00",
+        "1340 Vorrat Verpackungsmaterial 540,00 / 2800 Bank 540,00",
+        "1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00"
+      ],
+      "correctAnswer": "1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Production materials: opening stock 90.000,00, closing stock 62.000,00. Which entry records the stock change?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 62.000,00 / 1100 Rohstoffvorrat 62.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 2800 Bank 28.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+        "1100 Rohstoffvorrat 28.000,00 / 5100 Rohstoffverbrauch (-einsatz) 28.000,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Heating-oil stock rises from 2.590,00 to 3.200,00. How does the inventory adjustment change profit and liquidity?",
+      "options": [
+        "Profit +3.200,00; liquidity 0,00.",
+        "Profit +610,00; liquidity 0,00.",
+        "Profit −610,00; liquidity 0,00.",
+        "Profit +610,00; liquidity +610,00."
+      ],
+      "correctAnswer": "Profit +610,00; liquidity 0,00.",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Stock of goods for resale rises from 8.000,00 to 9.500,00. Which entry is correct?",
+      "options": [
+        "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+        "5000 Handelswareneinsatz 20 % 1.500,00 / 1600 Handelswarenvorrat 1.500,00",
+        "1600 Handelswarenvorrat 9.500,00 / 5000 Handelswareneinsatz 20 % 9.500,00",
+        "1600 Handelswarenvorrat 1.500,00 / 3500 Umsatzsteuer 1.500,00"
+      ],
+      "correctAnswer": "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Finished products in stock rise from 4.000,00 to 5.000,00. Which entry records this increase without a sale?",
+      "options": [
+        "4500 Bestandsveränderungen 1.000,00 / 1500 Fertige Erzeugnisse 1.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4100 Fertigerzeugniserlöse 20 % 1.000,00",
+        "1500 Fertige Erzeugnisse 5.000,00 / 4500 Bestandsveränderungen 5.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00"
+      ],
+      "correctAnswer": "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry opens the packaging inventory account with 1.670,00?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9850 Schlussbilanzkonto (SBK) 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9800 Eröffnungsbilanzkonto (EBK) 1.670,00 / 1340 Vorrat Verpackungsmaterial 1.670,00"
+      ],
+      "correctAnswer": "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry closes packaging inventory with a closing balance of 2.210,00?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "1340 Vorrat Verpackungsmaterial 2.210,00 / 9850 Schlussbilanzkonto (SBK) 2.210,00",
+        "9890 Gewinn- und Verlustkonto (GuV) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00"
+      ],
+      "correctAnswer": "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Unfinished products fall from 3.000,00 to 2.500,00. Debit account 4500 and credit account 1400 by 500,00. Profit falls by 500,00 and liquidity is unchanged.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Equal debit and credit totals in a trial balance prove that every account has been selected correctly.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "open-ended",
+      "text": "Packaging: opening stock 1.670,00, net purchases 4.200,00 and 1.360,00, closing stock 2.210,00. Calculate consumption, post the stock adjustment and expense-account closing, and explain the additional profit and liquidity effects of closing.",
+      "options": [],
+      "correctAnswer": "Consumption = 1.670,00 + 4.200,00 + 1.360,00 − 2.210,00 = 5.020,00. Stock increase 540,00: 1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00; profit +540,00, liquidity 0,00. Close expense: 9890 Gewinn- und Verlustkonto (GuV) 5.020,00 / 5340 Verpackungsmaterialverbrauch 5.020,00. Closing has no additional profit effect and liquidity is 0,00; it transfers the existing balance.",
+      "points": 20,
+      "topic": "vorraete-verbrauch"
+    }
+  ]
+}

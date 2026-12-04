@@ -1,0 +1,465 @@
+{
+  "title": "Unternehmensrechnung LZK 10.12.2026 – Gesamtquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung erfasst eine Eingangsrechnung über Rohstoffe: netto 1.000,00, 20 % abzugsfähige USt, Zahlung später?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 3500 Umsatzsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 2800 Bank 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Um wie viel verändert die Rohstoff-Eingangsrechnung über 1.000,00 netto plus 200,00 abzugsfähige USt Erfolg und Liquidität vor der Zahlung?",
+      "options": [
+        "Erfolg −1.200,00; Liquidität 0,00.",
+        "Erfolg −1.000,00; Liquidität −1.200,00.",
+        "Erfolg 0,00; Liquidität −1.200,00.",
+        "Erfolg −1.000,00; Liquidität 0,00."
+      ],
+      "correctAnswer": "Erfolg −1.000,00; Liquidität 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung gleicht die bereits erfasste Lieferverbindlichkeit von 1.200,00 ohne Skonto durch Banküberweisung aus?",
+      "options": [
+        "2800 Bank 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2700 Kassa 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.200,00 / 2800 Bank 1.200,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung erfasst den Barverkauf eigener Erzeugnisse um 500,00 netto plus 100,00 USt?",
+      "options": [
+        "4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00 / 2700 Kassa 600,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 2500 Vorsteuer 100,00",
+        "2800 Bank 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00"
+      ],
+      "correctAnswer": "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Um wie viel verändert der Barverkauf eigener Erzeugnisse um 600,00 brutto bei 20 % USt Erfolg und Liquidität?",
+      "options": [
+        "Erfolg +500,00; Liquidität +600,00.",
+        "Erfolg +600,00; Liquidität +600,00.",
+        "Erfolg +500,00; Liquidität 0,00.",
+        "Erfolg +600,00; Liquidität +500,00."
+      ],
+      "correctAnswer": "Erfolg +500,00; Liquidität +600,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Anlagegut wird auf Ziel gekauft. Welche unmittelbare Wirkung hat die Kaufbuchung, wenn Abschreibungen noch nicht gebucht werden?",
+      "options": [
+        "Erfolg negativ; Liquidität 0,00.",
+        "Erfolg 0,00; Liquidität negativ.",
+        "Erfolg negativ; Liquidität negativ.",
+        "Erfolg 0,00; Liquidität 0,00."
+      ],
+      "correctAnswer": "Erfolg 0,00; Liquidität 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "true-false",
+      "text": "Die Zahlung einer bereits erfassten Lieferverbindlichkeit ohne Skonto vermindert den Gewinn ein zweites Mal.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "open-ended",
+      "text": "Eine Rohstoffrechnung über 1.000,00 netto plus 200,00 abzugsfähige USt wird zuerst auf Ziel gebucht und später ohne Skonto per Bank bezahlt. Schreibe beide Buchungssätze und nenne jeweils die Erfolgs- und Liquiditätswirkung.",
+      "options": [],
+      "correctAnswer": "Rechnung: 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Erfolg −1.000,00; Liquidität 0,00. Zahlung: 3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00. Erfolg 0,00; Liquidität −1.200,00. Der Aufwand wird nur einmal erfasst.",
+      "points": 20,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Kunststoffe kosten 32.000,00 netto abzüglich 6.400,00 Rabatt, zuzüglich 20 % USt. Welche Buchung erfasst die Eingangsrechnung der Marian Nowak KG?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 2800 Bank 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 32.000,00 + 2500 Vorsteuer 6.400,00 / 33442 Marian Nowak KG 38.400,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 3500 Umsatzsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Eigene Erzeugnisse werden an Victoria Mayr auf Ziel verkauft: 3.600,00 netto abzüglich 900,00 Rabatt, plus 20 % USt. Welche Buchung ist richtig?",
+      "options": [
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+        "20112 Victoria Mayr 4.320,00 / 4100 Fertigerzeugniserlöse 20 % 3.600,00 + 3500 Umsatzsteuer 720,00",
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 2500 Vorsteuer 540,00",
+        "2700 Kassa 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00"
+      ],
+      "correctAnswer": "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ersatzteile kosten 357,00 netto plus 71,40 abzugsfähige USt und werden mit Debitkarte bezahlt. Die Bank hat noch nicht abgebucht. Welche Buchung gehört zum Kartenbeleg?",
+      "options": [
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3180 Verbindlichkeiten Kreditkartenunternehmen 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 3500 Umsatzsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 2800 Bank 428,40"
+      ],
+      "correctAnswer": "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Bezugsfracht von Schenker & Co AG beträgt 235,20 inklusive 20 % USt und wird später bezahlt. Welche Buchung auf 5600 ist richtig?",
+      "options": [
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 2700 Kassa 235,20",
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+        "5600 Bezugskosten 235,20 + 2500 Vorsteuer 47,04 / 33115 Schenker & Co AG 282,24",
+        "5600 Bezugskosten 196,00 + 3500 Umsatzsteuer 39,20 / 33115 Schenker & Co AG 235,20"
+      ],
+      "correctAnswer": "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Paketbeleg über 15,91 brutto enthält 2,65 abzugsfähige USt und wird bar bezahlt. Welche Buchung ist richtig?",
+      "options": [
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 3500 Umsatzsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2800 Bank 15,91",
+        "7310 Paketgebühren 20 % 15,91 + 2500 Vorsteuer 3,18 / 2700 Kassa 19,09"
+      ],
+      "correctAnswer": "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Johann Krammer GmbH verrechnet 15,00 Verzugszinsen und 10,00 Mahnspesen, noch unbezahlt. Welche Buchung ist richtig?",
+      "options": [
+        "8320 Verzugszinsenaufwand 12,50 + 8321 Mahnspesen 8,33 + 2500 Vorsteuer 4,17 / 33077 Johann Krammer GmbH 25,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 2800 Bank 25,00",
+        "33077 Johann Krammer GmbH 25,00 / 8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00"
+      ],
+      "correctAnswer": "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "true-false",
+      "text": "Die Ausgangsrechnung für eigene Erzeugnisse über 3.240,00 brutto bei 20 % USt erhöht den Erfolg um 2.700,00 und verändert vor der Zahlung die Liquidität nicht.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "open-ended",
+      "text": "Eine Möbelrechnung beträgt 17.820,00 inklusive 20 % USt. Waren um 5.300,00 netto werden retourniert. Dazu kommen 235,20 Bezugsfracht inklusive 20 % USt. Berechne den Netto-Anschaffungswert der verbleibenden Waren und zeige den Rechenweg.",
+      "options": [],
+      "correctAnswer": "17.820,00 ÷ 1,20 = 14.850,00 netto. Nach Retoure: 14.850,00 − 5.300,00 = 9.550,00. Nettofracht: 235,20 ÷ 1,20 = 196,00. Anschaffungswert: 9.550,00 + 196,00 = 9.746,00.",
+      "points": 20,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Eine Lieferrechnung über 3.120,00 brutto wird mit 3 % Skonto per Bank bezahlt. Welche zusammengefasste Buchung gleicht die gesamte Schuld richtig aus?",
+      "options": [
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 3500 Umsatzsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2700 Kassa 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 93,60 + 2500 Vorsteuer 0,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Kunde bezahlt eine Forderung von 2.400,00 brutto mit 3 % Skonto per Bank. Welche zusammengefasste Buchung ist richtig?",
+      "options": [
+        "2700 Kassa 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 72,00 + 3500 Umsatzsteuer 0,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 2500 Vorsteuer 12,00 / 2000 Lieferforderungen 2.400,00"
+      ],
+      "correctAnswer": "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der Bankabschluss enthält 12,32 Habenzinsen, 3,08 KESt auf Privat und Bankspesen von 64,62 plus 173,50. Wie verändern alle drei Buchungen zusammen Erfolg und Liquidität?",
+      "options": [
+        "Erfolg −228,88; Liquidität −228,88.",
+        "Erfolg −225,80; Liquidität −225,80.",
+        "Erfolg +12,32; Liquidität −228,88.",
+        "Erfolg −225,80; Liquidität −228,88."
+      ],
+      "correctAnswer": "Erfolg −225,80; Liquidität −228,88.",
+      "points": 20,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Eine bereits gebuchte USt-Zahllast von 3.246,00 wird überwiesen. Welche Buchung ist richtig?",
+      "options": [
+        "2800 Bank 3.246,00 / 3520 USt-Zahllast 3.246,00",
+        "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+        "3500 Umsatzsteuer 3.246,00 / 2800 Bank 3.246,00",
+        "7780 Kammerumlage 3.246,00 / 2800 Bank 3.246,00"
+      ],
+      "correctAnswer": "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung erfasst die noch unbezahlte Kammerumlage des vierten Quartals von 420,00?",
+      "options": [
+        "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+        "3540 Verbindlichkeiten Finanzamt 420,00 / 7780 Kammerumlage 420,00",
+        "7780 Kammerumlage 420,00 / 2800 Bank 420,00",
+        "3520 USt-Zahllast 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00"
+      ],
+      "correctAnswer": "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "Beim Zahlungseingang einer Kundenrechnung über 4.800,00 mit 3 % Skonto sinkt der Erfolg um 144,00.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "Bei einer Einzahlung von 1.500,00 über 2870 gleichen sich Kassaausgang und Bankeingang nach beiden Belegen aus; die gesamte Liquidität bleibt unverändert.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "open-ended",
+      "text": "Berechne für eine Lieferrechnung von 2.592,00 brutto mit 3 % Skonto Bruttoskonto, Nettoskonto, Vorsteuerkorrektur und Bankzahlung. Schreibe die zusammengefasste Buchung und nenne Erfolgs- und Liquiditätswirkung.",
+      "options": [],
+      "correctAnswer": "Bruttoskonto: 2.592,00 × 3 % = 77,76. Netto: 77,76 ÷ 1,20 = 64,80. Vorsteuerkorrektur: 12,96. Bank: 2.514,24. Buchung: 3300 Lieferverbindlichkeiten 2.592,00 / 2800 Bank 2.514,24 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 64,80 + 2500 Vorsteuer 12,96. Erfolg +64,80; Liquidität −2.514,24.",
+      "points": 20,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Rohstoffe: Anfangsbestand 90.000,00, Endbestand 62.000,00. Welche Buchung erfasst die Bestandsveränderung?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 62.000,00 / 1100 Rohstoffvorrat 62.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 2800 Bank 28.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+        "1100 Rohstoffvorrat 28.000,00 / 5100 Rohstoffverbrauch (-einsatz) 28.000,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der Handelswarenvorrat steigt von 8.000,00 auf 9.500,00. Welche Buchung ist richtig?",
+      "options": [
+        "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+        "5000 Handelswareneinsatz 20 % 1.500,00 / 1600 Handelswarenvorrat 1.500,00",
+        "1600 Handelswarenvorrat 9.500,00 / 5000 Handelswareneinsatz 20 % 9.500,00",
+        "1600 Handelswarenvorrat 1.500,00 / 3500 Umsatzsteuer 1.500,00"
+      ],
+      "correctAnswer": "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Fertige Erzeugnisse steigen von 4.000,00 auf 5.000,00. Welche Buchung erfasst die Bestandsvermehrung ohne Verkauf?",
+      "options": [
+        "4500 Bestandsveränderungen 1.000,00 / 1500 Fertige Erzeugnisse 1.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4100 Fertigerzeugniserlöse 20 % 1.000,00",
+        "1500 Fertige Erzeugnisse 5.000,00 / 4500 Bestandsveränderungen 5.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00"
+      ],
+      "correctAnswer": "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung eröffnet den Verpackungsvorrat mit 1.670,00?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9850 Schlussbilanzkonto (SBK) 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9800 Eröffnungsbilanzkonto (EBK) 1.670,00 / 1340 Vorrat Verpackungsmaterial 1.670,00"
+      ],
+      "correctAnswer": "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung schließt den Verpackungsvorrat mit einem Endbestand von 2.210,00 ab?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "1340 Vorrat Verpackungsmaterial 2.210,00 / 9850 Schlussbilanzkonto (SBK) 2.210,00",
+        "9890 Gewinn- und Verlustkonto (GuV) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00"
+      ],
+      "correctAnswer": "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Unfertige Erzeugnisse sinken von 3.000,00 auf 2.500,00: 4500 Bestandsveränderungen 500,00 / 1400 Unfertige Erzeugnisse 500,00. Der Erfolg sinkt um 500,00; die Liquidität bleibt gleich.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Gleiche Soll- und Habensummen in der Summen- und Saldenbilanz beweisen, dass alle Konten sachlich richtig gewählt wurden.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "open-ended",
+      "text": "Verpackungsmaterial: Anfangsbestand 1.670,00, Nettozukäufe 4.200,00 und 1.360,00, Endbestand 2.210,00. Berechne den Verbrauch, buche Bestandsanpassung und Aufwandsabschluss und erkläre die zusätzliche Erfolgs- und Liquiditätswirkung des Abschlusses.",
+      "options": [],
+      "correctAnswer": "Verbrauch = 1.670,00 + 4.200,00 + 1.360,00 − 2.210,00 = 5.020,00. Bestandsvermehrung 540,00: 1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00; Erfolg +540,00, Liquidität 0,00. Aufwandsabschluss: 9890 Gewinn- und Verlustkonto (GuV) 5.020,00 / 5340 Verpackungsmaterialverbrauch 5.020,00. Abschluss: keine zusätzliche Erfolgswirkung, Liquidität 0,00; der bestehende Saldo wird übertragen.",
+      "points": 20,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein vorsteuerabzugsberechtigter Lkw wird bei Autohaus Knoll KG um 23.550,00 zuzüglich 20 % USt auf Ziel gekauft. Welche Buchung ist richtig?",
+      "options": [
+        "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "7330 Lkw-Betriebsaufwand 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "0640 Lkw 23.550,00 + 3500 Umsatzsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 2800 Bank 28.260,00"
+      ],
+      "correctAnswer": "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der gewöhnliche Kombi kostet 22.512,00 inklusive USt und NoVA, ohne Vorsteuerabzug, Zahlung später. Welche Buchung ist richtig?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+        "0630 Pkw und Kombis 18.760,00 + 2500 Vorsteuer 3.752,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+        "0630 Pkw und Kombis 22.512,00 / 2800 Bank 22.512,00",
+        "0630 Pkw und Kombis 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00"
+      ],
+      "correctAnswer": "0630 Pkw und Kombis 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Lkw-Tankbeleg über 50,53 inklusive 20 % abzugsfähiger USt wird bar bezahlt. Welche auf Cent gerundete Buchung ist richtig?",
+      "options": [
+        "7330 Lkw-Betriebsaufwand 42,11 + 3500 Umsatzsteuer 8,42 / 2700 Kassa 50,53",
+        "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2800 Bank 50,53",
+        "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2700 Kassa 50,53",
+        "7330 Lkw-Betriebsaufwand 40,42 + 2500 Vorsteuer 10,11 / 2700 Kassa 50,53"
+      ],
+      "correctAnswer": "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2700 Kassa 50,53",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein gewöhnlicher Pkw ohne Vorsteuerabzug wird für 44,70 bar betankt. Welche Buchung ist richtig?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2800 Bank 44,70",
+        "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2700 Kassa 44,70",
+        "7320 Pkw- und Kombi-Betriebsaufwand 37,25 + 2500 Vorsteuer 7,45 / 2700 Kassa 44,70",
+        "0630 Pkw und Kombis 44,70 / 2700 Kassa 44,70"
+      ],
+      "correctAnswer": "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2700 Kassa 44,70",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Lkw-Anmeldegebühr von 193,50 enthält keine USt und wird bar bezahlt. Welche Buchung ist richtig?",
+      "options": [
+        "7330 Lkw-Betriebsaufwand 193,50 / 2700 Kassa 193,50",
+        "0640 Lkw 161,25 + 2500 Vorsteuer 32,25 / 2700 Kassa 193,50",
+        "0640 Lkw 193,50 / 2800 Bank 193,50",
+        "0640 Lkw 193,50 / 2700 Kassa 193,50"
+      ],
+      "correctAnswer": "0640 Lkw 193,50 / 2700 Kassa 193,50",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Aussage zum Vorsteuerabzug für betrieblich genutzte Fahrzeuge ist richtig?",
+      "options": [
+        "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich nein; beim Elektro-Pkw unter Voraussetzungen möglich.",
+        "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw ohne Voraussetzungen immer möglich.",
+        "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw unter Voraussetzungen möglich.",
+        "Beim gewöhnlichen Pkw grundsätzlich ja; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw unter Voraussetzungen möglich."
+      ],
+      "correctAnswer": "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw unter Voraussetzungen möglich.",
+      "points": 10,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Reparatur am berechtigten Elektro-Pkw über 336,00 brutto mit Kreditkarte ergibt 280,00 Aufwand und 56,00 Vorsteuer; vor der Bankabbuchung beträgt die Liquiditätswirkung 0,00.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "open-ended",
+      "text": "Vergleiche eine Servicerechnung über 1.200,00 inklusive 20 % USt, Zahlung später: gewöhnlicher Pkw ohne Vorsteuerabzug und berechtigter Elektro-Pkw mit vollem Vorsteuerabzug. Berechne und buche beide Fälle; nenne jeweils Erfolgs- und Liquiditätswirkung.",
+      "options": [],
+      "correctAnswer": "Ohne Abzug: 7320 Pkw- und Kombi-Betriebsaufwand 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Erfolg −1.200,00; Liquidität 0,00. Mit Abzug: netto 1.200,00 ÷ 1,20 = 1.000,00; Vorsteuer 200,00. 7320 Pkw- und Kombi-Betriebsaufwand 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Erfolg −1.000,00; Liquidität 0,00.",
+      "points": 20,
+      "topic": "firmen-pkw-lkw"
+    }
+  ]
+}

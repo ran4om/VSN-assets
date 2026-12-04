@@ -1,0 +1,19 @@
+imagegen: generate via gpt-image-2 (size 1536x1024), auth ~/.codex/config.toml (cproxy)
+OPENAI_API_KEY is set.
+Calling Image API (generation). This can take up to a couple of minutes.
+Generation completed in 56.5s.
+Wrote hero_belege.png
+{
+  "mode": "generate",
+  "model": "gpt-image-2",
+  "files": [
+    {
+      "path": "/home/kiarad/VSN-Material-Sessions/2IBK_UNCO_LZK_10-12-2026/MADE/assets/raw/hero_belege.png",
+      "bytes": 1491097,
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "mode": "RGB"
+    }
+  ]
+}

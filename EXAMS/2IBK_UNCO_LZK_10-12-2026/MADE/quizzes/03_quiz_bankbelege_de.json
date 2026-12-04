@@ -1,0 +1,120 @@
+{
+  "title": "Bankbelege – Themenquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Eine Lieferrechnung über 3.120,00 brutto wird mit 3 % Skonto per Bank bezahlt. Welche zusammengefasste Buchung gleicht die gesamte Schuld richtig aus?",
+      "options": [
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 3500 Umsatzsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2700 Kassa 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 93,60 + 2500 Vorsteuer 0,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Kunde bezahlt eine Forderung von 2.400,00 brutto mit 3 % Skonto per Bank. Welche zusammengefasste Buchung ist richtig?",
+      "options": [
+        "2700 Kassa 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 72,00 + 3500 Umsatzsteuer 0,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 2500 Vorsteuer 12,00 / 2000 Lieferforderungen 2.400,00"
+      ],
+      "correctAnswer": "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Bank bucht 428,40 für einen bereits über 3190 erfassten Ersatzteilkauf ab. Welche Buchung gehört zum Bankbeleg?",
+      "options": [
+        "3190 Verbindlichkeiten Debitkarten 428,40 / 2800 Bank 428,40",
+        "5510 Ersatzteileverbrauch 428,40 / 2800 Bank 428,40",
+        "2800 Bank 428,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "3190 Verbindlichkeiten Debitkarten 428,40 / 2700 Kassa 428,40"
+      ],
+      "correctAnswer": "3190 Verbindlichkeiten Debitkarten 428,40 / 2800 Bank 428,40",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der Bankabschluss enthält 12,32 Habenzinsen, 3,08 KESt auf Privat und Bankspesen von 64,62 plus 173,50. Wie verändern alle drei Buchungen zusammen Erfolg und Liquidität?",
+      "options": [
+        "Erfolg −228,88; Liquidität −228,88.",
+        "Erfolg −225,80; Liquidität −225,80.",
+        "Erfolg +12,32; Liquidität −228,88.",
+        "Erfolg −225,80; Liquidität −228,88."
+      ],
+      "correctAnswer": "Erfolg −225,80; Liquidität −228,88.",
+      "points": 20,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "500,00 werden vom Bankkonto abgehoben. Der Kassabeleg ist bereits mit 2700 / 2870 gebucht. Welche Buchung erfasst jetzt den Kontoauszug?",
+      "options": [
+        "2800 Bank 500,00 / 2870 Barverkehr mit Banken 500,00",
+        "2870 Barverkehr mit Banken 500,00 / 2700 Kassa 500,00",
+        "2870 Barverkehr mit Banken 500,00 / 2800 Bank 500,00",
+        "2700 Kassa 500,00 / 2800 Bank 500,00"
+      ],
+      "correctAnswer": "2870 Barverkehr mit Banken 500,00 / 2800 Bank 500,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Eine bereits gebuchte USt-Zahllast von 3.246,00 wird überwiesen. Welche Buchung ist richtig?",
+      "options": [
+        "2800 Bank 3.246,00 / 3520 USt-Zahllast 3.246,00",
+        "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+        "3500 Umsatzsteuer 3.246,00 / 2800 Bank 3.246,00",
+        "7780 Kammerumlage 3.246,00 / 2800 Bank 3.246,00"
+      ],
+      "correctAnswer": "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung erfasst die noch unbezahlte Kammerumlage des vierten Quartals von 420,00?",
+      "options": [
+        "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+        "3540 Verbindlichkeiten Finanzamt 420,00 / 7780 Kammerumlage 420,00",
+        "7780 Kammerumlage 420,00 / 2800 Bank 420,00",
+        "3520 USt-Zahllast 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00"
+      ],
+      "correctAnswer": "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "Beim Zahlungseingang einer Kundenrechnung über 4.800,00 mit 3 % Skonto sinkt der Erfolg um 144,00.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "Bei einer Einzahlung von 1.500,00 über 2870 gleichen sich Kassaausgang und Bankeingang nach beiden Belegen aus; die gesamte Liquidität bleibt unverändert.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "open-ended",
+      "text": "Berechne für eine Lieferrechnung von 2.592,00 brutto mit 3 % Skonto Bruttoskonto, Nettoskonto, Vorsteuerkorrektur und Bankzahlung. Schreibe die zusammengefasste Buchung und nenne Erfolgs- und Liquiditätswirkung.",
+      "options": [],
+      "correctAnswer": "Bruttoskonto: 2.592,00 × 3 % = 77,76. Netto: 77,76 ÷ 1,20 = 64,80. Vorsteuerkorrektur: 12,96. Bank: 2.514,24. Buchung: 3300 Lieferverbindlichkeiten 2.592,00 / 2800 Bank 2.514,24 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 64,80 + 2500 Vorsteuer 12,96. Erfolg +64,80; Liquidität −2.514,24.",
+      "points": 20,
+      "topic": "bankbelege"
+    }
+  ]
+}

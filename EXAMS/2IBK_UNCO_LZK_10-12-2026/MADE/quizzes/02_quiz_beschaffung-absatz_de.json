@@ -1,0 +1,120 @@
+{
+  "title": "Beschaffung und Absatz – Themenquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Kunststoffe kosten 32.000,00 netto abzüglich 6.400,00 Rabatt, zuzüglich 20 % USt. Welche Buchung erfasst die Eingangsrechnung der Marian Nowak KG?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 2800 Bank 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 32.000,00 + 2500 Vorsteuer 6.400,00 / 33442 Marian Nowak KG 38.400,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 3500 Umsatzsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Eigene Erzeugnisse werden an Victoria Mayr auf Ziel verkauft: 3.600,00 netto abzüglich 900,00 Rabatt, plus 20 % USt. Welche Buchung ist richtig?",
+      "options": [
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+        "20112 Victoria Mayr 4.320,00 / 4100 Fertigerzeugniserlöse 20 % 3.600,00 + 3500 Umsatzsteuer 720,00",
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 2500 Vorsteuer 540,00",
+        "2700 Kassa 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00"
+      ],
+      "correctAnswer": "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Härtungszusätze werden von Rudolf Eisinger e. U. um 1.200,00 netto plus 20 % USt auf Ziel gekauft. Welche Buchung ist richtig?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 1.200,00 + 2500 Vorsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00",
+        "5300 Hilfsstoffverbrauch 1.200,00 + 3500 Umsatzsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00",
+        "5300 Hilfsstoffverbrauch 1.200,00 + 2500 Vorsteuer 240,00 / 2800 Bank 1.440,00",
+        "5300 Hilfsstoffverbrauch 1.200,00 + 2500 Vorsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00"
+      ],
+      "correctAnswer": "5300 Hilfsstoffverbrauch 1.200,00 + 2500 Vorsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ersatzteile kosten 357,00 netto plus 71,40 abzugsfähige USt und werden mit Debitkarte bezahlt. Die Bank hat noch nicht abgebucht. Welche Buchung gehört zum Kartenbeleg?",
+      "options": [
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3180 Verbindlichkeiten Kreditkartenunternehmen 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 3500 Umsatzsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 2800 Bank 428,40"
+      ],
+      "correctAnswer": "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Bezugsfracht von Schenker & Co AG beträgt 235,20 inklusive 20 % USt und wird später bezahlt. Welche Buchung auf 5600 ist richtig?",
+      "options": [
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 2700 Kassa 235,20",
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+        "5600 Bezugskosten 235,20 + 2500 Vorsteuer 47,04 / 33115 Schenker & Co AG 282,24",
+        "5600 Bezugskosten 196,00 + 3500 Umsatzsteuer 39,20 / 33115 Schenker & Co AG 235,20"
+      ],
+      "correctAnswer": "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Paketbeleg über 15,91 brutto enthält 2,65 abzugsfähige USt und wird bar bezahlt. Welche Buchung ist richtig?",
+      "options": [
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 3500 Umsatzsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2800 Bank 15,91",
+        "7310 Paketgebühren 20 % 15,91 + 2500 Vorsteuer 3,18 / 2700 Kassa 19,09"
+      ],
+      "correctAnswer": "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Johann Krammer GmbH verrechnet 15,00 Verzugszinsen und 10,00 Mahnspesen, noch unbezahlt. Welche Buchung ist richtig?",
+      "options": [
+        "8320 Verzugszinsenaufwand 12,50 + 8321 Mahnspesen 8,33 + 2500 Vorsteuer 4,17 / 33077 Johann Krammer GmbH 25,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 2800 Bank 25,00",
+        "33077 Johann Krammer GmbH 25,00 / 8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00"
+      ],
+      "correctAnswer": "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "true-false",
+      "text": "Die Ausgangsrechnung für eigene Erzeugnisse über 3.240,00 brutto bei 20 % USt erhöht den Erfolg um 2.700,00 und verändert vor der Zahlung die Liquidität nicht.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "true-false",
+      "text": "Ein bar bezahlter Paketbeleg über 8,81 mit 0 % USt wird auf 7311 Paketgebühren 0 % gebucht; Erfolg und Liquidität sinken jeweils um 8,81.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "open-ended",
+      "text": "Eine Möbelrechnung beträgt 17.820,00 inklusive 20 % USt. Waren um 5.300,00 netto werden retourniert. Dazu kommen 235,20 Bezugsfracht inklusive 20 % USt. Berechne den Netto-Anschaffungswert der verbleibenden Waren und zeige den Rechenweg.",
+      "options": [],
+      "correctAnswer": "17.820,00 ÷ 1,20 = 14.850,00 netto. Nach Retoure: 14.850,00 − 5.300,00 = 9.550,00. Nettofracht: 235,20 ÷ 1,20 = 196,00. Anschaffungswert: 9.550,00 + 196,00 = 9.746,00.",
+      "points": 20,
+      "topic": "beschaffung-absatz"
+    }
+  ]
+}

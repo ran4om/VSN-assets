@@ -1,0 +1,120 @@
+{
+  "title": "Documents, profit and liquidity – Topic Quiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Which entry records an invoice for production materials: net 1.000,00, 20 % deductible VAT, payment later?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 3500 Umsatzsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 2800 Bank 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "By how much does an invoice for production materials for 1.000,00 net plus 200,00 deductible VAT change profit and liquidity before payment?",
+      "options": [
+        "Profit −1.200,00; liquidity 0,00.",
+        "Profit −1.000,00; liquidity −1.200,00.",
+        "Profit 0,00; liquidity −1.200,00.",
+        "Profit −1.000,00; liquidity 0,00."
+      ],
+      "correctAnswer": "Profit −1.000,00; liquidity 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry settles the previously recorded supplier liability of 1.200,00 by bank transfer without a discount?",
+      "options": [
+        "2800 Bank 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2700 Kassa 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.200,00 / 2800 Bank 1.200,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry records a cash sale of own products for 500,00 net plus 100,00 VAT?",
+      "options": [
+        "4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00 / 2700 Kassa 600,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 2500 Vorsteuer 100,00",
+        "2800 Bank 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00"
+      ],
+      "correctAnswer": "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "By how much does a cash sale of own products for 600,00 gross at 20 % VAT change profit and liquidity?",
+      "options": [
+        "Profit +500,00; liquidity +600,00.",
+        "Profit +600,00; liquidity +600,00.",
+        "Profit +500,00; liquidity 0,00.",
+        "Profit +600,00; liquidity +500,00."
+      ],
+      "correctAnswer": "Profit +500,00; liquidity +600,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A fixed asset is bought on credit. What is the immediate effect of the purchase entry before any depreciation is recorded?",
+      "options": [
+        "Profit negativ; liquidity 0,00.",
+        "Profit 0,00; liquidity negativ.",
+        "Profit negativ; liquidity negativ.",
+        "Profit 0,00; liquidity 0,00."
+      ],
+      "correctAnswer": "Profit 0,00; liquidity 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which document codes correctly identify an incoming invoice, a bank document and a cash document?",
+      "options": [
+        "Incoming invoice: ER; bank document: K; cash document: B.",
+        "Incoming invoice: EB; bank document: U; cash document: S.",
+        "Incoming invoice: ER; bank document: B; cash document: K.",
+        "Incoming invoice: AR; bank document: B; cash document: K."
+      ],
+      "correctAnswer": "Incoming invoice: ER; bank document: B; cash document: K.",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "true-false",
+      "text": "In a booking entry, total debit amounts and total credit amounts must be equal.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "true-false",
+      "text": "Paying an already recorded supplier liability without a discount reduces profit a second time.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "open-ended",
+      "text": "An invoice for production materials for 1.000,00 net plus 200,00 deductible VAT is first recorded on credit and later paid by bank without a discount. Write both entries and state the profit and liquidity effects of each.",
+      "options": [],
+      "correctAnswer": "Invoice: 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Profit −1.000,00; liquidity 0,00. Payment: 3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00. Profit 0,00; liquidity −1.200,00. The expense is recorded only once.",
+      "points": 20,
+      "topic": "belege-erfolg-liquiditaet"
+    }
+  ]
+}

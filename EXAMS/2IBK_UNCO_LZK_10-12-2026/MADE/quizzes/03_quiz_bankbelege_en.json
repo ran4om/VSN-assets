@@ -1,0 +1,120 @@
+{
+  "title": "Bank statements – Topic Quiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "A supplier invoice for 3.120,00 gross is paid by bank with a 3 % cash discount. Which compound entry correctly clears the entire liability?",
+      "options": [
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 3500 Umsatzsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2700 Kassa 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 93,60 + 2500 Vorsteuer 0,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A customer pays a receivable of 2.400,00 gross by bank with a 3 % cash discount. Which compound entry is correct?",
+      "options": [
+        "2700 Kassa 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 72,00 + 3500 Umsatzsteuer 0,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 2500 Vorsteuer 12,00 / 2000 Lieferforderungen 2.400,00"
+      ],
+      "correctAnswer": "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The bank debits 428,40 for a spare-parts purchase already recorded through account 3190. Which entry records the bank document?",
+      "options": [
+        "3190 Verbindlichkeiten Debitkarten 428,40 / 2800 Bank 428,40",
+        "5510 Ersatzteileverbrauch 428,40 / 2800 Bank 428,40",
+        "2800 Bank 428,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "3190 Verbindlichkeiten Debitkarten 428,40 / 2700 Kassa 428,40"
+      ],
+      "correctAnswer": "3190 Verbindlichkeiten Debitkarten 428,40 / 2800 Bank 428,40",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The bank statement contains 12,32 credit interest, 3,08 withholding tax posted to the private account, and bank charges of 64,62 plus 173,50. What is the combined effect on profit and liquidity?",
+      "options": [
+        "Profit −228,88; liquidity −228,88.",
+        "Profit −225,80; liquidity −225,80.",
+        "Profit +12,32; liquidity −228,88.",
+        "Profit −225,80; liquidity −228,88."
+      ],
+      "correctAnswer": "Profit −225,80; liquidity −228,88.",
+      "points": 20,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "500,00 is withdrawn from the bank. The cash document has already been posted as 2700 / 2870. Which entry now records the bank statement?",
+      "options": [
+        "2800 Bank 500,00 / 2870 Barverkehr mit Banken 500,00",
+        "2870 Barverkehr mit Banken 500,00 / 2700 Kassa 500,00",
+        "2870 Barverkehr mit Banken 500,00 / 2800 Bank 500,00",
+        "2700 Kassa 500,00 / 2800 Bank 500,00"
+      ],
+      "correctAnswer": "2870 Barverkehr mit Banken 500,00 / 2800 Bank 500,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Previously recorded VAT payable of 3.246,00 is paid by bank transfer. Which entry is correct?",
+      "options": [
+        "2800 Bank 3.246,00 / 3520 USt-Zahllast 3.246,00",
+        "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+        "3500 Umsatzsteuer 3.246,00 / 2800 Bank 3.246,00",
+        "7780 Kammerumlage 3.246,00 / 2800 Bank 3.246,00"
+      ],
+      "correctAnswer": "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry records the unpaid fourth-quarter chamber levy of 420,00?",
+      "options": [
+        "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+        "3540 Verbindlichkeiten Finanzamt 420,00 / 7780 Kammerumlage 420,00",
+        "7780 Kammerumlage 420,00 / 2800 Bank 420,00",
+        "3520 USt-Zahllast 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00"
+      ],
+      "correctAnswer": "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "When a customer pays a 4.800,00 invoice with a 3 % cash discount, profit falls by 144,00.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "For a deposit of 1.500,00 through account 2870, the cash decrease and bank increase offset after both documents are posted; total liquidity is unchanged.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "open-ended",
+      "text": "For a supplier invoice of 2.592,00 gross with a 3 % cash discount, calculate gross discount, net discount, input VAT correction and bank payment. Write the compound entry and state the profit and liquidity effects.",
+      "options": [],
+      "correctAnswer": "Gross discount: 2.592,00 × 3 % = 77,76. Net: 77,76 ÷ 1,20 = 64,80. Input VAT correction: 12,96. Bank payment: 2.514,24. Entry: 3300 Lieferverbindlichkeiten 2.592,00 / 2800 Bank 2.514,24 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 64,80 + 2500 Vorsteuer 12,96. Profit +64,80; liquidity −2.514,24.",
+      "points": 20,
+      "topic": "bankbelege"
+    }
+  ]
+}

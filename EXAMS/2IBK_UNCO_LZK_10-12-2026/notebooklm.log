@@ -1,0 +1,25 @@
+FAILED to start audio:de
+FAILED to start audio:en
+FAILED to start deck:de
+FAILED to start deck:en
+{
+  "notebookId": "4ecbac48-7c20-4617-a6fe-09e14ca323fd",
+  "artifacts": {
+    "audio:de": {
+      "status": "failed",
+      "error": "13:03:53 ERROR [notebooklm._rpc_executor] [req=d823f423] RPC CREATE_ARTIFACT failed after 1.657s: RateLimitError rpc_code=USER_DISPLAYABLE_ERROR\n"
+    },
+    "audio:en": {
+      "status": "failed",
+      "error": "13:04:02 ERROR [notebooklm._rpc_executor] [req=57f00ddf] RPC CREATE_ARTIFACT failed after 1.315s: RateLimitError rpc_code=USER_DISPLAYABLE_ERROR\n"
+    },
+    "deck:de": {
+      "status": "failed",
+      "error": "13:04:12 ERROR [notebooklm._rpc_executor] [req=4dac4c6e] RPC CREATE_ARTIFACT failed after 1.174s: RateLimitError rpc_code=USER_DISPLAYABLE_ERROR\n"
+    },
+    "deck:en": {
+      "status": "failed",
+      "error": "13:04:21 ERROR [notebooklm._rpc_executor] [req=4a4d1bf6] RPC CREATE_ARTIFACT failed after 1.311s: RateLimitError rpc_code=USER_DISPLAYABLE_ERROR\n"
+    }
+  }
+}

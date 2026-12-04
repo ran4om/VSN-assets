@@ -1,0 +1,120 @@
+{
+  "title": "Firmen-Pkw und Firmen-Lkw – Themenquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Ein vorsteuerabzugsberechtigter Lkw wird bei Autohaus Knoll KG um 23.550,00 zuzüglich 20 % USt auf Ziel gekauft. Welche Buchung ist richtig?",
+      "options": [
+        "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "7330 Lkw-Betriebsaufwand 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "0640 Lkw 23.550,00 + 3500 Umsatzsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 2800 Bank 28.260,00"
+      ],
+      "correctAnswer": "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der gewöhnliche Kombi kostet 22.512,00 inklusive USt und NoVA, ohne Vorsteuerabzug, Zahlung später. Welche Buchung ist richtig?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+        "0630 Pkw und Kombis 18.760,00 + 2500 Vorsteuer 3.752,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+        "0630 Pkw und Kombis 22.512,00 / 2800 Bank 22.512,00",
+        "0630 Pkw und Kombis 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00"
+      ],
+      "correctAnswer": "0630 Pkw und Kombis 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Lkw-Tankbeleg über 50,53 inklusive 20 % abzugsfähiger USt wird bar bezahlt. Welche auf Cent gerundete Buchung ist richtig?",
+      "options": [
+        "7330 Lkw-Betriebsaufwand 42,11 + 3500 Umsatzsteuer 8,42 / 2700 Kassa 50,53",
+        "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2800 Bank 50,53",
+        "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2700 Kassa 50,53",
+        "7330 Lkw-Betriebsaufwand 40,42 + 2500 Vorsteuer 10,11 / 2700 Kassa 50,53"
+      ],
+      "correctAnswer": "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2700 Kassa 50,53",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein gewöhnlicher Pkw ohne Vorsteuerabzug wird für 44,70 bar betankt. Welche Buchung ist richtig?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2800 Bank 44,70",
+        "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2700 Kassa 44,70",
+        "7320 Pkw- und Kombi-Betriebsaufwand 37,25 + 2500 Vorsteuer 7,45 / 2700 Kassa 44,70",
+        "0630 Pkw und Kombis 44,70 / 2700 Kassa 44,70"
+      ],
+      "correctAnswer": "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2700 Kassa 44,70",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Service eines berechtigten Elektro-Pkw: 231,00 netto plus 46,20 USt, mit Debitkarte bezahlt; Bankabbuchung später. Welche Buchung ist richtig?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 231,00 + 2500 Vorsteuer 46,20 / 3190 Verbindlichkeiten Debitkarten 277,20",
+        "7320 Pkw- und Kombi-Betriebsaufwand 231,00 + 2500 Vorsteuer 46,20 / 3180 Verbindlichkeiten Kreditkartenunternehmen 277,20",
+        "7320 Pkw- und Kombi-Betriebsaufwand 231,00 + 2500 Vorsteuer 46,20 / 2800 Bank 277,20",
+        "0630 Pkw und Kombis 231,00 + 2500 Vorsteuer 46,20 / 3190 Verbindlichkeiten Debitkarten 277,20"
+      ],
+      "correctAnswer": "7320 Pkw- und Kombi-Betriebsaufwand 231,00 + 2500 Vorsteuer 46,20 / 3190 Verbindlichkeiten Debitkarten 277,20",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Die Lkw-Anmeldegebühr von 193,50 enthält keine USt und wird bar bezahlt. Welche Buchung ist richtig?",
+      "options": [
+        "7330 Lkw-Betriebsaufwand 193,50 / 2700 Kassa 193,50",
+        "0640 Lkw 161,25 + 2500 Vorsteuer 32,25 / 2700 Kassa 193,50",
+        "0640 Lkw 193,50 / 2800 Bank 193,50",
+        "0640 Lkw 193,50 / 2700 Kassa 193,50"
+      ],
+      "correctAnswer": "0640 Lkw 193,50 / 2700 Kassa 193,50",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Aussage zum Vorsteuerabzug für betrieblich genutzte Fahrzeuge ist richtig?",
+      "options": [
+        "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich nein; beim Elektro-Pkw unter Voraussetzungen möglich.",
+        "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw ohne Voraussetzungen immer möglich.",
+        "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw unter Voraussetzungen möglich.",
+        "Beim gewöhnlichen Pkw grundsätzlich ja; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw unter Voraussetzungen möglich."
+      ],
+      "correctAnswer": "Beim gewöhnlichen Pkw grundsätzlich nein; beim berechtigten Lkw grundsätzlich ja; beim Elektro-Pkw unter Voraussetzungen möglich.",
+      "points": 10,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "true-false",
+      "text": "Die Anschaffung des gewöhnlichen Kombis für 22.512,00 auf Ziel vermindert den Erfolg sofort um 22.512,00.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "true-false",
+      "text": "Eine Reparatur am berechtigten Elektro-Pkw über 336,00 brutto mit Kreditkarte ergibt 280,00 Aufwand und 56,00 Vorsteuer; vor der Bankabbuchung beträgt die Liquiditätswirkung 0,00.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "open-ended",
+      "text": "Vergleiche eine Servicerechnung über 1.200,00 inklusive 20 % USt, Zahlung später: gewöhnlicher Pkw ohne Vorsteuerabzug und berechtigter Elektro-Pkw mit vollem Vorsteuerabzug. Berechne und buche beide Fälle; nenne jeweils Erfolgs- und Liquiditätswirkung.",
+      "options": [],
+      "correctAnswer": "Ohne Abzug: 7320 Pkw- und Kombi-Betriebsaufwand 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Erfolg −1.200,00; Liquidität 0,00. Mit Abzug: netto 1.200,00 ÷ 1,20 = 1.000,00; Vorsteuer 200,00. 7320 Pkw- und Kombi-Betriebsaufwand 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Erfolg −1.000,00; Liquidität 0,00.",
+      "points": 20,
+      "topic": "firmen-pkw-lkw"
+    }
+  ]
+}

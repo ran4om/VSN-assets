@@ -1,0 +1,26 @@
+{
+  "vault": "/home/kiarad/.cache/vsn/school-vault",
+  "examNotes": [],
+  "linkedNotes": [],
+  "lessons": [],
+  "books": [
+    {
+      "file": "02 Subjects/UNCO/Unternehmensrechnung-HAK-II-H-cropped.pdf",
+      "lfsBytes": null
+    }
+  ],
+  "subjectIndex": [
+    "02 Subjects/UNCO/Inhaltsverzeichnis.md",
+    "02 Subjects/UNCO/UNCO.md"
+  ],
+  "pageRefs": [],
+  "existingVsnAssetsRaw": [],
+  "window": {
+    "since": "2026-10-01",
+    "until": "2026-12-10"
+  },
+  "missing": [
+    "no exam note for this date/subject in 04 Exams — ask the user for the Stoff (topics/pages)",
+    "no lesson notes in the window"
+  ]
+}

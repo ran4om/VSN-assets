@@ -1,0 +1,120 @@
+{
+  "title": "Belege, Erfolg und Liquidität – Themenquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung erfasst eine Eingangsrechnung über Rohstoffe: netto 1.000,00, 20 % abzugsfähige USt, Zahlung später?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 3500 Umsatzsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 2800 Bank 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Um wie viel verändert die Rohstoff-Eingangsrechnung über 1.000,00 netto plus 200,00 abzugsfähige USt Erfolg und Liquidität vor der Zahlung?",
+      "options": [
+        "Erfolg −1.200,00; Liquidität 0,00.",
+        "Erfolg −1.000,00; Liquidität −1.200,00.",
+        "Erfolg 0,00; Liquidität −1.200,00.",
+        "Erfolg −1.000,00; Liquidität 0,00."
+      ],
+      "correctAnswer": "Erfolg −1.000,00; Liquidität 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung gleicht die bereits erfasste Lieferverbindlichkeit von 1.200,00 ohne Skonto durch Banküberweisung aus?",
+      "options": [
+        "2800 Bank 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2700 Kassa 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.200,00 / 2800 Bank 1.200,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung erfasst den Barverkauf eigener Erzeugnisse um 500,00 netto plus 100,00 USt?",
+      "options": [
+        "4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00 / 2700 Kassa 600,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 2500 Vorsteuer 100,00",
+        "2800 Bank 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00"
+      ],
+      "correctAnswer": "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Um wie viel verändert der Barverkauf eigener Erzeugnisse um 600,00 brutto bei 20 % USt Erfolg und Liquidität?",
+      "options": [
+        "Erfolg +500,00; Liquidität +600,00.",
+        "Erfolg +600,00; Liquidität +600,00.",
+        "Erfolg +500,00; Liquidität 0,00.",
+        "Erfolg +600,00; Liquidität +500,00."
+      ],
+      "correctAnswer": "Erfolg +500,00; Liquidität +600,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Ein Anlagegut wird auf Ziel gekauft. Welche unmittelbare Wirkung hat die Kaufbuchung, wenn Abschreibungen noch nicht gebucht werden?",
+      "options": [
+        "Erfolg negativ; Liquidität 0,00.",
+        "Erfolg 0,00; Liquidität negativ.",
+        "Erfolg negativ; Liquidität negativ.",
+        "Erfolg 0,00; Liquidität 0,00."
+      ],
+      "correctAnswer": "Erfolg 0,00; Liquidität 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Belegzuordnung ist für eine Eingangsrechnung, einen Bankbeleg und einen Kassabeleg richtig?",
+      "options": [
+        "Eingangsrechnung: ER; Bankbeleg: K; Kassabeleg: B.",
+        "Eingangsrechnung: EB; Bankbeleg: U; Kassabeleg: S.",
+        "Eingangsrechnung: ER; Bankbeleg: B; Kassabeleg: K.",
+        "Eingangsrechnung: AR; Bankbeleg: B; Kassabeleg: K."
+      ],
+      "correctAnswer": "Eingangsrechnung: ER; Bankbeleg: B; Kassabeleg: K.",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "true-false",
+      "text": "Bei einem Buchungssatz müssen die Summe der Sollbeträge und die Summe der Habenbeträge gleich sein.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "true-false",
+      "text": "Die Zahlung einer bereits erfassten Lieferverbindlichkeit ohne Skonto vermindert den Gewinn ein zweites Mal.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "open-ended",
+      "text": "Eine Rohstoffrechnung über 1.000,00 netto plus 200,00 abzugsfähige USt wird zuerst auf Ziel gebucht und später ohne Skonto per Bank bezahlt. Schreibe beide Buchungssätze und nenne jeweils die Erfolgs- und Liquiditätswirkung.",
+      "options": [],
+      "correctAnswer": "Rechnung: 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Erfolg −1.000,00; Liquidität 0,00. Zahlung: 3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00. Erfolg 0,00; Liquidität −1.200,00. Der Aufwand wird nur einmal erfasst.",
+      "points": 20,
+      "topic": "belege-erfolg-liquiditaet"
+    }
+  ]
+}

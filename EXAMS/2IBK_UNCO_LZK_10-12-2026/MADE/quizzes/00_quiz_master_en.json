@@ -1,0 +1,465 @@
+{
+  "title": "Accounting LZK 10.12.2026 – Full Quiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Which entry records an invoice for production materials: net 1.000,00, 20 % deductible VAT, payment later?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 3500 Umsatzsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 2800 Bank 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "By how much does an invoice for production materials for 1.000,00 net plus 200,00 deductible VAT change profit and liquidity before payment?",
+      "options": [
+        "Profit −1.200,00; liquidity 0,00.",
+        "Profit −1.000,00; liquidity −1.200,00.",
+        "Profit 0,00; liquidity −1.200,00.",
+        "Profit −1.000,00; liquidity 0,00."
+      ],
+      "correctAnswer": "Profit −1.000,00; liquidity 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry settles the previously recorded supplier liability of 1.200,00 by bank transfer without a discount?",
+      "options": [
+        "2800 Bank 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2700 Kassa 1.200,00",
+        "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+        "5100 Rohstoffverbrauch (-einsatz) 1.200,00 / 2800 Bank 1.200,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry records a cash sale of own products for 500,00 net plus 100,00 VAT?",
+      "options": [
+        "4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00 / 2700 Kassa 600,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+        "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 2500 Vorsteuer 100,00",
+        "2800 Bank 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00"
+      ],
+      "correctAnswer": "2700 Kassa 600,00 / 4100 Fertigerzeugniserlöse 20 % 500,00 + 3500 Umsatzsteuer 100,00",
+      "points": 15,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "By how much does a cash sale of own products for 600,00 gross at 20 % VAT change profit and liquidity?",
+      "options": [
+        "Profit +500,00; liquidity +600,00.",
+        "Profit +600,00; liquidity +600,00.",
+        "Profit +500,00; liquidity 0,00.",
+        "Profit +600,00; liquidity +500,00."
+      ],
+      "correctAnswer": "Profit +500,00; liquidity +600,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A fixed asset is bought on credit. What is the immediate effect of the purchase entry before any depreciation is recorded?",
+      "options": [
+        "Profit negativ; liquidity 0,00.",
+        "Profit 0,00; liquidity negativ.",
+        "Profit negativ; liquidity negativ.",
+        "Profit 0,00; liquidity 0,00."
+      ],
+      "correctAnswer": "Profit 0,00; liquidity 0,00.",
+      "points": 10,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "true-false",
+      "text": "Paying an already recorded supplier liability without a discount reduces profit a second time.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "open-ended",
+      "text": "An invoice for production materials for 1.000,00 net plus 200,00 deductible VAT is first recorded on credit and later paid by bank without a discount. Write both entries and state the profit and liquidity effects of each.",
+      "options": [],
+      "correctAnswer": "Invoice: 5100 Rohstoffverbrauch (-einsatz) 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Profit −1.000,00; liquidity 0,00. Payment: 3300 Lieferverbindlichkeiten 1.200,00 / 2800 Bank 1.200,00. Profit 0,00; liquidity −1.200,00. The expense is recorded only once.",
+      "points": 20,
+      "topic": "belege-erfolg-liquiditaet"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Plastics cost 32.000,00 net less a 6.400,00 discount, plus 20 % VAT. Which entry records the invoice from Marian Nowak KG?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 2800 Bank 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 32.000,00 + 2500 Vorsteuer 6.400,00 / 33442 Marian Nowak KG 38.400,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 3500 Umsatzsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Own products are sold on credit to Victoria Mayr: 3.600,00 net less a 900,00 discount, plus 20 % VAT. Which entry is correct?",
+      "options": [
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+        "20112 Victoria Mayr 4.320,00 / 4100 Fertigerzeugniserlöse 20 % 3.600,00 + 3500 Umsatzsteuer 720,00",
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 2500 Vorsteuer 540,00",
+        "2700 Kassa 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00"
+      ],
+      "correctAnswer": "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Spare parts cost 357,00 net plus 71,40 deductible VAT and are paid by debit card. The bank debit has not occurred yet. Which entry records the card receipt?",
+      "options": [
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3180 Verbindlichkeiten Kreditkartenunternehmen 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 3500 Umsatzsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 2800 Bank 428,40"
+      ],
+      "correctAnswer": "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Incoming freight from Schenker & Co AG is 235,20 including 20 % VAT and will be paid later. Which entry using account 5600 is correct?",
+      "options": [
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 2700 Kassa 235,20",
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+        "5600 Bezugskosten 235,20 + 2500 Vorsteuer 47,04 / 33115 Schenker & Co AG 282,24",
+        "5600 Bezugskosten 196,00 + 3500 Umsatzsteuer 39,20 / 33115 Schenker & Co AG 235,20"
+      ],
+      "correctAnswer": "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A parcel receipt for 15,91 gross includes 2,65 deductible VAT and is paid in cash. Which entry is correct?",
+      "options": [
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 3500 Umsatzsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2800 Bank 15,91",
+        "7310 Paketgebühren 20 % 15,91 + 2500 Vorsteuer 3,18 / 2700 Kassa 19,09"
+      ],
+      "correctAnswer": "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Johann Krammer GmbH charges 15,00 default interest and 10,00 reminder charges, still unpaid. Which entry is correct?",
+      "options": [
+        "8320 Verzugszinsenaufwand 12,50 + 8321 Mahnspesen 8,33 + 2500 Vorsteuer 4,17 / 33077 Johann Krammer GmbH 25,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 2800 Bank 25,00",
+        "33077 Johann Krammer GmbH 25,00 / 8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00"
+      ],
+      "correctAnswer": "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "true-false",
+      "text": "The credit sale of own products for 3.240,00 gross at 20 % VAT raises profit by 2.700,00 and leaves liquidity unchanged until payment.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "open-ended",
+      "text": "A furniture invoice totals 17.820,00 including 20 % VAT. Goods worth 5.300,00 net are returned. Incoming freight adds 235,20 including 20 % VAT. Calculate the net acquisition cost of the remaining goods and show your steps.",
+      "options": [],
+      "correctAnswer": "17.820,00 ÷ 1,20 = 14.850,00 net. After return: 14.850,00 − 5.300,00 = 9.550,00. Net freight: 235,20 ÷ 1,20 = 196,00. Acquisition cost: 9.550,00 + 196,00 = 9.746,00.",
+      "points": 20,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A supplier invoice for 3.120,00 gross is paid by bank with a 3 % cash discount. Which compound entry correctly clears the entire liability?",
+      "options": [
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 3500 Umsatzsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2700 Kassa 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+        "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 93,60 + 2500 Vorsteuer 0,00"
+      ],
+      "correctAnswer": "3300 Lieferverbindlichkeiten 3.120,00 / 2800 Bank 3.026,40 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 78,00 + 2500 Vorsteuer 15,60",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A customer pays a receivable of 2.400,00 gross by bank with a 3 % cash discount. Which compound entry is correct?",
+      "options": [
+        "2700 Kassa 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 72,00 + 3500 Umsatzsteuer 0,00 / 2000 Lieferforderungen 2.400,00",
+        "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 2500 Vorsteuer 12,00 / 2000 Lieferforderungen 2.400,00"
+      ],
+      "correctAnswer": "2800 Bank 2.328,00 + 4410 Kundenskonti 20 % 60,00 + 3500 Umsatzsteuer 12,00 / 2000 Lieferforderungen 2.400,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The bank statement contains 12,32 credit interest, 3,08 withholding tax posted to the private account, and bank charges of 64,62 plus 173,50. What is the combined effect on profit and liquidity?",
+      "options": [
+        "Profit −228,88; liquidity −228,88.",
+        "Profit −225,80; liquidity −225,80.",
+        "Profit +12,32; liquidity −228,88.",
+        "Profit −225,80; liquidity −228,88."
+      ],
+      "correctAnswer": "Profit −225,80; liquidity −228,88.",
+      "points": 20,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Previously recorded VAT payable of 3.246,00 is paid by bank transfer. Which entry is correct?",
+      "options": [
+        "2800 Bank 3.246,00 / 3520 USt-Zahllast 3.246,00",
+        "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+        "3500 Umsatzsteuer 3.246,00 / 2800 Bank 3.246,00",
+        "7780 Kammerumlage 3.246,00 / 2800 Bank 3.246,00"
+      ],
+      "correctAnswer": "3520 USt-Zahllast 3.246,00 / 2800 Bank 3.246,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry records the unpaid fourth-quarter chamber levy of 420,00?",
+      "options": [
+        "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+        "3540 Verbindlichkeiten Finanzamt 420,00 / 7780 Kammerumlage 420,00",
+        "7780 Kammerumlage 420,00 / 2800 Bank 420,00",
+        "3520 USt-Zahllast 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00"
+      ],
+      "correctAnswer": "7780 Kammerumlage 420,00 / 3540 Verbindlichkeiten Finanzamt 420,00",
+      "points": 15,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "When a customer pays a 4.800,00 invoice with a 3 % cash discount, profit falls by 144,00.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "true-false",
+      "text": "For a deposit of 1.500,00 through account 2870, the cash decrease and bank increase offset after both documents are posted; total liquidity is unchanged.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "open-ended",
+      "text": "For a supplier invoice of 2.592,00 gross with a 3 % cash discount, calculate gross discount, net discount, input VAT correction and bank payment. Write the compound entry and state the profit and liquidity effects.",
+      "options": [],
+      "correctAnswer": "Gross discount: 2.592,00 × 3 % = 77,76. Net: 77,76 ÷ 1,20 = 64,80. Input VAT correction: 12,96. Bank payment: 2.514,24. Entry: 3300 Lieferverbindlichkeiten 2.592,00 / 2800 Bank 2.514,24 + 5880 Lieferantenskonti auf Wareneinkauf (Materialaufwand) 20 % 64,80 + 2500 Vorsteuer 12,96. Profit +64,80; liquidity −2.514,24.",
+      "points": 20,
+      "topic": "bankbelege"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Production materials: opening stock 90.000,00, closing stock 62.000,00. Which entry records the stock change?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 62.000,00 / 1100 Rohstoffvorrat 62.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 2800 Bank 28.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+        "1100 Rohstoffvorrat 28.000,00 / 5100 Rohstoffverbrauch (-einsatz) 28.000,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Stock of goods for resale rises from 8.000,00 to 9.500,00. Which entry is correct?",
+      "options": [
+        "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+        "5000 Handelswareneinsatz 20 % 1.500,00 / 1600 Handelswarenvorrat 1.500,00",
+        "1600 Handelswarenvorrat 9.500,00 / 5000 Handelswareneinsatz 20 % 9.500,00",
+        "1600 Handelswarenvorrat 1.500,00 / 3500 Umsatzsteuer 1.500,00"
+      ],
+      "correctAnswer": "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Finished products in stock rise from 4.000,00 to 5.000,00. Which entry records this increase without a sale?",
+      "options": [
+        "4500 Bestandsveränderungen 1.000,00 / 1500 Fertige Erzeugnisse 1.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4100 Fertigerzeugniserlöse 20 % 1.000,00",
+        "1500 Fertige Erzeugnisse 5.000,00 / 4500 Bestandsveränderungen 5.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00"
+      ],
+      "correctAnswer": "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry opens the packaging inventory account with 1.670,00?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9850 Schlussbilanzkonto (SBK) 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9800 Eröffnungsbilanzkonto (EBK) 1.670,00 / 1340 Vorrat Verpackungsmaterial 1.670,00"
+      ],
+      "correctAnswer": "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which entry closes packaging inventory with a closing balance of 2.210,00?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "1340 Vorrat Verpackungsmaterial 2.210,00 / 9850 Schlussbilanzkonto (SBK) 2.210,00",
+        "9890 Gewinn- und Verlustkonto (GuV) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00"
+      ],
+      "correctAnswer": "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Unfinished products fall from 3.000,00 to 2.500,00. Debit account 4500 and credit account 1400 by 500,00. Profit falls by 500,00 and liquidity is unchanged.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Equal debit and credit totals in a trial balance prove that every account has been selected correctly.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "open-ended",
+      "text": "Packaging: opening stock 1.670,00, net purchases 4.200,00 and 1.360,00, closing stock 2.210,00. Calculate consumption, post the stock adjustment and expense-account closing, and explain the additional profit and liquidity effects of closing.",
+      "options": [],
+      "correctAnswer": "Consumption = 1.670,00 + 4.200,00 + 1.360,00 − 2.210,00 = 5.020,00. Stock increase 540,00: 1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00; profit +540,00, liquidity 0,00. Close expense: 9890 Gewinn- und Verlustkonto (GuV) 5.020,00 / 5340 Verpackungsmaterialverbrauch 5.020,00. Closing has no additional profit effect and liquidity is 0,00; it transfers the existing balance.",
+      "points": 20,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "An eligible truck is bought on credit from Autohaus Knoll KG for 23.550,00 plus 20 % VAT. Which entry is correct?",
+      "options": [
+        "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "7330 Lkw-Betriebsaufwand 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "0640 Lkw 23.550,00 + 3500 Umsatzsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+        "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 2800 Bank 28.260,00"
+      ],
+      "correctAnswer": "0640 Lkw 23.550,00 + 2500 Vorsteuer 4.710,00 / 33995 Autohaus Knoll KG 28.260,00",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "An ordinary estate car costs 22.512,00 including VAT and NoVA, with no input VAT deduction and payment later. Which entry is correct?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+        "0630 Pkw und Kombis 18.760,00 + 2500 Vorsteuer 3.752,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+        "0630 Pkw und Kombis 22.512,00 / 2800 Bank 22.512,00",
+        "0630 Pkw und Kombis 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00"
+      ],
+      "correctAnswer": "0630 Pkw und Kombis 22.512,00 / 33998 Opel-Huber-Gesellschaft mbH 22.512,00",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A truck fuel receipt for 50,53 including 20 % deductible VAT is paid in cash. Which entry, rounded to cents, is correct?",
+      "options": [
+        "7330 Lkw-Betriebsaufwand 42,11 + 3500 Umsatzsteuer 8,42 / 2700 Kassa 50,53",
+        "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2800 Bank 50,53",
+        "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2700 Kassa 50,53",
+        "7330 Lkw-Betriebsaufwand 40,42 + 2500 Vorsteuer 10,11 / 2700 Kassa 50,53"
+      ],
+      "correctAnswer": "7330 Lkw-Betriebsaufwand 42,11 + 2500 Vorsteuer 8,42 / 2700 Kassa 50,53",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "An ordinary car with no input VAT deduction is refuelled for 44,70 cash. Which entry is correct?",
+      "options": [
+        "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2800 Bank 44,70",
+        "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2700 Kassa 44,70",
+        "7320 Pkw- und Kombi-Betriebsaufwand 37,25 + 2500 Vorsteuer 7,45 / 2700 Kassa 44,70",
+        "0630 Pkw und Kombis 44,70 / 2700 Kassa 44,70"
+      ],
+      "correctAnswer": "7320 Pkw- und Kombi-Betriebsaufwand 44,70 / 2700 Kassa 44,70",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The truck registration fee of 193,50 has no VAT and is paid in cash. Which entry is correct?",
+      "options": [
+        "7330 Lkw-Betriebsaufwand 193,50 / 2700 Kassa 193,50",
+        "0640 Lkw 161,25 + 2500 Vorsteuer 32,25 / 2700 Kassa 193,50",
+        "0640 Lkw 193,50 / 2800 Bank 193,50",
+        "0640 Lkw 193,50 / 2700 Kassa 193,50"
+      ],
+      "correctAnswer": "0640 Lkw 193,50 / 2700 Kassa 193,50",
+      "points": 15,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which statement about input VAT deduction for business vehicles is correct?",
+      "options": [
+        "Generally unavailable for an ordinary car; generally unavailable for a qualifying truck; possible for an electric car under the applicable conditions.",
+        "Generally unavailable for an ordinary car; generally available for a qualifying truck; always available for an electric car without any conditions.",
+        "Generally unavailable for an ordinary car; generally available for a qualifying truck; possible for an electric car under the applicable conditions.",
+        "Generally available for an ordinary car; generally available for a qualifying truck; possible for an electric car under the applicable conditions."
+      ],
+      "correctAnswer": "Generally unavailable for an ordinary car; generally available for a qualifying truck; possible for an electric car under the applicable conditions.",
+      "points": 10,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "true-false",
+      "text": "A repair to an eligible electric car for 336,00 gross paid by credit card gives 280,00 expense and 56,00 input VAT; liquidity changes by 0,00 before the bank debit.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "firmen-pkw-lkw"
+    },
+    {
+      "type": "open-ended",
+      "text": "Compare a service invoice for 1.200,00 including 20 % VAT, payment later: an ordinary car without input VAT deduction and an eligible electric car with full input VAT deduction. Calculate and post both cases; state profit and liquidity effects.",
+      "options": [],
+      "correctAnswer": "Without deduction: 7320 Pkw- und Kombi-Betriebsaufwand 1.200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Profit −1.200,00; liquidity 0,00. With deduction: net 1.200,00 ÷ 1,20 = 1.000,00; input VAT 200,00. 7320 Pkw- und Kombi-Betriebsaufwand 1.000,00 + 2500 Vorsteuer 200,00 / 3300 Lieferverbindlichkeiten 1.200,00. Profit −1.000,00; liquidity 0,00.",
+      "points": 20,
+      "topic": "firmen-pkw-lkw"
+    }
+  ]
+}

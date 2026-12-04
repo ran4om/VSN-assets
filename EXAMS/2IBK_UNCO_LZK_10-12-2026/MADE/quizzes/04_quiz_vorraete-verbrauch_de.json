@@ -1,0 +1,120 @@
+{
+  "title": "Vorrats- und Verbrauchskonten – Themenquiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Der Verpackungsvorrat steigt von 1.670,00 auf 2.210,00. Welche Bestandsanpassung ist richtig?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 540,00 / 1340 Vorrat Verpackungsmaterial 540,00",
+        "1340 Vorrat Verpackungsmaterial 2.210,00 / 5340 Verpackungsmaterialverbrauch 2.210,00",
+        "1340 Vorrat Verpackungsmaterial 540,00 / 2800 Bank 540,00",
+        "1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00"
+      ],
+      "correctAnswer": "1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Rohstoffe: Anfangsbestand 90.000,00, Endbestand 62.000,00. Welche Buchung erfasst die Bestandsveränderung?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 62.000,00 / 1100 Rohstoffvorrat 62.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 2800 Bank 28.000,00",
+        "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+        "1100 Rohstoffvorrat 28.000,00 / 5100 Rohstoffverbrauch (-einsatz) 28.000,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 28.000,00 / 1100 Rohstoffvorrat 28.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der Heizölvorrat steigt von 2.590,00 auf 3.200,00. Wie verändert die Bestandsanpassung Erfolg und Liquidität?",
+      "options": [
+        "Erfolg +3.200,00; Liquidität 0,00.",
+        "Erfolg +610,00; Liquidität 0,00.",
+        "Erfolg −610,00; Liquidität 0,00.",
+        "Erfolg +610,00; Liquidität +610,00."
+      ],
+      "correctAnswer": "Erfolg +610,00; Liquidität 0,00.",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Der Handelswarenvorrat steigt von 8.000,00 auf 9.500,00. Welche Buchung ist richtig?",
+      "options": [
+        "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+        "5000 Handelswareneinsatz 20 % 1.500,00 / 1600 Handelswarenvorrat 1.500,00",
+        "1600 Handelswarenvorrat 9.500,00 / 5000 Handelswareneinsatz 20 % 9.500,00",
+        "1600 Handelswarenvorrat 1.500,00 / 3500 Umsatzsteuer 1.500,00"
+      ],
+      "correctAnswer": "1600 Handelswarenvorrat 1.500,00 / 5000 Handelswareneinsatz 20 % 1.500,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Fertige Erzeugnisse steigen von 4.000,00 auf 5.000,00. Welche Buchung erfasst die Bestandsvermehrung ohne Verkauf?",
+      "options": [
+        "4500 Bestandsveränderungen 1.000,00 / 1500 Fertige Erzeugnisse 1.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4100 Fertigerzeugniserlöse 20 % 1.000,00",
+        "1500 Fertige Erzeugnisse 5.000,00 / 4500 Bestandsveränderungen 5.000,00",
+        "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00"
+      ],
+      "correctAnswer": "1500 Fertige Erzeugnisse 1.000,00 / 4500 Bestandsveränderungen 1.000,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung eröffnet den Verpackungsvorrat mit 1.670,00?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9850 Schlussbilanzkonto (SBK) 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+        "9800 Eröffnungsbilanzkonto (EBK) 1.670,00 / 1340 Vorrat Verpackungsmaterial 1.670,00"
+      ],
+      "correctAnswer": "1340 Vorrat Verpackungsmaterial 1.670,00 / 9800 Eröffnungsbilanzkonto (EBK) 1.670,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Welche Buchung schließt den Verpackungsvorrat mit einem Endbestand von 2.210,00 ab?",
+      "options": [
+        "5340 Verpackungsmaterialverbrauch 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+        "1340 Vorrat Verpackungsmaterial 2.210,00 / 9850 Schlussbilanzkonto (SBK) 2.210,00",
+        "9890 Gewinn- und Verlustkonto (GuV) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00"
+      ],
+      "correctAnswer": "9850 Schlussbilanzkonto (SBK) 2.210,00 / 1340 Vorrat Verpackungsmaterial 2.210,00",
+      "points": 15,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Unfertige Erzeugnisse sinken von 3.000,00 auf 2.500,00: 4500 Bestandsveränderungen 500,00 / 1400 Unfertige Erzeugnisse 500,00. Der Erfolg sinkt um 500,00; die Liquidität bleibt gleich.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "true-false",
+      "text": "Gleiche Soll- und Habensummen in der Summen- und Saldenbilanz beweisen, dass alle Konten sachlich richtig gewählt wurden.",
+      "options": [],
+      "correctAnswer": "False",
+      "points": 5,
+      "topic": "vorraete-verbrauch"
+    },
+    {
+      "type": "open-ended",
+      "text": "Verpackungsmaterial: Anfangsbestand 1.670,00, Nettozukäufe 4.200,00 und 1.360,00, Endbestand 2.210,00. Berechne den Verbrauch, buche Bestandsanpassung und Aufwandsabschluss und erkläre die zusätzliche Erfolgs- und Liquiditätswirkung des Abschlusses.",
+      "options": [],
+      "correctAnswer": "Verbrauch = 1.670,00 + 4.200,00 + 1.360,00 − 2.210,00 = 5.020,00. Bestandsvermehrung 540,00: 1340 Vorrat Verpackungsmaterial 540,00 / 5340 Verpackungsmaterialverbrauch 540,00; Erfolg +540,00, Liquidität 0,00. Aufwandsabschluss: 9890 Gewinn- und Verlustkonto (GuV) 5.020,00 / 5340 Verpackungsmaterialverbrauch 5.020,00. Abschluss: keine zusätzliche Erfolgswirkung, Liquidität 0,00; der bestehende Saldo wird übertragen.",
+      "points": 20,
+      "topic": "vorraete-verbrauch"
+    }
+  ]
+}

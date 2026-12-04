@@ -1,0 +1,120 @@
+{
+  "title": "Procurement and sales – Topic Quiz",
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Plastics cost 32.000,00 net less a 6.400,00 discount, plus 20 % VAT. Which entry records the invoice from Marian Nowak KG?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 2800 Bank 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+        "5100 Rohstoffverbrauch (-einsatz) 32.000,00 + 2500 Vorsteuer 6.400,00 / 33442 Marian Nowak KG 38.400,00",
+        "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 3500 Umsatzsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00"
+      ],
+      "correctAnswer": "5100 Rohstoffverbrauch (-einsatz) 25.600,00 + 2500 Vorsteuer 5.120,00 / 33442 Marian Nowak KG 30.720,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Own products are sold on credit to Victoria Mayr: 3.600,00 net less a 900,00 discount, plus 20 % VAT. Which entry is correct?",
+      "options": [
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+        "20112 Victoria Mayr 4.320,00 / 4100 Fertigerzeugniserlöse 20 % 3.600,00 + 3500 Umsatzsteuer 720,00",
+        "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 2500 Vorsteuer 540,00",
+        "2700 Kassa 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00"
+      ],
+      "correctAnswer": "20112 Victoria Mayr 3.240,00 / 4100 Fertigerzeugniserlöse 20 % 2.700,00 + 3500 Umsatzsteuer 540,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Hardening additives are bought on credit from Rudolf Eisinger e. U. for 1.200,00 net plus 20 % VAT. Which entry is correct?",
+      "options": [
+        "5100 Rohstoffverbrauch (-einsatz) 1.200,00 + 2500 Vorsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00",
+        "5300 Hilfsstoffverbrauch 1.200,00 + 3500 Umsatzsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00",
+        "5300 Hilfsstoffverbrauch 1.200,00 + 2500 Vorsteuer 240,00 / 2800 Bank 1.440,00",
+        "5300 Hilfsstoffverbrauch 1.200,00 + 2500 Vorsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00"
+      ],
+      "correctAnswer": "5300 Hilfsstoffverbrauch 1.200,00 + 2500 Vorsteuer 240,00 / 33263 Rudolf Eisinger e. U. 1.440,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Spare parts cost 357,00 net plus 71,40 deductible VAT and are paid by debit card. The bank debit has not occurred yet. Which entry records the card receipt?",
+      "options": [
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3180 Verbindlichkeiten Kreditkartenunternehmen 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 3500 Umsatzsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+        "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 2800 Bank 428,40"
+      ],
+      "correctAnswer": "5510 Ersatzteileverbrauch 357,00 + 2500 Vorsteuer 71,40 / 3190 Verbindlichkeiten Debitkarten 428,40",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Incoming freight from Schenker & Co AG is 235,20 including 20 % VAT and will be paid later. Which entry using account 5600 is correct?",
+      "options": [
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 2700 Kassa 235,20",
+        "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+        "5600 Bezugskosten 235,20 + 2500 Vorsteuer 47,04 / 33115 Schenker & Co AG 282,24",
+        "5600 Bezugskosten 196,00 + 3500 Umsatzsteuer 39,20 / 33115 Schenker & Co AG 235,20"
+      ],
+      "correctAnswer": "5600 Bezugskosten 196,00 + 2500 Vorsteuer 39,20 / 33115 Schenker & Co AG 235,20",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "A parcel receipt for 15,91 gross includes 2,65 deductible VAT and is paid in cash. Which entry is correct?",
+      "options": [
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 3500 Umsatzsteuer 2,65 / 2700 Kassa 15,91",
+        "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2800 Bank 15,91",
+        "7310 Paketgebühren 20 % 15,91 + 2500 Vorsteuer 3,18 / 2700 Kassa 19,09"
+      ],
+      "correctAnswer": "7310 Paketgebühren 20 % 13,26 + 2500 Vorsteuer 2,65 / 2700 Kassa 15,91",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Johann Krammer GmbH charges 15,00 default interest and 10,00 reminder charges, still unpaid. Which entry is correct?",
+      "options": [
+        "8320 Verzugszinsenaufwand 12,50 + 8321 Mahnspesen 8,33 + 2500 Vorsteuer 4,17 / 33077 Johann Krammer GmbH 25,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 2800 Bank 25,00",
+        "33077 Johann Krammer GmbH 25,00 / 8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00",
+        "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00"
+      ],
+      "correctAnswer": "8320 Verzugszinsenaufwand 15,00 + 8321 Mahnspesen 10,00 / 33077 Johann Krammer GmbH 25,00",
+      "points": 15,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "true-false",
+      "text": "The credit sale of own products for 3.240,00 gross at 20 % VAT raises profit by 2.700,00 and leaves liquidity unchanged until payment.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "true-false",
+      "text": "A cash-paid parcel receipt for 8,81 at 0 % VAT is posted to account 7311; both profit and liquidity fall by 8,81.",
+      "options": [],
+      "correctAnswer": "True",
+      "points": 5,
+      "topic": "beschaffung-absatz"
+    },
+    {
+      "type": "open-ended",
+      "text": "A furniture invoice totals 17.820,00 including 20 % VAT. Goods worth 5.300,00 net are returned. Incoming freight adds 235,20 including 20 % VAT. Calculate the net acquisition cost of the remaining goods and show your steps.",
+      "options": [],
+      "correctAnswer": "17.820,00 ÷ 1,20 = 14.850,00 net. After return: 14.850,00 − 5.300,00 = 9.550,00. Net freight: 235,20 ÷ 1,20 = 196,00. Acquisition cost: 9.550,00 + 196,00 = 9.746,00.",
+      "points": 20,
+      "topic": "beschaffung-absatz"
+    }
+  ]
+}
